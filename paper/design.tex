@@ -1,0 +1,306 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[round]{natbib}
+\usepackage{microtype}
+\definecolor{linkblue}{RGB}{0,70,140}
+\usepackage[colorlinks=true,linkcolor=linkblue,citecolor=linkblue,urlcolor=linkblue]{hyperref}
+
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\dmodel}{d_{\text{model}}}
+\newcommand{\open}[1]{\textcolor{red!70!black}{\textbf{#1}}}
+
+\setlist{itemsep=2pt,topsep=4pt}
+
+\title{Reading and editing single heads with workspace lenses\\[4pt]\large Design of the study}
+\author{}
+\date{Draft of 7 December 2026}
+
+\begin{document}
+\maketitle
+
+\noindent This document fixes the design of the study before any lens is fitted. It describes the questions, the model, the lenses, the items and the two experiments. Points marked \open{O1} to \open{O6} in red need a decision before the work goes on. Section~\ref{sec:open} lists them.
+
+\section{Questions}
+
+A workspace lens maps an activation inside a language model to a ranked list of vocabulary tokens. \citet{gurnee2026} introduced the Jacobian lens (J lens) for this purpose. \citet{blank2026} changed how its Jacobians are computed and called the result the R lens. \citet{ayonrinde2026} added learned mixtures of Jacobians and called the result the J++ lens. All three groups fit their lenses on the residual stream at the output of a block, and they read and edit the residual stream.
+
+In this study we read and edit single heads. We apply each lens to the vector that one head writes into the residual stream, and we never read the residual stream itself. We ask three questions.
+
+\begin{enumerate}[label=Q\arabic*.]
+\item Does the point where a lens is fitted change how well it reads and edits heads? A head writes into the residual stream in the middle of its block, before the block's MLP. A lens fitted at the block output describes the residual stream after that MLP. We fit each Jacobian lens at both points and hold everything else equal.
+\item Do the backward rules of the R lens help at heads, and do they help in the same way at both fit points?
+\item Do the expert weights of the J++ lens help at heads, when the lens is fitted the way its authors fit it?
+\end{enumerate}
+
+\section{What we take from earlier studies}\label{sec:sources}
+
+Table~\ref{tab:sources} lists how the three earlier studies evaluate their lenses. We read every entry in the source text on 7 December 2026. Some settings appear only in the code released by \citet{ayonrinde2026}. Appendix~\ref{app:provenance} marks these settings, and the final paper will present them as our own design choices.
+
+\begin{table}[h]
+\centering\small
+\caption{How three earlier studies evaluate workspace lenses. All three read and edit the residual stream.}\label{tab:sources}
+\begin{tabularx}{\linewidth}{@{}lXXX@{}}
+\toprule
+& \citet{gurnee2026} & \citet{blank2026} & \citet{ayonrinde2026} \\
+\midrule
+Fit data & 1{,}000 prompts from a pretraining-like corpus (Methods, The Jacobian Lens) & as Gurnee et al. & 64 WikiText-103 sequences of 128 tokens, first 16 and last positions dropped (Appendix~I) \\
+Reading items & six sets, one readout position per item (Appendix, Quantitative Methodological Comparisons) & five of the six, without order of operations (Evals) & the same five (Experimental Setup) \\
+Reading score & pass@$k$ at any layer, summarized as the area under the pass@$k$ curve over $\log k$ & pass@10 per layer, averaged over all layers and over the first half & recall@10 and recall@1 at any of seven equally spaced layers, mean over the five sets \\
+Editing & coordinate swap at every position over the workspace layers (The J-space mediates internal reasoning); verbal report swap at all positions (The J-space supports verbal report) & projection ablation at the last prompt token, first half or all layers & coordinate swap at the seven readout layers (Experimental Setup; Table~3) \\
+Editing score & answer flips to the top output (two-hop); swap target reaches the top five (verbal report) & accuracy drop, graded by a language model & swapped answer becomes the top word, or enters the top five \\
+Uncertainty & Wilson intervals on some bar charts & none & none \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+We keep three things from these studies. The first is the item sets and their readout positions. The second is the coordinate swap of \citet{gurnee2026}, with success counted as the swapped answer becoming the model's top word. The third is the fit settings of \citet{ayonrinde2026}, so that our J++ lens is fitted as theirs is. We change one thing. Since we edit heads, we must choose which heads to edit, and none of the three studies does this. Section~\ref{sec:select} gives our rule.
+
+\section{Model and heads}\label{sec:model}
+
+We study Qwen3.5-9B \citep{qwen35}. It has 32 blocks and a residual stream of width 4{,}096. Its vocabulary has 248{,}320 tokens. The checkpoint also contains a vision encoder, which we do not load.
+
+The model has two kinds of block, and they repeat in groups of four. In each group, three blocks use Gated DeltaNet \citep{yang2025gdn} and the fourth uses softmax attention with an output gate. The attention blocks are blocks 3, 7, 11 and so on up to 31.
+
+\begin{itemize}
+\item A DeltaNet block has 32 value heads. Each writes 128 coordinates into the block's output projection, \code{linear\_attn.out\_proj}.
+\item An attention block has 16 query heads, which share 4 key and value heads. Each query head writes 256 coordinates into the block's output projection, \code{self\_attn.o\_proj}.
+\end{itemize}
+
+The model therefore has $24 \times 32 + 8 \times 16 = 896$ heads.
+
+\paragraph{The write of a head.} Let $z_{l,h}$ be the coordinates that head $h$ of block $l$ passes to the output projection $W_O^{(l)}$, and let $C_h$ be the columns of $W_O^{(l)}$ that belong to the head. The head's write is
+\begin{equation}
+w_{l,h} = W_O^{(l)}[:, C_h]\, z_{l,h}.
+\end{equation}
+For an attention head, $z_{l,h}$ is taken after the output gate. For a DeltaNet head, it is taken after the gated normalization. The output projection has no bias, so the writes of all heads in a block add up to the output of the block's token mixer. A check in Stage~1 confirms this on the model.
+
+\paragraph{What the two kinds of head change.} The two kinds of head differ in width and in where their coordinates are taken. They do not change how a lens is fitted. Every lens is fitted on the residual stream, which has the same width in every block, and the fit never looks at heads. The backward rules of the R lens also treat both kinds of block in the same way (Section~\ref{sec:lenses}). The head type matters only when we take a head's slice of the output projection.
+
+\section{Lenses}\label{sec:lenses}
+
+\subsection{The six lenses}
+
+\begin{table}[h]
+\centering\small
+\caption{The six lenses. All Jacobian lenses come from the same prompts, positions and target.}\label{tab:lenses}
+\begin{tabularx}{\linewidth}{@{}llXX@{}}
+\toprule
+Lens & Backward pass & Fit point in block $l$ & Extra step \\
+\midrule
+J-post & plain gradient & block output & none \\
+J-pre & plain gradient & after the token mixer is added, before the MLP & none \\
+R-post & LRP rules & block output & none \\
+R-pre & LRP rules & before the MLP & none \\
+J++-post & LRP rules & block output & 8 expert Jacobians, mixed with learned weights \\
+Logit & none & none & none \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+J-post, R-post and J++-post are the lenses as their authors define them. J-pre and R-pre move the fit point to where a head's write enters the residual stream. The Logit lens applies the final normalization and the unembedding to an activation directly.
+
+\subsection{Fitting}
+
+We follow \citet[The Jacobian Lens]{gurnee2026}. Let $h_{l,t}$ be the residual stream at an anchor of block $l$ and position $t$, and let $h_{L,t'}$ be the output of the last block at position $t'$, before the final normalization. The lens at that anchor is the average Jacobian
+\begin{equation}
+J_l = \operatorname*{mean}_{\text{prompt},\,t}\; \sum_{t' \ge t} \frac{\partial h_{L,t'}}{\partial h_{l,t}}.
+\end{equation}
+\citet{gurnee2026} write the inner step as a mean over $t'$. The released code of \citet{ayonrinde2026} adds the target positions up, and we do the same. A sum and a mean differ only by a positive factor for each prompt, and a positive factor does not change any rank.
+
+\paragraph{Fit settings.} We use 64 sequences of 128 tokens from WikiText-103 \citep{merity2017}, as \citet[Appendix I]{ayonrinde2026} do. We drop the first 16 positions and the last position of each sequence, as they do. The sums are kept in 32-bit floats.
+
+\paragraph{Two runs, two anchors each.} One backward pass gives the gradient at every point of the network at once. We therefore record each block's two anchors in the same pass. The J run uses the plain gradient and gives J-pre and J-post. The R run uses the LRP rules and gives R-pre, R-post and the expert sums of J++-post. In each run, the two fit points share the same prompts, positions and output rows. The last block has only the pre anchor, because its output is the target.
+
+\paragraph{LRP rules.} The R and J++ lenses change three local rules of the backward pass \citep[Methods]{blank2026}. We use the scope that \citet[Appendix I, Table 5]{ayonrinde2026} give for their Qwen model.
+\begin{itemize}
+\item The normalization factor of each residual-stream RMSNorm is held constant.
+\item In each gated MLP, the SiLU is treated as a fixed factor per element, and the gradient is split equally between the gate branch and the up branch.
+\item Attention, Gated DeltaNet and all linear layers keep the plain gradient.
+\end{itemize}
+These rules change only the backward pass. The forward pass, and so every activation and output, stays the same.
+
+\paragraph{J++ experts and weights.} We follow \citet[Methods; Appendix I]{ayonrinde2026}.
+\begin{itemize}
+\item \textbf{Clusters.} For each block, we collect block-output activations on 1{,}000 WikiText-103 sequences. We scale each to unit length, subtract the mean, and project onto the top 64 principal components. We then run $k$-means with 8 clusters.
+\item \textbf{Experts.} During the R run, each source position adds its gradient to the sum of its own cluster. The 8 sums, each divided by its count, are the experts. Their sum weighted by the counts is R-post, which a test checks.
+\item \textbf{Weights.} For each block, we learn one weight per expert on the dev items (Section~\ref{sec:items}), with the objective of \citet{ayonrinde2026}. This is the hit rate of the residual-stream readout at that block, rank 10 or better, averaged over the five sets. To make it differentiable, each hit is replaced by a smooth function of the gap between the best candidate's score and the tenth score. The weights are found with Adam (learning rate 0.05, 200 steps) from three starting points, and the best weights by the exact objective are kept. The objective ranks tokens with Readout Filtering, i.e. without the tokens that contain no letter or digit, as in their code.
+\end{itemize}
+After the weights are learned, J++-post is one matrix per block, of the same shape as the other lenses.
+
+\subsection{Reading a head}
+
+A Jacobian lens reads the head $(l,h)$ as the scores
+\begin{equation}
+s_{l,h} = W_U \big(g \odot J_l\, w_{l,h}\big),
+\end{equation}
+where $J_l$ is the lens of block $l$, $g$ is the gain of the final normalization, and $W_U$ is the unembedding. The Logit lens uses $W_U (g \odot w_{l,h})$. \citet{gurnee2026} also divide by the root mean square of $J_l w_{l,h}$ before the unembedding. That factor is one positive number for the whole vector, so it does not change any rank, and we leave it out.
+
+Since every lens is fitted on the residual stream, every lens is one $\dmodel \times \dmodel$ matrix per block. A head is read by applying that matrix to the head's write. A pre lens is applied at the point where the write enters. A post lens is applied as if the write had already passed the block's MLP.
+
+\section{Items}\label{sec:items}
+
+\paragraph{Reading items.} We use the five sets that \citet{blank2026} and \citet{ayonrinde2026} use, from the release of \citet{gurnee2026}: multihop, multilingual, typo, association and poetry. We leave out order of operations, as both do. The released files hold 93, 107, 96, 102 and 98 items. These counts are larger than the counts in the text of \citet{gurnee2026}, and we report the released counts. Each item has a prompt and one or more intermediates. A multilingual item has up to four intermediates. Each intermediate is read at one position: the last newline for poetry, and the last prompt token for the other sets.
+
+\paragraph{Candidate tokens.} An intermediate counts at the best rank among its single-token forms: with and without a leading space, in its own casing, capitalized and in lower case. An intermediate with no single-token form cannot be scored and is dropped and logged.
+
+\paragraph{Correctness filter.} In multihop, multilingual and poetry, we keep only items the model answers correctly. The model's greedy next token, without leading spaces, must equal the expected answer or its start. For poetry, the expected answer is the rhyme word. Association and typo ask no question, so all their items are kept. Prompts are used as written, as raw text without the chat template.
+
+\paragraph{Dev and test items.} The J++ weights need labelled items. Within each set, 20\% of the kept items go to dev, using a fixed seed. Every lens is scored on the test items only, so all six lenses are compared on the same items.
+
+\paragraph{Editing items.} Verbal report uses the 14 categories of 14 candidate words released by \citet{gurnee2026}, with the prompt ``Think of a \{category\}. Answer in one word:''. The model's greedy answer is the source concept, and other candidates of the same category are the targets (\open{O3}). Intermediate replacement uses the 90 two-hop prompts of the released \code{probe-swap} set. Each names an intermediate, a replacement, the answer and the answer after the replacement.
+
+\paragraph{Overlap.} Thirty of the 90 two-hop prompts are also multihop reading items, with the same prompt text. If such an item were a dev item, the J++ weights would have seen it before it is edited (\open{O1}).
+
+\paragraph{Records.} Every run saves, for every item, the expected answer, the predicted answer, whether it is correct, and the full reply. Every report checks whether a run gave the same answer to all items.
+
+\section{Choosing heads}\label{sec:select}
+
+Reading and editing both need a rule that says which heads carry a concept. We use one rule for both. A head carries concept $c$ when $c$ ranks high in that head's own readout $s_{l,h}$. The rank is $1 + $ the number of tokens with a strictly higher score than the best candidate of $c$, over the full vocabulary. Ties in rank between heads are broken by the concept's score minus the head's mean score over the vocabulary, divided by the head's standard deviation.
+
+This rule compares each head only with itself. A cosine between a head's coordinates and a concept direction would not be fair across the two kinds of head. Two random directions in $d$ dimensions have a cosine of about $1/\sqrt{d}$, so a head with 128 coordinates gets larger cosines by chance than a head with 256. A rank inside one head's own readout has no such dependence on width. Stage~1 tests this (Section~\ref{sec:checks}).
+
+\section{Experiment 1: reading}
+
+For each item and intermediate, we read every one of the 896 heads at the item's readout position. A pair (item, intermediate) is a hit when at least one head ranks the intermediate first. The score of a lens is the hit rate over pairs within each set, averaged over the five sets with equal weight (\open{O2}). This is pass@1 for the best head.
+
+With 896 heads, some head may rank a word first by chance. To measure this, we also score every item against an intermediate from another item of the same set, drawn with a fixed seed. The result is the chance rate of each lens.
+
+\section{Experiment 2: editing}
+
+\paragraph{Band.} We edit only heads in blocks 8 to 23, the middle half of the model. The band is fixed before any result, so no lens shapes it. It holds four whole groups of three DeltaNet blocks and one attention block, so its mix of head types is the mix of the whole model. That gives 448 heads, 384 of them DeltaNet heads and 64 attention heads. Like \citet{gurnee2026} and \citet{ayonrinde2026}, we leave out the first blocks and the last blocks.
+
+\paragraph{Heads.} For each trial and lens, we edit the 64 heads in the band whose readouts rank the source concept highest, by the rule of Section~\ref{sec:select}. The readout is taken at the last prompt token.
+
+\paragraph{Directions.} The direction of concept $c$ in the coordinates of head $(l,h)$ is
+\begin{equation}
+a_{l,h,c} = W_O^{(l)}[:,C_h]^{\top} J_l^{\top} \big(g \odot W_U[c]\big),
+\end{equation}
+and for the Logit lens it is $W_O^{(l)}[:,C_h]^{\top} (g \odot W_U[c])$. Each concept uses one token: the form with a leading space in the concept's own casing, or the next single-token form if that one is not a single token. Both directions are scaled to unit length, so no lens is favoured by the size of its vectors.
+
+\paragraph{The swap.} We use the coordinate swap of \citet[Technical details of J-lens use cases]{gurnee2026} in the coordinates of each chosen head. Let $V = [a_s\; a_t]$ for the source concept $s$ and the target concept $t$. On a clean forward pass, we compute the coordinates $c = V^{+} z_{l,h}$ at every position, where $V^{+}$ is the pseudoinverse. On the edited pass, we set the coordinates of $z_{l,h}$ along $V$ to the clean coordinates in swapped order, times $\alpha$. The part of $z_{l,h}$ outside the span of $V$ is left unchanged. The edit is applied at every position except position 0, and at all 64 heads in the same forward pass. The main results use $\alpha = 1$ for every lens.
+
+\paragraph{Success.} A trial succeeds when the target answer becomes the model's top word at the last prompt token. The top word ignores tokens that are only spaces, punctuation or special tokens. Trials whose clean answer is not already the top word are left out.
+\begin{itemize}
+\item In verbal report, the target answer is the swapped-in candidate.
+\item In intermediate replacement, the target answer is the answer after the replacement, e.g. ``Spanish'' after Brazil is replaced by Mexico.
+\end{itemize}
+
+\paragraph{Controls.} Two controls use the same heads, positions and strength.
+\begin{itemize}
+\item \textbf{Answer swap.} The answer itself is swapped for the target answer. If this fails, the edit is too weak at these heads, and a failure of the main swap says little.
+\item \textbf{Unrelated swap.} The source concept is swapped for an unrelated token, and success is still scored against the target answer. This gives the chance rate of success.
+\end{itemize}
+
+\paragraph{Edit size.} For every lens and task, we record the mean norm of the total change that the edit adds to the residual stream, per edited position. An extra run with equal edit sizes is added only if the sizes differ a lot between lenses.
+
+\section{Reporting}
+
+\begin{itemize}
+\item \textbf{Main table.} One row per lens. The columns are reading pass@1, reading chance, verbal report successes out of $n$, intermediate replacement successes out of $n$, and the mean edit size.
+\item \textbf{Figure 1.} Reading pass@1 for the best head of each block, for each lens.
+\item \textbf{Figure 2.} Editing success against the number of edited heads (8, 16, 32, 64 and 128) at $\alpha=1$, for each lens.
+\item \textbf{Appendix.} Reading for each set; editing at $\alpha = 2$; DeltaNet heads and attention heads apart; the J++ weights learned again on four more dev/test splits.
+\end{itemize}
+We report counts and rates, with no intervals and no tests, as \citet{blank2026} and \citet{ayonrinde2026} do. The limitations section states the number of items and trials. The four extra J++ splits show how much one result moves when the dev items change.
+
+\section{Checks}\label{sec:checks}
+
+\paragraph{Fit check.} Before any head is read, we read the residual stream with J-post, R-post and J++-post as \citet{ayonrinde2026} do. We use recall@10 at seven equally spaced blocks with Readout Filtering. On a 32-block model we take blocks 4, 8 and so on up to 28 (\open{O4}). \citet[Table 1]{ayonrinde2026} report 34.2 (J), 37.5 (R) and 55.0 (J++) for Qwen3.5-9B. Their J and R numbers come from lenses released by Camila Blank, and the R lens was fitted on 25 prompts \citep[Appendix I, External Model Usage]{ayonrinde2026}. Our J and R lenses are fitted differently, so we expect them to differ somewhat. The J++ number comes from their own recipe, which ours follows. If our J++-post is far from 55.0, we stop and find the cause.
+
+\paragraph{Code checks.} A tiny random model with the same block types runs every check.
+\begin{itemize}
+\item The writes of a block's heads add up to the token mixer's output.
+\item The LRP forward pass equals the plain forward pass.
+\item A fit with two anchors equals two fits with one anchor each.
+\item The experts, weighted by their counts, add up to R-post.
+\item The result of a fit does not depend on how its prompts are split into shards.
+\end{itemize}
+
+\paragraph{Width check.} We draw random concept tokens and apply the selection rule of Section~\ref{sec:select} on real prompts. A fair rule picks DeltaNet heads at their share of all heads, 768 of 896, or 448 of the band's heads at that same share. We record the share for our rule and, for comparison, for a cosine rule. If our rule is far from the base rate, we stop and report.
+
+\section{Plan of work}
+
+\begin{enumerate}[label=Stage \arabic*.,leftmargin=*]
+\setcounter{enumi}{0}
+\item Code and checks. Build the package and the tests on the tiny model. On Qwen3.5-9B, run the head sum check, the width check and a timing pilot of two prompts for each run. Report the measured cost before Stage 2.
+\item Fit. Fit the J++ clusters, then the J run and the R run, split across free GPUs.
+\item Items, weights and the fit check. Filter and split the items, learn the J++ weights, and run the fit check. Report the result before Stage 4.
+\item Experiments 1 and 2.
+\item Paper.
+\end{enumerate}
+Every stage that uses a GPU starts only after approval.
+
+\section{Decisions needed}\label{sec:open}
+
+\begin{description}[leftmargin=0pt]
+\item[\open{O1}. Overlap between reading and editing items.] Proposed: the 30 multihop items that are also two-hop editing prompts are never put in dev. They can still be test items. The 20\% dev share is then drawn from the other multihop items. The other option is to drop those 30 prompts from intermediate replacement, which would leave 60 prompts before the correctness filter.
+\item[\open{O2}. The unit of the reading score.] Proposed: a pair (item, intermediate), as in the weight objective of \citet{ayonrinde2026}. A multilingual item then counts up to four times. The other option is the item, with the share of its intermediates found.
+\item[\open{O3}. Targets in verbal report.] \citet{gurnee2026} draw targets from the same category among words that are not already in the model's top 10 outputs. Proposed: use every such candidate, with no random draw. This gives up to 13 targets for each of the 14 categories. The other option is the first 10 such candidates per category, which gives at most 140 trials.
+\item[\open{O4}. The seven blocks of the fit check.] Proposed: blocks 4, 8 and so on up to 28. \citet{ayonrinde2026} do not state which blocks they used on Qwen3.5-9B.
+\item[\open{O5}. Prompt format.] Proposed: raw text without the chat template, for reading and editing, as in the released code of both earlier studies. The verbal report prompt ends with a colon, and the readout is at that colon.
+\item[\open{O6}. Readout position in editing.] Proposed: heads are chosen at the last prompt token, and the edit acts at every position except 0. The edit could act only at positions from the subject onward, but none of the earlier studies does this.
+\end{description}
+
+\appendix
+\section{Where each setting comes from}\label{app:provenance}
+
+\begin{table}[h]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}lXl@{}}
+\toprule
+Setting & Value & Source \\
+\midrule
+Fit data & 64 WikiText-103 sequences of 128 tokens & J++ post, App.~I \\
+Positions dropped & first 16 and last & J++ post, App.~I \\
+Target positions & summed, not averaged & J++ code \\
+LRP scope & LN rule, identity and half rules on MLPs, plain elsewhere & J++ post, App.~I \\
+Clusters & 8 per block, PCA 64, unit length, centred, 1{,}000 sequences & J++ post, App.~I \\
+Weight objective & recall@10 hit rate, smooth surrogate & J++ code \\
+Weight search & Adam, lr 0.05, 200 steps, 3 starts & J++ post App.~I (lr); code (rest) \\
+Readout Filtering & tokens with no letter or digit removed & J++ post, Methods \\
+Dev share & 20\% per set, fixed seed & J++ code \\
+Readout positions & last token; last newline for poetry & Gurnee et al., App.; J++ code \\
+Correctness filter & greedy next token matches answer or its start & J++ code \\
+Candidate tokens & leading space or not, three casings & J++ code \\
+Swap token & leading-space form first & J++ code \\
+Swap positions & all except 0 & J++ code \\
+Swap clamp & clean coordinates, swapped, times $\alpha$ & Gurnee et al.; J++ code \\
+Success & top word, formatting tokens ignored & J++ code \\
+Controls & answer swap, unrelated swap & J++ code \\
+Band, head count, selection rule & blocks 8 to 23, 64 heads, rank rule & this study \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\noindent Settings marked ``J++ code'' come from the code released with \citet{ayonrinde2026}, at commit \code{d7efc0d}. The paper will state them as our own design choices and will not cite the code for them.
+
+\begin{thebibliography}{9}
+\bibitem[Ayonrinde and Lindsey(2026)]{ayonrinde2026}
+K.~Ayonrinde and J.~Lindsey. J++ Lens: Jacobian filtering enables more faithful workspace lenses. LessWrong, 2026. \url{https://www.lesswrong.com/posts/nc9dHfcB22JdMzGbr}.
+
+\bibitem[Blank et al.(2026)]{blank2026}
+C.~Blank, A.~Bhatia, and N.~Nanda. R-lens: making J-lens more faithful on early layers. LessWrong, 2026. \url{https://www.lesswrong.com/posts/nv8oedrnLXKRzNEL9}.
+
+\bibitem[Gurnee et al.(2026)]{gurnee2026}
+W.~Gurnee, N.~Sofroniew, A.~Pearce, et al. Verbalizable representations form a global workspace in language models. Transformer Circuits Thread, 2026. \url{https://transformer-circuits.pub/2026/workspace/index.html}.
+
+\bibitem[Merity et al.(2017)]{merity2017}
+S.~Merity, C.~Xiong, J.~Bradbury, and R.~Socher. Pointer sentinel mixture models. In \emph{ICLR}, 2017.
+
+\bibitem[Qwen Team(2026)]{qwen35}
+Qwen Team. Qwen3.5. Model card, 2026. \url{https://huggingface.co/Qwen/Qwen3.5-9B}. \open{[source to read before citing]}
+
+\bibitem[Yang et al.(2025)]{yang2025gdn}
+S.~Yang, J.~Kautz, and A.~Hatamizadeh. Gated delta networks: improving Mamba2 with delta rule. In \emph{ICLR}, 2025. \open{[to read before citing]}
+\end{thebibliography}
+
+\end{document}
