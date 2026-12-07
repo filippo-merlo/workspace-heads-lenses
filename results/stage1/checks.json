@@ -1,0 +1,46 @@
+{
+  "fit_prompt_lengths": [
+    128
+  ],
+  "head_sums": {
+    "max_relative_error_vs_fp32_projection": 6.148271154415852e-07,
+    "max_relative_error_vs_model_bf16_output": 0.005460695829242468
+  },
+  "timing_j": {
+    "lrp": false,
+    "seconds_per_prompt": [
+      165.48877941258252,
+      165.145877558738
+    ],
+    "dim_batch": 16,
+    "peak_gpu_gib": 52.75847816467285
+  },
+  "timing_r": {
+    "lrp": true,
+    "seconds_per_prompt": [
+      161.2376312557608,
+      161.06935072503984
+    ],
+    "dim_batch": 16,
+    "peak_gpu_gib": 70.23014736175537
+  },
+  "width_check": {
+    "logit": {
+      "rank_all": 0.85846875,
+      "rank_band": 0.8576328125,
+      "cosine_all": 0.94321875,
+      "cosine_band": 0.9139609375
+    },
+    "j_pre_pilot": {
+      "rank_all": 0.8571171875,
+      "rank_band": 0.8603828125,
+      "cosine_all": 0.9450390625,
+      "cosine_band": 0.9158515625
+    },
+    "base_rate_all": 0.8571428656578064,
+    "base_rate_band": 0.8571428656578064,
+    "n_prompts": 20,
+    "n_concepts": 100,
+    "k": 64
+  }
+}

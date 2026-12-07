@@ -1,0 +1,9 @@
+2026-12-07 11:07:30,040 whlens.model loading Qwen/Qwen3.5-9B at c202236235762e1c871ad0ccb60c8ee5ba337b9a in torch.bfloat16
+Loading weights:   0%|          | 0/427 [00:00<?, ?it/s]Loading weights: 100%|██████████| 427/427 [00:00<00:00, 6301.99it/s]
+2026-12-07 11:07:35,254 whlens.corpus loaded 1020 records from /data/huggingface_cache/datasets--Salesforce--wikitext/snapshots/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1/train-00000-of-00002.parquet
+2026-12-07 11:07:37,354 stage1 head sums: {'max_relative_error_vs_fp32_projection': 6.148271154415852e-07, 'max_relative_error_vs_model_bf16_output': 0.005460695829242468}
+/project/fmerlo/workspace-heads-lenses/.venv/lib/python3.14/site-packages/torch/autograd/graph.py:979: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:408.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+2026-12-07 11:13:13,369 stage1 J timing: {'lrp': False, 'seconds_per_prompt': [165.48877941258252, 165.145877558738], 'dim_batch': 16, 'peak_gpu_gib': 52.75847816467285}
+2026-12-07 11:18:35,707 stage1 R timing: {'lrp': True, 'seconds_per_prompt': [161.2376312557608, 161.06935072503984], 'dim_batch': 16, 'peak_gpu_gib': 70.23014736175537}
+2026-12-07 11:19:14,116 stage1 width check: {'logit': {'rank_all': 0.85846875, 'rank_band': 0.8576328125, 'cosine_all': 0.94321875, 'cosine_band': 0.9139609375}, 'j_pre_pilot': {'rank_all': 0.8571171875, 'rank_band': 0.8603828125, 'cosine_all': 0.9450390625, 'cosine_band': 0.9158515625}, 'base_rate_all': 0.8571428656578064, 'base_rate_band': 0.8571428656578064, 'n_prompts': 20, 'n_concepts': 100, 'k': 64}

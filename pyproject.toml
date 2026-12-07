@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "whlens"
+version = "0.1.0"
+description = "Workspace lenses applied to single heads: fitting and evaluation on Qwen3.5-9B."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "torch==2.13.0",
+    "transformers==5.15.0",
+    "huggingface-hub==1.27.0",
+    "safetensors==0.8.0",
+    "numpy==2.4.6",
+    "pyarrow==25.0.1",
+    "pyyaml==6.0.3",
+]
+
+[dependency-groups]
+dev = ["pytest==9.1.1"]
+
+# One toolchain for every fit and every experiment: the CUDA 13.0 build of torch.
+[tool.uv.sources]
+torch = { index = "pytorch-cu130" }
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
