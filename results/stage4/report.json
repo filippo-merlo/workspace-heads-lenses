@@ -1,0 +1,2190 @@
+{
+ "reading": {
+  "logit": {
+   "pass1": {
+    "macro": 0.421382572373426,
+    "multihop": {
+     "hits": 8,
+     "n": 28
+    },
+    "multilingual": {
+     "hits": 127,
+     "n": 234
+    },
+    "typo": {
+     "hits": 73,
+     "n": 77
+    },
+    "association": {
+     "hits": 13,
+     "n": 82
+    },
+    "poetry": {
+     "hits": 11,
+     "n": 64
+    }
+   },
+   "chance": {
+    "macro": 0.06942669457913361,
+    "multihop": {
+     "hits": 4,
+     "n": 28
+    },
+    "multilingual": {
+     "hits": 8,
+     "n": 234
+    },
+    "typo": {
+     "hits": 4,
+     "n": 77
+    },
+    "association": {
+     "hits": 2,
+     "n": 82
+    },
+    "poetry": {
+     "hits": 6,
+     "n": 64
+    }
+   },
+   "deltanet_only": {
+    "macro": 0.27637723049308416,
+    "multihop": {
+     "hits": 6,
+     "n": 28
+    },
+    "multilingual": {
+     "hits": 78,
+     "n": 234
+    },
+    "typo": {
+     "hits": 40,
+     "n": 77
+    },
+    "association": {
+     "hits": 13,
+     "n": 82
+    },
+    "poetry": {
+     "hits": 10,
+     "n": 64
+    }
+   },
+   "attention_only": {
+    "macro": 0.26139708022329977,
+    "multihop": {
+     "hits": 2,
+     "n": 28
+    },
+    "multilingual": {
+     "hits": 79,
+     "n": 234
+    },
+    "typo": {
+     "hits": 67,
+     "n": 77
+    },
+    "association": {
+     "hits": 1,
+     "n": 82
+    },
+    "poetry": {
+     "hits": 1,
+     "n": 64
+    }
+   },
+   "per_block": [
+    0.003125,
+    0.0,
+    0.0,
+    0.005194805194805195,
+    0.0,
+    0.0,
+    0.010197932149151661,
+    0.0034188034188034192,
+    0.005891127842347355,
+    0.01288711288711289,
+    0.0034521034521034525,
+    0.0,
+    0.004273504273504274,
+    0.0008547008547008548,
+    0.0,
+    0.002564102564102564,
+    0.008330152232591257,
+    0.006904206904206905,
+    0.028338269115708137,
+    0.023973045924265433,
+    0.019474563377002402,
+    0.01621413816535768,
+    0.040001461952681464,
+    0.20586080586080585,
+    0.06644683230049084,
+    0.03894141089263041,
+    0.04720828798572701,
+    0.0632978132978133,
+    0.0411069536831732,
+    0.012560009435009437,
+    0.015424506049506048,
+    0.07667922355422355
+   ],
+   "splits": {
+    "0": 0.421382572373426,
+    "1": 0.4200002741161278,
+    "2": 0.4222705732614269,
+    "3": 0.41256361355446725,
+    "4": 0.40045578574541985
+   }
+  },
+  "j_pre": {
+   "pass1": {
+    "macro": 0.48056100403661384,
+    "multihop": {
+     "hits": 10,
+     "n": 28
+    },
+    "multilingual": {
+     "hits": 150,
+     "n": 234
+    },
+    "typo": {
+     "hits": 74,
+     "n": 77
+    },
+    "association": {
+     "hits": 21,
+     "n": 82
+    },
+    "poetry": {
+     "hits": 12,
+     "n": 64
+    }
+   },
+   "chance": {
+    "macro": 0.07220432853054805,
+    "multihop": {
+     "hits": 3,
+     "n": 28
+    },
+    "multilingual": {
+     "hits": 17,
+     "n": 234
+    },
+    "typo": {
+     "hits": 7,
+     "n": 77
+    },
+    "association": {
+     "hits": 1,
+     "n": 82
+    },
+    "poetry": {
+     "hits": 5,
+     "n": 64
+    }
+   },
+   "deltanet_only": {
+    "macro": 0.33366608831547856,
+    "multihop": {
+     "hits": 7,
+     "n": 28
+    },
+    "multilingual": {
+     "hits": 110,
+     "n": 234
+    },
+    "typo": {
+     "hits": 41,
+     "n": 77
+    },
+    "association": {
+     "hits": 20,
+     "n": 82
+    },
+    "poetry": {
+     "hits": 11,
+     "n": 64
+    }
+   },
+   "attention_only": {
+    "macro": 0.3139743894317065,
+    "multihop": {
+     "hits": 3,
+     "n": 28
+    },
+    "multilingual": {
+     "hits": 96,
+     "n": 234
+    },
+    "typo": {
+     "hits": 73,
+     "n": 77
+    },
+    "association": {
+     "hits": 6,
+     "n": 82
+    },
+    "poetry": {
+     "hits": 2,
+     "n": 64
+    }
+   },
+   "per_block": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0017094017094017096,
+    0.010323010323010324,
+    0.009309931261150772,
+    0.012762034713254225,
+    0.02658412048655951,
+    0.033554927457366476,
+    0.014538036489256001,
+    0.004273504273504274,
+    0.0008547008547008548,
+    0.0032937252449447576,
+    0.009343231294450808,
+    0.029614017418895466,
+    0.038706085581085584,
+    0.07487208760074614,
+    0.08632174905040758,
+    0.04974125637235394,
+    0.01930583813205764,
+    0.03872192340180145,
+    0.23914378304622205,
+    0.07506593169702926,
+    0.03894141089263041,
+    0.05187882070504022,
+    0.09864024864024865,
+    0.040185652761872276,
+    0.02028561716061716,
+    0.013681804306804306,
+    0.05760940448440448
+   ],
+   "splits": {
+    "0": 0.48056100403661384,
+    "1": 0.4642829562036879,
+    "2": 0.47016257793696814,
+    "3": 0.46630309900126976,
+    "4": 0.4429957660902783
+   }
+  },
+  "j_post": {
+   "pass1": {
+    "macro": 0.5052833007101301,
+    "multihop": {
+     "hits": 13,
+     "n": 28
+    },
+    "multilingual": {
+     "hits": 151,
+     "n": 234
+    },
+    "typo": {
+     "hits": 74,
+     "n": 77
+    },
+    "association": {
+     "hits": 22,
+     "n": 82
+    },
+    "poetry": {
+     "hits": 12,
+     "n": 64
+    }
+   },
+   "chance": {
+    "macro": 0.06444056451678402,
+    "multihop": {
+     "hits": 2,
+     "n": 28
+    },
+    "multilingual": {
+     "hits": 12,
+     "n": 234
+    },
+    "typo": {
+     "hits": 6,
+     "n": 77
+    },
+    "association": {
+     "hits": 1,
+     "n": 82
+    },
+    "poetry": {
+     "hits": 7,
+     "n": 64
+    }
+   },
+   "deltanet_only": {
+    "macro": 0.34373894229077157,
+    "multihop": {
+     "hits": 7,
+     "n": 28
+    },
+    "multilingual": {
+     "hits": 110,
+     "n": 234
+    },
+    "typo": {
+     "hits": 43,
+     "n": 77
+    },
+    "association": {
+     "hits": 22,
+     "n": 82
+    },
+    "poetry": {
+     "hits": 11,
+     "n": 64
+    }
+   },
+   "attention_only": {
+    "macro": 0.33714566260297973,
+    "multihop": {
+     "hits": 6,
+     "n": 28
+    },
+    "multilingual": {
+     "hits": 95,
+     "n": 234
+    },
+    "typo": {
+     "hits": 74,
+     "n": 77
+    },
+    "association": {
+     "hits": 6,
+     "n": 82
+    },
+    "poetry": {
+     "hits": 2,
+     "n": 64
+    }
+   },
+   "per_block": [
+    0.0,
+    0.0,
+    0.0,
+    0.0017094017094017096,
+    0.0,
+    0.007997557997557997,
+    0.029067951019170535,
+    0.033554927457366476,
+    0.016785382639041176,
+    0.02289336679580582,
+    0.03254184839550693,
+    0.021475543426762937,
+    0.00858030858030858,
+    0.0,
+    0.0017094017094017096,
+    0.007792207792207792,
+    0.03642977110964916,
+    0.03846743534243534,
+    0.06516512789378642,
+    0.08465931933919739,
+    0.045592830272708315,
+    0.027303396129615642,
+    0.04846218314206119,
+    0.24818772013893967,
+    0.0716138282449258,
+    0.034601306552526065,
+    0.04473596356218308,
+    0.10468975468975468,
+    0.040185652761872276,
+    0.026573773448773447,
+    0.016279206904206905,
+    0.07667922355422355
+   ],
+   "splits": {
+    "0": 0.5052833007101301,
+    "1": 0.48574482766555943,
+    "2": 0.5031713797719896,
+    "3": 0.480588813286984,
+    "4": 0.46686336190909367
+   }
+  },
+  "r_pre": {
+   "pass1": {
+    "macro": 0.5264344310838214,
+    "multihop": {
+     "hits": 16,
+     "n": 28
+    },
+    "multilingual": {
+     "hits": 157,
+     "n": 234
+    },
+    "typo": {
+     "hits": 75,
+     "n": 77
+    },
+    "association": {
+     "hits": 20,
+     "n": 82
+    },
+    "poetry": {
+     "hits": 11,
+     "n": 64
+    }
+   },
+   "chance": {
+    "macro": 0.0622587185849381,
+    "multihop": {
+     "hits": 1,
+     "n": 28
+    },
+    "multilingual": {
+     "hits": 16,
+     "n": 234
+    },
+    "typo": {
+     "hits": 9,
+     "n": 77
+    },
+    "association": {
+     "hits": 1,
+     "n": 82
+    },
+    "poetry": {
+     "hits": 5,
+     "n": 64
+    }
+   },
+   "deltanet_only": {
+    "macro": 0.3706321033302741,
+    "multihop": {
+     "hits": 9,
+     "n": 28
+    },
+    "multilingual": {
+     "hits": 109,
+     "n": 234
+    },
+    "typo": {
+     "hits": 51,
+     "n": 77
+    },
+    "association": {
+     "hits": 19,
+     "n": 82
+    },
+    "poetry": {
+     "hits": 11,
+     "n": 64
+    }
+   },
+   "attention_only": {
+    "macro": 0.3530960316783488,
+    "multihop": {
+     "hits": 7,
+     "n": 28
+    },
+    "multilingual": {
+     "hits": 112,
+     "n": 234
+    },
+    "typo": {
+     "hits": 73,
+     "n": 77
+    },
+    "association": {
+     "hits": 6,
+     "n": 82
+    },
+    "poetry": {
+     "hits": 1,
+     "n": 64
+    }
+   },
+   "per_block": [
+    0.0,
+    0.0,
+    0.0,
+    0.016405816405816405,
+    0.0034188034188034192,
+    0.004273504273504274,
+    0.04524878915122817,
+    0.028438228438228443,
+    0.030368818173696223,
+    0.028659416464294513,
+    0.038514407340626854,
+    0.04579485555095311,
+    0.009435009435009436,
+    0.0008547008547008548,
+    0.0034521034521034525,
+    0.023118345069564582,
+    0.02839891307879113,
+    0.026537148488368002,
+    0.0832414959701545,
+    0.1239644586443367,
+    0.05013828481816287,
+    0.01674173556795508,
+    0.04131932599920405,
+    0.24555701750823702,
+    0.0691748038546819,
+    0.041505513456732965,
+    0.05078546961168913,
+    0.10468975468975468,
+    0.04208673271173271,
+    0.025719072594072596,
+    0.015424506049506048,
+    0.06661671661671661
+   ],
+   "splits": {
+    "0": 0.5264344310838214,
+    "1": 0.5147406286125799,
+    "2": 0.5057299915531623,
+    "3": 0.5008907335889043,
+    "4": 0.4742841846500384
+   }
+  },
+  "r_post": {
+   "pass1": {
+    "macro": 0.5128346924078632,
+    "multihop": {
+     "hits": 14,
+     "n": 28
+    },
+    "multilingual": {
+     "hits": 157,
+     "n": 234
+    },
+    "typo": {
+     "hits": 75,
+     "n": 77
+    },
+    "association": {
+     "hits": 19,
+     "n": 82
+    },
+    "poetry": {
+     "hits": 12,
+     "n": 64
+    }
+   },
+   "chance": {
+    "macro": 0.07420816818682671,
+    "multihop": {
+     "hits": 1,
+     "n": 28
+    },
+    "multilingual": {
+     "hits": 20,
+     "n": 234
+    },
+    "typo": {
+     "hits": 8,
+     "n": 77
+    },
+    "association": {
+     "hits": 3,
+     "n": 82
+    },
+    "poetry": {
+     "hits": 7,
+     "n": 64
+    }
+   },
+   "deltanet_only": {
+    "macro": 0.35914914184731256,
+    "multihop": {
+     "hits": 8,
+     "n": 28
+    },
+    "multilingual": {
+     "hits": 110,
+     "n": 234
+    },
+    "typo": {
+     "hits": 49,
+     "n": 77
+    },
+    "association": {
+     "hits": 19,
+     "n": 82
+    },
+    "poetry": {
+     "hits": 11,
+     "n": 64
+    }
+   },
+   "attention_only": {
+    "macro": 0.3499661754234925,
+    "multihop": {
+     "hits": 6,
+     "n": 28
+    },
+    "multilingual": {
+     "hits": 110,
+     "n": 234
+    },
+    "typo": {
+     "hits": 74,
+     "n": 77
+    },
+    "association": {
+     "hits": 6,
+     "n": 82
+    },
+    "poetry": {
+     "hits": 2,
+     "n": 64
+    }
+   },
+   "per_block": [
+    0.0,
+    0.0,
+    0.0,
+    0.016405816405816405,
+    0.0034188034188034192,
+    0.002564102564102564,
+    0.05215299605543509,
+    0.02657044852166803,
+    0.025240613045491096,
+    0.025365691219349756,
+    0.04895098972842875,
+    0.051114738919616966,
+    0.013741813741813741,
+    0.0008547008547008548,
+    0.0025974025974025974,
+    0.022263644214863727,
+    0.029253613933491983,
+    0.036768380670819695,
+    0.0726465353751939,
+    0.10380128848116654,
+    0.052577309208406774,
+    0.025593994420213928,
+    0.04846218314206119,
+    0.2403955123467319,
+    0.0691748038546819,
+    0.03890811085933037,
+    0.05078546961168913,
+    0.0951881451881452,
+    0.03948933011433011,
+    0.025719072594072596,
+    0.015424506049506048,
+    0.07667922355422355
+   ],
+   "splits": {
+    "0": 0.5128346924078632,
+    "1": 0.5047617186336699,
+    "2": 0.5043095370077078,
+    "3": 0.4866050193031901,
+    "4": 0.4664171956092688
+   }
+  },
+  "jpp_post": {
+   "pass1": {
+    "macro": 0.5184959857215954,
+    "multihop": {
+     "hits": 13,
+     "n": 28
+    },
+    "multilingual": {
+     "hits": 162,
+     "n": 234
+    },
+    "typo": {
+     "hits": 74,
+     "n": 77
+    },
+    "association": {
+     "hits": 21,
+     "n": 82
+    },
+    "poetry": {
+     "hits": 14,
+     "n": 64
+    }
+   },
+   "chance": {
+    "macro": 0.0806869028667809,
+    "multihop": {
+     "hits": 1,
+     "n": 28
+    },
+    "multilingual": {
+     "hits": 29,
+     "n": 234
+    },
+    "typo": {
+     "hits": 9,
+     "n": 77
+    },
+    "association": {
+     "hits": 4,
+     "n": 82
+    },
+    "poetry": {
+     "hits": 5,
+     "n": 64
+    }
+   },
+   "deltanet_only": {
+    "macro": 0.3883258086764184,
+    "multihop": {
+     "hits": 8,
+     "n": 28
+    },
+    "multilingual": {
+     "hits": 122,
+     "n": 234
+    },
+    "typo": {
+     "hits": 52,
+     "n": 77
+    },
+    "association": {
+     "hits": 21,
+     "n": 82
+    },
+    "poetry": {
+     "hits": 13,
+     "n": 64
+    }
+   },
+   "attention_only": {
+    "macro": 0.3424044366879733,
+    "multihop": {
+     "hits": 5,
+     "n": 28
+    },
+    "multilingual": {
+     "hits": 103,
+     "n": 234
+    },
+    "typo": {
+     "hits": 74,
+     "n": 77
+    },
+    "association": {
+     "hits": 7,
+     "n": 82
+    },
+    "poetry": {
+     "hits": 3,
+     "n": 64
+    }
+   },
+   "per_block": [
+    0.0,
+    0.0008547008547008548,
+    0.0,
+    0.006904206904206905,
+    0.0008547008547008548,
+    0.014013764013764012,
+    0.05503385503385503,
+    0.04449398839642742,
+    0.03844881405857016,
+    0.02378136768380671,
+    0.033718796447454985,
+    0.06479807455417211,
+    0.007692307692307693,
+    0.009468309468309469,
+    0.0032937252449447576,
+    0.022105266007705033,
+    0.034131662713979785,
+    0.025840825840825844,
+    0.06843150920894824,
+    0.09142810103175956,
+    0.04418604769214525,
+    0.030136124038563063,
+    0.04190803268547171,
+    0.23779810974932927,
+    0.06926658199524052,
+    0.042033110859330376,
+    0.05650787220909172,
+    0.10817515817515817,
+    0.04196165453787405,
+    0.022816419691419693,
+    0.013681804306804306,
+    0.07667922355422355
+   ],
+   "splits": {
+    "0": 0.5184959857215954,
+    "1": 0.5288183615165323,
+    "2": 0.5158668144186438,
+    "3": 0.5235590628883311,
+    "4": 0.5119745007702325
+   }
+  }
+ },
+ "editing": {
+  "logit": {
+   "verbal_report/main": {
+    "hits": 0,
+    "n": 137,
+    "rate": 0.0,
+    "mean_edit_norm": 3.0127638491400837,
+    "n_distinct_top_words": 21,
+    "most_common_top_word": [
+     [
+      " What",
+      16
+     ]
+    ]
+   },
+   "verbal_report/unrelated": {
+    "hits": 0,
+    "n": 137,
+    "rate": 0.0,
+    "mean_edit_norm": 3.2230863745195153,
+    "n_distinct_top_words": 20,
+    "most_common_top_word": [
+     [
+      " what",
+      19
+     ]
+    ]
+   },
+   "verbal_report/main/alpha2": {
+    "hits": 7,
+    "n": 137,
+    "rate": 0.051094890510948905,
+    "mean_edit_norm": 4.889367703973812,
+    "n_distinct_top_words": 31,
+    "most_common_top_word": [
+     [
+      " What",
+      16
+     ]
+    ]
+   },
+   "verbal_report/curve": {
+    "8": {
+     "hits": 0,
+     "n": 137,
+     "rate": 0.0,
+     "mean_edit_norm": 1.2406381238115964,
+     "n_distinct_top_words": 19,
+     "most_common_top_word": [
+      [
+       " what",
+       46
+      ]
+     ]
+    },
+    "16": {
+     "hits": 0,
+     "n": 137,
+     "rate": 0.0,
+     "mean_edit_norm": 1.6199555627621003,
+     "n_distinct_top_words": 19,
+     "most_common_top_word": [
+      [
+       " what",
+       35
+      ]
+     ]
+    },
+    "32": {
+     "hits": 0,
+     "n": 137,
+     "rate": 0.0,
+     "mean_edit_norm": 2.2256928569208965,
+     "n_distinct_top_words": 21,
+     "most_common_top_word": [
+      [
+       " what",
+       24
+      ]
+     ]
+    },
+    "64": {
+     "hits": 0,
+     "n": 137,
+     "rate": 0.0,
+     "mean_edit_norm": 3.0127638491400837,
+     "n_distinct_top_words": 21,
+     "most_common_top_word": [
+      [
+       " What",
+       16
+      ]
+     ]
+    },
+    "128": {
+     "hits": 0,
+     "n": 137,
+     "rate": 0.0,
+     "mean_edit_norm": 3.922274316314363,
+     "n_distinct_top_words": 18,
+     "most_common_top_word": [
+      [
+       " what",
+       16
+      ]
+     ]
+    }
+   },
+   "replacement/main": {
+    "hits": 11,
+    "n": 56,
+    "rate": 0.19642857142857142,
+    "mean_edit_norm": 3.9550377130508423,
+    "n_distinct_top_words": 43,
+    "most_common_top_word": [
+     [
+      " the",
+      4
+     ]
+    ]
+   },
+   "replacement/unrelated": {
+    "hits": 1,
+    "n": 56,
+    "rate": 0.017857142857142856,
+    "mean_edit_norm": 4.409565504108157,
+    "n_distinct_top_words": 47,
+    "most_common_top_word": [
+     [
+      " the",
+      5
+     ]
+    ]
+   },
+   "replacement/answer": {
+    "hits": 6,
+    "n": 56,
+    "rate": 0.10714285714285714,
+    "mean_edit_norm": 2.9942927339247296,
+    "n_distinct_top_words": 44,
+    "most_common_top_word": [
+     [
+      " the",
+      4
+     ]
+    ]
+   },
+   "replacement/main/alpha2": {
+    "hits": 21,
+    "n": 56,
+    "rate": 0.375,
+    "mean_edit_norm": 6.506798718656812,
+    "n_distinct_top_words": 44,
+    "most_common_top_word": [
+     [
+      " the",
+      4
+     ]
+    ]
+   },
+   "replacement/curve": {
+    "8": {
+     "hits": 7,
+     "n": 56,
+     "rate": 0.125,
+     "mean_edit_norm": 2.529433752809252,
+     "n_distinct_top_words": 43,
+     "most_common_top_word": [
+      [
+       " the",
+       4
+      ]
+     ]
+    },
+    "16": {
+     "hits": 7,
+     "n": 56,
+     "rate": 0.125,
+     "mean_edit_norm": 2.942337840795517,
+     "n_distinct_top_words": 43,
+     "most_common_top_word": [
+      [
+       " the",
+       4
+      ]
+     ]
+    },
+    "32": {
+     "hits": 8,
+     "n": 56,
+     "rate": 0.14285714285714285,
+     "mean_edit_norm": 3.3784866631031036,
+     "n_distinct_top_words": 43,
+     "most_common_top_word": [
+      [
+       " the",
+       4
+      ]
+     ]
+    },
+    "64": {
+     "hits": 11,
+     "n": 56,
+     "rate": 0.19642857142857142,
+     "mean_edit_norm": 3.9550377130508423,
+     "n_distinct_top_words": 43,
+     "most_common_top_word": [
+      [
+       " the",
+       4
+      ]
+     ]
+    },
+    "128": {
+     "hits": 11,
+     "n": 56,
+     "rate": 0.19642857142857142,
+     "mean_edit_norm": 4.748673720019204,
+     "n_distinct_top_words": 43,
+     "most_common_top_word": [
+      [
+       " the",
+       4
+      ]
+     ]
+    }
+   },
+   "share_attention_heads_edited": 0.1509943181818182,
+   "n_skipped_heads": 0
+  },
+  "j_pre": {
+   "verbal_report/main": {
+    "hits": 2,
+    "n": 137,
+    "rate": 0.014598540145985401,
+    "mean_edit_norm": 3.207680881458477,
+    "n_distinct_top_words": 27,
+    "most_common_top_word": [
+     [
+      " What",
+      18
+     ]
+    ]
+   },
+   "verbal_report/unrelated": {
+    "hits": 0,
+    "n": 137,
+    "rate": 0.0,
+    "mean_edit_norm": 4.316014147152866,
+    "n_distinct_top_words": 22,
+    "most_common_top_word": [
+     [
+      " what",
+      45
+     ]
+    ]
+   },
+   "verbal_report/main/alpha2": {
+    "hits": 28,
+    "n": 137,
+    "rate": 0.20437956204379562,
+    "mean_edit_norm": 5.800580435425696,
+    "n_distinct_top_words": 53,
+    "most_common_top_word": [
+     [
+      " What",
+      13
+     ]
+    ]
+   },
+   "verbal_report/curve": {
+    "8": {
+     "hits": 1,
+     "n": 137,
+     "rate": 0.0072992700729927005,
+     "mean_edit_norm": 1.285726941197458,
+     "n_distinct_top_words": 17,
+     "most_common_top_word": [
+      [
+       " what",
+       48
+      ]
+     ]
+    },
+    "16": {
+     "hits": 1,
+     "n": 137,
+     "rate": 0.0072992700729927005,
+     "mean_edit_norm": 1.7237558334413237,
+     "n_distinct_top_words": 21,
+     "most_common_top_word": [
+      [
+       " what",
+       29
+      ]
+     ]
+    },
+    "32": {
+     "hits": 1,
+     "n": 137,
+     "rate": 0.0072992700729927005,
+     "mean_edit_norm": 2.205167558071387,
+     "n_distinct_top_words": 23,
+     "most_common_top_word": [
+      [
+       " what",
+       28
+      ]
+     ]
+    },
+    "64": {
+     "hits": 2,
+     "n": 137,
+     "rate": 0.014598540145985401,
+     "mean_edit_norm": 3.207680881458477,
+     "n_distinct_top_words": 27,
+     "most_common_top_word": [
+      [
+       " What",
+       18
+      ]
+     ]
+    },
+    "128": {
+     "hits": 6,
+     "n": 137,
+     "rate": 0.043795620437956206,
+     "mean_edit_norm": 4.157600736966098,
+     "n_distinct_top_words": 33,
+     "most_common_top_word": [
+      [
+       " What",
+       18
+      ]
+     ]
+    }
+   },
+   "replacement/main": {
+    "hits": 21,
+    "n": 56,
+    "rate": 0.375,
+    "mean_edit_norm": 4.174627223185131,
+    "n_distinct_top_words": 44,
+    "most_common_top_word": [
+     [
+      "1",
+      3
+     ]
+    ]
+   },
+   "replacement/unrelated": {
+    "hits": 2,
+    "n": 56,
+    "rate": 0.03571428571428571,
+    "mean_edit_norm": 6.697728719030108,
+    "n_distinct_top_words": 43,
+    "most_common_top_word": [
+     [
+      " the",
+      8
+     ]
+    ]
+   },
+   "replacement/answer": {
+    "hits": 15,
+    "n": 56,
+    "rate": 0.26785714285714285,
+    "mean_edit_norm": 3.3474898423467363,
+    "n_distinct_top_words": 44,
+    "most_common_top_word": [
+     [
+      " the",
+      4
+     ]
+    ]
+   },
+   "replacement/main/alpha2": {
+    "hits": 33,
+    "n": 56,
+    "rate": 0.5892857142857143,
+    "mean_edit_norm": 7.8578621830259054,
+    "n_distinct_top_words": 47,
+    "most_common_top_word": [
+     [
+      "1",
+      3
+     ]
+    ]
+   },
+   "replacement/curve": {
+    "8": {
+     "hits": 17,
+     "n": 56,
+     "rate": 0.30357142857142855,
+     "mean_edit_norm": 2.551141696316855,
+     "n_distinct_top_words": 44,
+     "most_common_top_word": [
+      [
+       " the",
+       4
+      ]
+     ]
+    },
+    "16": {
+     "hits": 18,
+     "n": 56,
+     "rate": 0.32142857142857145,
+     "mean_edit_norm": 3.106284045747348,
+     "n_distinct_top_words": 44,
+     "most_common_top_word": [
+      [
+       "1",
+       3
+      ]
+     ]
+    },
+    "32": {
+     "hits": 18,
+     "n": 56,
+     "rate": 0.32142857142857145,
+     "mean_edit_norm": 3.610281910215105,
+     "n_distinct_top_words": 44,
+     "most_common_top_word": [
+      [
+       "1",
+       3
+      ]
+     ]
+    },
+    "64": {
+     "hits": 21,
+     "n": 56,
+     "rate": 0.375,
+     "mean_edit_norm": 4.174627223185131,
+     "n_distinct_top_words": 44,
+     "most_common_top_word": [
+      [
+       "1",
+       3
+      ]
+     ]
+    },
+    "128": {
+     "hits": 21,
+     "n": 56,
+     "rate": 0.375,
+     "mean_edit_norm": 4.867088411535535,
+     "n_distinct_top_words": 44,
+     "most_common_top_word": [
+      [
+       "4",
+       4
+      ]
+     ]
+    }
+   },
+   "share_attention_heads_edited": 0.22052556818181818,
+   "n_skipped_heads": 0
+  },
+  "j_post": {
+   "verbal_report/main": {
+    "hits": 1,
+    "n": 137,
+    "rate": 0.0072992700729927005,
+    "mean_edit_norm": 2.968354978700624,
+    "n_distinct_top_words": 28,
+    "most_common_top_word": [
+     [
+      " what",
+      23
+     ]
+    ]
+   },
+   "verbal_report/unrelated": {
+    "hits": 0,
+    "n": 137,
+    "rate": 0.0,
+    "mean_edit_norm": 4.068561888089145,
+    "n_distinct_top_words": 22,
+    "most_common_top_word": [
+     [
+      " what",
+      46
+     ]
+    ]
+   },
+   "verbal_report/main/alpha2": {
+    "hits": 27,
+    "n": 137,
+    "rate": 0.19708029197080293,
+    "mean_edit_norm": 5.3703228000306735,
+    "n_distinct_top_words": 51,
+    "most_common_top_word": [
+     [
+      " Doctor",
+      12
+     ]
+    ]
+   },
+   "verbal_report/curve": {
+    "8": {
+     "hits": 1,
+     "n": 137,
+     "rate": 0.0072992700729927005,
+     "mean_edit_norm": 1.200030595934304,
+     "n_distinct_top_words": 17,
+     "most_common_top_word": [
+      [
+       " what",
+       38
+      ]
+     ]
+    },
+    "16": {
+     "hits": 1,
+     "n": 137,
+     "rate": 0.0072992700729927005,
+     "mean_edit_norm": 1.5837989606126381,
+     "n_distinct_top_words": 21,
+     "most_common_top_word": [
+      [
+       " what",
+       27
+      ]
+     ]
+    },
+    "32": {
+     "hits": 1,
+     "n": 137,
+     "rate": 0.0072992700729927005,
+     "mean_edit_norm": 2.17729954475904,
+     "n_distinct_top_words": 23,
+     "most_common_top_word": [
+      [
+       " what",
+       23
+      ]
+     ]
+    },
+    "64": {
+     "hits": 1,
+     "n": 137,
+     "rate": 0.0072992700729927005,
+     "mean_edit_norm": 2.968354978700624,
+     "n_distinct_top_words": 28,
+     "most_common_top_word": [
+      [
+       " what",
+       23
+      ]
+     ]
+    },
+    "128": {
+     "hits": 5,
+     "n": 137,
+     "rate": 0.0364963503649635,
+     "mean_edit_norm": 4.085686140686926,
+     "n_distinct_top_words": 33,
+     "most_common_top_word": [
+      [
+       " What",
+       14
+      ]
+     ]
+    }
+   },
+   "replacement/main": {
+    "hits": 20,
+    "n": 56,
+    "rate": 0.35714285714285715,
+    "mean_edit_norm": 4.143803553921836,
+    "n_distinct_top_words": 44,
+    "most_common_top_word": [
+     [
+      "4",
+      4
+     ]
+    ]
+   },
+   "replacement/unrelated": {
+    "hits": 3,
+    "n": 56,
+    "rate": 0.05357142857142857,
+    "mean_edit_norm": 6.48873627611569,
+    "n_distinct_top_words": 43,
+    "most_common_top_word": [
+     [
+      " the",
+      8
+     ]
+    ]
+   },
+   "replacement/answer": {
+    "hits": 13,
+    "n": 56,
+    "rate": 0.23214285714285715,
+    "mean_edit_norm": 3.288198886173112,
+    "n_distinct_top_words": 45,
+    "most_common_top_word": [
+     [
+      " the",
+      4
+     ]
+    ]
+   },
+   "replacement/main/alpha2": {
+    "hits": 32,
+    "n": 56,
+    "rate": 0.5714285714285714,
+    "mean_edit_norm": 7.725163068090167,
+    "n_distinct_top_words": 46,
+    "most_common_top_word": [
+     [
+      "1",
+      3
+     ]
+    ]
+   },
+   "replacement/curve": {
+    "8": {
+     "hits": 17,
+     "n": 56,
+     "rate": 0.30357142857142855,
+     "mean_edit_norm": 2.552249879709312,
+     "n_distinct_top_words": 44,
+     "most_common_top_word": [
+      [
+       "1",
+       3
+      ]
+     ]
+    },
+    "16": {
+     "hits": 18,
+     "n": 56,
+     "rate": 0.32142857142857145,
+     "mean_edit_norm": 3.0883251215730394,
+     "n_distinct_top_words": 44,
+     "most_common_top_word": [
+      [
+       "1",
+       3
+      ]
+     ]
+    },
+    "32": {
+     "hits": 18,
+     "n": 56,
+     "rate": 0.32142857142857145,
+     "mean_edit_norm": 3.599833132965224,
+     "n_distinct_top_words": 44,
+     "most_common_top_word": [
+      [
+       "1",
+       3
+      ]
+     ]
+    },
+    "64": {
+     "hits": 20,
+     "n": 56,
+     "rate": 0.35714285714285715,
+     "mean_edit_norm": 4.143803553921836,
+     "n_distinct_top_words": 44,
+     "most_common_top_word": [
+      [
+       "4",
+       4
+      ]
+     ]
+    },
+    "128": {
+     "hits": 20,
+     "n": 56,
+     "rate": 0.35714285714285715,
+     "mean_edit_norm": 4.85026712502752,
+     "n_distinct_top_words": 44,
+     "most_common_top_word": [
+      [
+       "4",
+       4
+      ]
+     ]
+    }
+   },
+   "share_attention_heads_edited": 0.21676136363636364,
+   "n_skipped_heads": 0
+  },
+  "r_pre": {
+   "verbal_report/main": {
+    "hits": 2,
+    "n": 137,
+    "rate": 0.014598540145985401,
+    "mean_edit_norm": 3.600747623582826,
+    "n_distinct_top_words": 30,
+    "most_common_top_word": [
+     [
+      " What",
+      15
+     ]
+    ]
+   },
+   "verbal_report/unrelated": {
+    "hits": 0,
+    "n": 137,
+    "rate": 0.0,
+    "mean_edit_norm": 4.216535750966873,
+    "n_distinct_top_words": 21,
+    "most_common_top_word": [
+     [
+      " what",
+      41
+     ]
+    ]
+   },
+   "verbal_report/main/alpha2": {
+    "hits": 32,
+    "n": 137,
+    "rate": 0.23357664233576642,
+    "mean_edit_norm": 6.244455584644401,
+    "n_distinct_top_words": 56,
+    "most_common_top_word": [
+     [
+      " What",
+      19
+     ]
+    ]
+   },
+   "verbal_report/curve": {
+    "8": {
+     "hits": 1,
+     "n": 137,
+     "rate": 0.0072992700729927005,
+     "mean_edit_norm": 1.2844622137337705,
+     "n_distinct_top_words": 18,
+     "most_common_top_word": [
+      [
+       " what",
+       48
+      ]
+     ]
+    },
+    "16": {
+     "hits": 1,
+     "n": 137,
+     "rate": 0.0072992700729927005,
+     "mean_edit_norm": 1.782215516497619,
+     "n_distinct_top_words": 23,
+     "most_common_top_word": [
+      [
+       " what",
+       29
+      ]
+     ]
+    },
+    "32": {
+     "hits": 1,
+     "n": 137,
+     "rate": 0.0072992700729927005,
+     "mean_edit_norm": 2.5076265561319615,
+     "n_distinct_top_words": 25,
+     "most_common_top_word": [
+      [
+       " what",
+       22
+      ]
+     ]
+    },
+    "64": {
+     "hits": 2,
+     "n": 137,
+     "rate": 0.014598540145985401,
+     "mean_edit_norm": 3.600747623582826,
+     "n_distinct_top_words": 30,
+     "most_common_top_word": [
+      [
+       " What",
+       15
+      ]
+     ]
+    },
+    "128": {
+     "hits": 9,
+     "n": 137,
+     "rate": 0.06569343065693431,
+     "mean_edit_norm": 4.563581219554818,
+     "n_distinct_top_words": 33,
+     "most_common_top_word": [
+      [
+       " Doctor",
+       13
+      ]
+     ]
+    }
+   },
+   "replacement/main": {
+    "hits": 18,
+    "n": 56,
+    "rate": 0.32142857142857145,
+    "mean_edit_norm": 4.1614885330200195,
+    "n_distinct_top_words": 43,
+    "most_common_top_word": [
+     [
+      "4",
+      4
+     ]
+    ]
+   },
+   "replacement/unrelated": {
+    "hits": 4,
+    "n": 56,
+    "rate": 0.07142857142857142,
+    "mean_edit_norm": 6.03285340326173,
+    "n_distinct_top_words": 45,
+    "most_common_top_word": [
+     [
+      " the",
+      6
+     ]
+    ]
+   },
+   "replacement/answer": {
+    "hits": 13,
+    "n": 56,
+    "rate": 0.23214285714285715,
+    "mean_edit_norm": 3.295229896903038,
+    "n_distinct_top_words": 43,
+    "most_common_top_word": [
+     [
+      " the",
+      4
+     ]
+    ]
+   },
+   "replacement/main/alpha2": {
+    "hits": 32,
+    "n": 56,
+    "rate": 0.5714285714285714,
+    "mean_edit_norm": 7.567406841686794,
+    "n_distinct_top_words": 46,
+    "most_common_top_word": [
+     [
+      "1",
+      3
+     ]
+    ]
+   },
+   "replacement/curve": {
+    "8": {
+     "hits": 17,
+     "n": 56,
+     "rate": 0.30357142857142855,
+     "mean_edit_norm": 2.607953249343804,
+     "n_distinct_top_words": 44,
+     "most_common_top_word": [
+      [
+       " the",
+       4
+      ]
+     ]
+    },
+    "16": {
+     "hits": 19,
+     "n": 56,
+     "rate": 0.3392857142857143,
+     "mean_edit_norm": 3.1120312778013095,
+     "n_distinct_top_words": 44,
+     "most_common_top_word": [
+      [
+       "1",
+       3
+      ]
+     ]
+    },
+    "32": {
+     "hits": 19,
+     "n": 56,
+     "rate": 0.3392857142857143,
+     "mean_edit_norm": 3.63201005756855,
+     "n_distinct_top_words": 44,
+     "most_common_top_word": [
+      [
+       "1",
+       3
+      ]
+     ]
+    },
+    "64": {
+     "hits": 18,
+     "n": 56,
+     "rate": 0.32142857142857145,
+     "mean_edit_norm": 4.1614885330200195,
+     "n_distinct_top_words": 43,
+     "most_common_top_word": [
+      [
+       "4",
+       4
+      ]
+     ]
+    },
+    "128": {
+     "hits": 20,
+     "n": 56,
+     "rate": 0.35714285714285715,
+     "mean_edit_norm": 4.901147757257734,
+     "n_distinct_top_words": 43,
+     "most_common_top_word": [
+      [
+       "1",
+       4
+      ]
+     ]
+    }
+   },
+   "share_attention_heads_edited": 0.2237215909090909,
+   "n_skipped_heads": 0
+  },
+  "r_post": {
+   "verbal_report/main": {
+    "hits": 3,
+    "n": 137,
+    "rate": 0.021897810218978103,
+    "mean_edit_norm": 3.4467756052086824,
+    "n_distinct_top_words": 27,
+    "most_common_top_word": [
+     [
+      " What",
+      16
+     ]
+    ]
+   },
+   "verbal_report/unrelated": {
+    "hits": 0,
+    "n": 137,
+    "rate": 0.0,
+    "mean_edit_norm": 4.064620084136072,
+    "n_distinct_top_words": 26,
+    "most_common_top_word": [
+     [
+      " what",
+      40
+     ]
+    ]
+   },
+   "verbal_report/main/alpha2": {
+    "hits": 31,
+    "n": 137,
+    "rate": 0.22627737226277372,
+    "mean_edit_norm": 5.955710090859963,
+    "n_distinct_top_words": 53,
+    "most_common_top_word": [
+     [
+      " What",
+      19
+     ]
+    ]
+   },
+   "verbal_report/curve": {
+    "8": {
+     "hits": 1,
+     "n": 137,
+     "rate": 0.0072992700729927005,
+     "mean_edit_norm": 1.308035490069076,
+     "n_distinct_top_words": 18,
+     "most_common_top_word": [
+      [
+       " what",
+       41
+      ]
+     ]
+    },
+    "16": {
+     "hits": 1,
+     "n": 137,
+     "rate": 0.0072992700729927005,
+     "mean_edit_norm": 1.744217848690757,
+     "n_distinct_top_words": 22,
+     "most_common_top_word": [
+      [
+       " what",
+       29
+      ]
+     ]
+    },
+    "32": {
+     "hits": 1,
+     "n": 137,
+     "rate": 0.0072992700729927005,
+     "mean_edit_norm": 2.509740872104673,
+     "n_distinct_top_words": 24,
+     "most_common_top_word": [
+      [
+       " what",
+       21
+      ]
+     ]
+    },
+    "64": {
+     "hits": 3,
+     "n": 137,
+     "rate": 0.021897810218978103,
+     "mean_edit_norm": 3.4467756052086824,
+     "n_distinct_top_words": 27,
+     "most_common_top_word": [
+      [
+       " What",
+       16
+      ]
+     ]
+    },
+    "128": {
+     "hits": 7,
+     "n": 137,
+     "rate": 0.051094890510948905,
+     "mean_edit_norm": 4.3681070038872045,
+     "n_distinct_top_words": 27,
+     "most_common_top_word": [
+      [
+       " Doctor",
+       13
+      ]
+     ]
+    }
+   },
+   "replacement/main": {
+    "hits": 17,
+    "n": 56,
+    "rate": 0.30357142857142855,
+    "mean_edit_norm": 4.147378108331135,
+    "n_distinct_top_words": 44,
+    "most_common_top_word": [
+     [
+      "4",
+      4
+     ]
+    ]
+   },
+   "replacement/unrelated": {
+    "hits": 4,
+    "n": 56,
+    "rate": 0.07142857142857142,
+    "mean_edit_norm": 5.922148274523871,
+    "n_distinct_top_words": 43,
+    "most_common_top_word": [
+     [
+      " the",
+      6
+     ]
+    ]
+   },
+   "replacement/answer": {
+    "hits": 12,
+    "n": 56,
+    "rate": 0.21428571428571427,
+    "mean_edit_norm": 3.2580549865961075,
+    "n_distinct_top_words": 42,
+    "most_common_top_word": [
+     [
+      " the",
+      4
+     ]
+    ]
+   },
+   "replacement/main/alpha2": {
+    "hits": 32,
+    "n": 56,
+    "rate": 0.5714285714285714,
+    "mean_edit_norm": 7.48311151776995,
+    "n_distinct_top_words": 46,
+    "most_common_top_word": [
+     [
+      "1",
+      3
+     ]
+    ]
+   },
+   "replacement/curve": {
+    "8": {
+     "hits": 16,
+     "n": 56,
+     "rate": 0.2857142857142857,
+     "mean_edit_norm": 2.620381310582161,
+     "n_distinct_top_words": 45,
+     "most_common_top_word": [
+      [
+       "1",
+       3
+      ]
+     ]
+    },
+    "16": {
+     "hits": 19,
+     "n": 56,
+     "rate": 0.3392857142857143,
+     "mean_edit_norm": 3.1042023513998305,
+     "n_distinct_top_words": 44,
+     "most_common_top_word": [
+      [
+       "1",
+       3
+      ]
+     ]
+    },
+    "32": {
+     "hits": 19,
+     "n": 56,
+     "rate": 0.3392857142857143,
+     "mean_edit_norm": 3.6137243445430483,
+     "n_distinct_top_words": 44,
+     "most_common_top_word": [
+      [
+       "1",
+       3
+      ]
+     ]
+    },
+    "64": {
+     "hits": 17,
+     "n": 56,
+     "rate": 0.30357142857142855,
+     "mean_edit_norm": 4.147378108331135,
+     "n_distinct_top_words": 44,
+     "most_common_top_word": [
+      [
+       "4",
+       4
+      ]
+     ]
+    },
+    "128": {
+     "hits": 20,
+     "n": 56,
+     "rate": 0.35714285714285715,
+     "mean_edit_norm": 4.872646148715701,
+     "n_distinct_top_words": 43,
+     "most_common_top_word": [
+      [
+       "1",
+       4
+      ]
+     ]
+    }
+   },
+   "share_attention_heads_edited": 0.21413352272727273,
+   "n_skipped_heads": 0
+  },
+  "jpp_post": {
+   "verbal_report/main": {
+    "hits": 2,
+    "n": 137,
+    "rate": 0.014598540145985401,
+    "mean_edit_norm": 3.0922616911630563,
+    "n_distinct_top_words": 25,
+    "most_common_top_word": [
+     [
+      " What",
+      22
+     ]
+    ]
+   },
+   "verbal_report/unrelated": {
+    "hits": 0,
+    "n": 137,
+    "rate": 0.0,
+    "mean_edit_norm": 3.7988641035817836,
+    "n_distinct_top_words": 25,
+    "most_common_top_word": [
+     [
+      " what",
+      38
+     ]
+    ]
+   },
+   "verbal_report/main/alpha2": {
+    "hits": 22,
+    "n": 137,
+    "rate": 0.16058394160583941,
+    "mean_edit_norm": 5.3334650297234525,
+    "n_distinct_top_words": 42,
+    "most_common_top_word": [
+     [
+      " What",
+      28
+     ]
+    ]
+   },
+   "verbal_report/curve": {
+    "8": {
+     "hits": 0,
+     "n": 137,
+     "rate": 0.0,
+     "mean_edit_norm": 1.4743546071278788,
+     "n_distinct_top_words": 20,
+     "most_common_top_word": [
+      [
+       " what",
+       31
+      ]
+     ]
+    },
+    "16": {
+     "hits": 0,
+     "n": 137,
+     "rate": 0.0,
+     "mean_edit_norm": 1.8352365654750462,
+     "n_distinct_top_words": 24,
+     "most_common_top_word": [
+      [
+       " what",
+       29
+      ]
+     ]
+    },
+    "32": {
+     "hits": 1,
+     "n": 137,
+     "rate": 0.0072992700729927005,
+     "mean_edit_norm": 2.3862763303909857,
+     "n_distinct_top_words": 24,
+     "most_common_top_word": [
+      [
+       " what",
+       23
+      ]
+     ]
+    },
+    "64": {
+     "hits": 2,
+     "n": 137,
+     "rate": 0.014598540145985401,
+     "mean_edit_norm": 3.0922616911630563,
+     "n_distinct_top_words": 25,
+     "most_common_top_word": [
+      [
+       " What",
+       22
+      ]
+     ]
+    },
+    "128": {
+     "hits": 2,
+     "n": 137,
+     "rate": 0.014598540145985401,
+     "mean_edit_norm": 4.069631188455289,
+     "n_distinct_top_words": 23,
+     "most_common_top_word": [
+      [
+       " What",
+       27
+      ]
+     ]
+    }
+   },
+   "replacement/main": {
+    "hits": 18,
+    "n": 56,
+    "rate": 0.32142857142857145,
+    "mean_edit_norm": 3.972850433417729,
+    "n_distinct_top_words": 43,
+    "most_common_top_word": [
+     [
+      "4",
+      4
+     ]
+    ]
+   },
+   "replacement/unrelated": {
+    "hits": 3,
+    "n": 56,
+    "rate": 0.05357142857142857,
+    "mean_edit_norm": 5.344211425100054,
+    "n_distinct_top_words": 43,
+    "most_common_top_word": [
+     [
+      " the",
+      6
+     ]
+    ]
+   },
+   "replacement/answer": {
+    "hits": 12,
+    "n": 56,
+    "rate": 0.21428571428571427,
+    "mean_edit_norm": 3.138417976243155,
+    "n_distinct_top_words": 44,
+    "most_common_top_word": [
+     [
+      " the",
+      3
+     ]
+    ]
+   },
+   "replacement/main/alpha2": {
+    "hits": 29,
+    "n": 56,
+    "rate": 0.5178571428571429,
+    "mean_edit_norm": 7.052173205784389,
+    "n_distinct_top_words": 46,
+    "most_common_top_word": [
+     [
+      "1",
+      3
+     ]
+    ]
+   },
+   "replacement/curve": {
+    "8": {
+     "hits": 15,
+     "n": 56,
+     "rate": 0.26785714285714285,
+     "mean_edit_norm": 2.51185274549893,
+     "n_distinct_top_words": 45,
+     "most_common_top_word": [
+      [
+       "1",
+       3
+      ]
+     ]
+    },
+    "16": {
+     "hits": 18,
+     "n": 56,
+     "rate": 0.32142857142857145,
+     "mean_edit_norm": 2.9977477991155217,
+     "n_distinct_top_words": 44,
+     "most_common_top_word": [
+      [
+       "1",
+       3
+      ]
+     ]
+    },
+    "32": {
+     "hits": 19,
+     "n": 56,
+     "rate": 0.3392857142857143,
+     "mean_edit_norm": 3.4492401778697968,
+     "n_distinct_top_words": 44,
+     "most_common_top_word": [
+      [
+       "1",
+       3
+      ]
+     ]
+    },
+    "64": {
+     "hits": 18,
+     "n": 56,
+     "rate": 0.32142857142857145,
+     "mean_edit_norm": 3.972850433417729,
+     "n_distinct_top_words": 43,
+     "most_common_top_word": [
+      [
+       "4",
+       4
+      ]
+     ]
+    },
+    "128": {
+     "hits": 20,
+     "n": 56,
+     "rate": 0.35714285714285715,
+     "mean_edit_norm": 4.714286493403571,
+     "n_distinct_top_words": 43,
+     "most_common_top_word": [
+      [
+       "4",
+       4
+      ]
+     ]
+    }
+   },
+   "share_attention_heads_edited": 0.19389204545454544,
+   "n_skipped_heads": 0
+  }
+ }
+}
