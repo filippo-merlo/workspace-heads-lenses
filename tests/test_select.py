@@ -41,3 +41,18 @@ def test_router_recovers_separated_clusters():
     for group in labels.reshape(3, 40):
         assert group.unique().numel() == 1
     assert labels.reshape(3, 40)[:, 0].unique().numel() == 3
+
+
+def test_routers_round_trip_through_a_file(tmp_path):
+    from whlens.router import BlockRouter, load_routers, save_routers
+
+    generator = torch.Generator().manual_seed(0)
+    routers = {b: BlockRouter(mean=torch.randn(6, generator=generator),
+                              components=torch.randn(6, 3, generator=generator),
+                              centroids=torch.randn(4, 3, generator=generator)) for b in (0, 2)}
+    save_routers(routers, tmp_path / "r.safetensors", {"n": 1})
+    loaded, info = load_routers(tmp_path / "r.safetensors")
+    assert info == {"n": 1} and sorted(loaded) == [0, 2]
+    points = torch.randn(10, 6, generator=generator)
+    for b in routers:
+        assert torch.equal(loaded[b].assign(points), routers[b].assign(points))

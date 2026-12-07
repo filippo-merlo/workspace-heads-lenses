@@ -102,3 +102,36 @@ def fit_block_router(activations: torch.Tensor, jpp_config: dict) -> BlockRouter
         tolerance=jpp_config["kmeans_tolerance"],
     )
     return BlockRouter(mean=mean, components=components, centroids=centroids)
+
+
+def save_routers(routers: dict[int, BlockRouter], path, metadata: dict) -> None:
+    """Write the routers of several blocks to one safetensors file."""
+    import json
+
+    from safetensors.torch import save_file
+
+    tensors = {}
+    for block, router in routers.items():
+        tensors[f"mean.{block}"] = router.mean.contiguous().cpu()
+        tensors[f"components.{block}"] = router.components.contiguous().cpu()
+        tensors[f"centroids.{block}"] = router.centroids.contiguous().cpu()
+    save_file(tensors, str(path), metadata={"info": json.dumps(metadata)})
+
+
+def load_routers(path) -> tuple[dict[int, BlockRouter], dict]:
+    """The routers and metadata written by :func:`save_routers`."""
+    import json
+
+    from safetensors import safe_open
+    from safetensors.torch import load_file
+
+    with safe_open(str(path), framework="pt") as handle:
+        info = json.loads(handle.metadata()["info"])
+    tensors = load_file(str(path))
+    blocks = sorted({int(key.split(".")[1]) for key in tensors})
+    routers = {
+        b: BlockRouter(mean=tensors[f"mean.{b}"], components=tensors[f"components.{b}"],
+                       centroids=tensors[f"centroids.{b}"])
+        for b in blocks
+    }
+    return routers, info
