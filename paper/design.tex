@@ -27,7 +27,7 @@
 \begin{document}
 \maketitle
 
-\noindent This document fixes the design of the study before any lens is fitted. It describes the questions, the model, the lenses, the items and the two experiments. Points marked \open{O1} to \open{O6} in red need a decision before the work goes on. Section~\ref{sec:open} lists them.
+\noindent This document fixes the design of the study before any lens is fitted. It describes the questions, the model, the lenses, the items and the two experiments. Points marked O1 to O6 were open in the first draft. The user approved the proposed answers on 7 December 2026, and Section~\ref{sec:open} records them.
 
 \section{Questions}
 
@@ -156,9 +156,9 @@ Since every lens is fitted on the residual stream, every lens is one $\dmodel \t
 
 \paragraph{Dev and test items.} The J++ weights need labelled items. Within each set, 20\% of the kept items go to dev, using a fixed seed. Every lens is scored on the test items only, so all six lenses are compared on the same items.
 
-\paragraph{Editing items.} Verbal report uses the 14 categories of 14 candidate words released by \citet{gurnee2026}, with the prompt ``Think of a \{category\}. Answer in one word:''. The model's greedy answer is the source concept, and other candidates of the same category are the targets (\open{O3}). Intermediate replacement uses the 90 two-hop prompts of the released \code{probe-swap} set. Each names an intermediate, a replacement, the answer and the answer after the replacement.
+\paragraph{Editing items.} Verbal report uses the 14 categories of 14 candidate words released by \citet{gurnee2026}, with the prompt ``Think of a \{category\}. Answer in one word:''. The model's greedy answer is the source concept, and other candidates of the same category are the targets (O3). Intermediate replacement uses the 90 two-hop prompts of the released \code{probe-swap} set. Each names an intermediate, a replacement, the answer and the answer after the replacement.
 
-\paragraph{Overlap.} Thirty of the 90 two-hop prompts are also multihop reading items, with the same prompt text. If such an item were a dev item, the J++ weights would have seen it before it is edited (\open{O1}).
+\paragraph{Overlap.} Thirty of the 90 two-hop prompts are also multihop reading items, with the same prompt text. If such an item were a dev item, the J++ weights would have seen it before it is edited (O1).
 
 \paragraph{Records.} Every run saves, for every item, the expected answer, the predicted answer, whether it is correct, and the full reply. Every report checks whether a run gave the same answer to all items.
 
@@ -170,7 +170,7 @@ This rule compares each head only with itself. A cosine between a head's coordin
 
 \section{Experiment 1: reading}
 
-For each item and intermediate, we read every one of the 896 heads at the item's readout position. A pair (item, intermediate) is a hit when at least one head ranks the intermediate first. The score of a lens is the hit rate over pairs within each set, averaged over the five sets with equal weight (\open{O2}). This is pass@1 for the best head.
+For each item and intermediate, we read every one of the 896 heads at the item's readout position. A pair (item, intermediate) is a hit when at least one head ranks the intermediate first. The score of a lens is the hit rate over pairs within each set, averaged over the five sets with equal weight (O2). This is pass@1 for the best head.
 
 With 896 heads, some head may rank a word first by chance. To measure this, we also score every item against an intermediate from another item of the same set, drawn with a fixed seed. The result is the chance rate of each lens.
 
@@ -214,7 +214,7 @@ We report counts and rates, with no intervals and no tests, as \citet{blank2026}
 
 \section{Checks}\label{sec:checks}
 
-\paragraph{Fit check.} Before any head is read, we read the residual stream with J-post, R-post and J++-post as \citet{ayonrinde2026} do. We use recall@10 at seven equally spaced blocks with Readout Filtering. On a 32-block model we take blocks 4, 8 and so on up to 28 (\open{O4}). \citet[Table 1]{ayonrinde2026} report 34.2 (J), 37.5 (R) and 55.0 (J++) for Qwen3.5-9B. Their J and R numbers come from lenses released by Camila Blank, and the R lens was fitted on 25 prompts \citep[Appendix I, External Model Usage]{ayonrinde2026}. Our J and R lenses are fitted differently, so we expect them to differ somewhat. The J++ number comes from their own recipe, which ours follows. If our J++-post is far from 55.0, we stop and find the cause.
+\paragraph{Fit check.} Before any head is read, we read the residual stream with J-post, R-post and J++-post as \citet{ayonrinde2026} do. We use recall@10 at seven equally spaced blocks with Readout Filtering. On a 32-block model we take blocks 4, 8 and so on up to 28 (O4). \citet[Table 1]{ayonrinde2026} report 34.2 (J), 37.5 (R) and 55.0 (J++) for Qwen3.5-9B. Their J and R numbers come from lenses released by Camila Blank, and the R lens was fitted on 25 prompts \citep[Appendix I, External Model Usage]{ayonrinde2026}. Our J and R lenses are fitted differently, so we expect them to differ somewhat. The J++ number comes from their own recipe, which ours follows. If our J++-post is far from 55.0, we stop and find the cause.
 
 \paragraph{Code checks.} A tiny random model with the same block types runs every check.
 \begin{itemize}
@@ -239,15 +239,17 @@ We report counts and rates, with no intervals and no tests, as \citet{blank2026}
 \end{enumerate}
 Every stage that uses a GPU starts only after approval.
 
-\section{Decisions needed}\label{sec:open}
+\section{Decisions taken}\label{sec:open}
+
+All six points below were approved as proposed on 7 December 2026.
 
 \begin{description}[leftmargin=0pt]
-\item[\open{O1}. Overlap between reading and editing items.] Proposed: the 30 multihop items that are also two-hop editing prompts are never put in dev. They can still be test items. The 20\% dev share is then drawn from the other multihop items. The other option is to drop those 30 prompts from intermediate replacement, which would leave 60 prompts before the correctness filter.
-\item[\open{O2}. The unit of the reading score.] Proposed: a pair (item, intermediate), as in the weight objective of \citet{ayonrinde2026}. A multilingual item then counts up to four times. The other option is the item, with the share of its intermediates found.
-\item[\open{O3}. Targets in verbal report.] \citet{gurnee2026} draw targets from the same category among words that are not already in the model's top 10 outputs. Proposed: use every such candidate, with no random draw. This gives up to 13 targets for each of the 14 categories. The other option is the first 10 such candidates per category, which gives at most 140 trials.
-\item[\open{O4}. The seven blocks of the fit check.] Proposed: blocks 4, 8 and so on up to 28. \citet{ayonrinde2026} do not state which blocks they used on Qwen3.5-9B.
-\item[\open{O5}. Prompt format.] Proposed: raw text without the chat template, for reading and editing, as in the released code of both earlier studies. The verbal report prompt ends with a colon, and the readout is at that colon.
-\item[\open{O6}. Readout position in editing.] Proposed: heads are chosen at the last prompt token, and the edit acts at every position except 0. The edit could act only at positions from the subject onward, but none of the earlier studies does this.
+\item[O1. Overlap between reading and editing items.] Decided: the 30 multihop items that are also two-hop editing prompts are never put in dev. They can still be test items. The 20\% dev share is then drawn from the other multihop items. The other option is to drop those 30 prompts from intermediate replacement, which would leave 60 prompts before the correctness filter.
+\item[O2. The unit of the reading score.] Decided: a pair (item, intermediate), as in the weight objective of \citet{ayonrinde2026}. A multilingual item then counts up to four times. The other option is the item, with the share of its intermediates found.
+\item[O3. Targets in verbal report.] \citet{gurnee2026} draw targets from the same category among words that are not already in the model's top 10 outputs. Decided: use every such candidate, with no random draw. This gives up to 13 targets for each of the 14 categories. The other option is the first 10 such candidates per category, which gives at most 140 trials.
+\item[O4. The seven blocks of the fit check.] Decided: blocks 4, 8 and so on up to 28. \citet{ayonrinde2026} do not state which blocks they used on Qwen3.5-9B.
+\item[O5. Prompt format.] Decided: raw text without the chat template, for reading and editing, as in the released code of both earlier studies. The verbal report prompt ends with a colon, and the readout is at that colon.
+\item[O6. Readout position in editing.] Decided: heads are chosen at the last prompt token, and the edit acts at every position except 0. The edit could act only at positions from the subject onward, but none of the earlier studies does this.
 \end{description}
 
 \appendix
