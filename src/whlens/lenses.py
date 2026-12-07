@@ -46,3 +46,32 @@ class LensSums:
 def combine(experts: torch.Tensor, weights: torch.Tensor) -> torch.Tensor:
     """``sum_e w_e J_e``."""
     return torch.einsum("e,eij->ij", weights.to(experts), experts)
+
+
+LENS_NAMES = ("logit", "j_pre", "j_post", "r_pre", "r_post", "jpp_post")
+
+
+def lens_set(j_sums: LensSums, r_sums: LensSums, jpp_weights: dict, min_expert_positions: int,
+             device) -> dict[str, list[torch.Tensor | None]]:
+    """The six lenses, one matrix per block (``None`` for the Logit lens).
+
+    ``jpp_weights`` is a ``jpp_weights_seed*.json`` record. J++-post at the last block is
+    the identity, like every post lens there.
+    """
+    n_blocks = j_sums.n_blocks
+    lenses: dict[str, list[torch.Tensor | None]] = {"logit": [None] * n_blocks}
+    for name, sums in (("j", j_sums), ("r", r_sums)):
+        for kind in ("pre", "post"):
+            lenses[f"{name}_{kind}"] = [sums.lens(kind, b).to(device) for b in range(n_blocks)]
+    jpp = []
+    for b in range(n_blocks):
+        if b == n_blocks - 1:
+            jpp.append(torch.eye(lenses["r_post"][b].shape[0], device=device))
+            continue
+        record = jpp_weights["blocks"][str(b)]
+        experts, replaced = r_sums.experts(b, min_expert_positions)
+        if replaced.tolist() != record["replaced_by_pooled"]:
+            raise ValueError(f"block {b}: replaced experts differ from the weights record")
+        jpp.append(combine(experts.to(device), torch.tensor(record["weights_unit_l2"], device=device)))
+    lenses["jpp_post"] = jpp
+    return lenses
