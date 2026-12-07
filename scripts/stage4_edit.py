@@ -7,7 +7,9 @@ Two tasks, raw-text prompts, the edit at every position except 0:
   the source concept. Every candidate of the category that is not among the model's top
   10 words there, and is not the answer, is a target (one trial each). Success: the target
   becomes the top word. Control: an unrelated swap, the source swapped for a word from a
-  fixed list of unrelated nouns, scored against the same target.
+  fixed list of unrelated nouns, scored against the same target. All 14 categories are
+  run and kept here; the report counts only the categories whose answer is a member of
+  the category (see ``scripts/stage4_report.py``).
 * **Intermediate replacement.** The 90 two-hop prompts. The intermediate is swapped for
   its replacement; success: the answer after the replacement becomes the top word.
   Controls: the answer swapped for the answer after the replacement (can the edit work at

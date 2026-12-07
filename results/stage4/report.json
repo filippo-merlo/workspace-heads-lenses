@@ -815,106 +815,106 @@
   "logit": {
    "verbal_report/main": {
     "hits": 0,
-    "n": 137,
+    "n": 81,
     "rate": 0.0,
-    "mean_edit_norm": 3.0127638491400837,
-    "n_distinct_top_words": 21,
+    "mean_edit_norm": 2.93442498754572,
+    "n_distinct_top_words": 17,
     "most_common_top_word": [
      [
-      " What",
-      16
+      " Apple",
+      11
      ]
     ]
    },
    "verbal_report/unrelated": {
     "hits": 0,
-    "n": 137,
+    "n": 81,
     "rate": 0.0,
-    "mean_edit_norm": 3.2230863745195153,
-    "n_distinct_top_words": 20,
+    "mean_edit_norm": 3.48306288248227,
+    "n_distinct_top_words": 16,
     "most_common_top_word": [
      [
-      " what",
-      19
+      " Apple",
+      11
      ]
     ]
    },
    "verbal_report/main/alpha2": {
     "hits": 7,
-    "n": 137,
-    "rate": 0.051094890510948905,
-    "mean_edit_norm": 4.889367703973812,
-    "n_distinct_top_words": 31,
+    "n": 81,
+    "rate": 0.08641975308641975,
+    "mean_edit_norm": 4.918240885675689,
+    "n_distinct_top_words": 24,
     "most_common_top_word": [
      [
-      " What",
-      16
+      " Apple",
+      11
      ]
     ]
    },
    "verbal_report/curve": {
     "8": {
      "hits": 0,
-     "n": 137,
+     "n": 81,
      "rate": 0.0,
-     "mean_edit_norm": 1.2406381238115964,
-     "n_distinct_top_words": 19,
+     "mean_edit_norm": 1.385567925594471,
+     "n_distinct_top_words": 15,
      "most_common_top_word": [
       [
-       " what",
-       46
+       " Red",
+       11
       ]
      ]
     },
     "16": {
      "hits": 0,
-     "n": 137,
+     "n": 81,
      "rate": 0.0,
-     "mean_edit_norm": 1.6199555627621003,
-     "n_distinct_top_words": 19,
+     "mean_edit_norm": 1.6240802672174242,
+     "n_distinct_top_words": 14,
      "most_common_top_word": [
       [
-       " what",
-       35
+       " Red",
+       11
       ]
      ]
     },
     "32": {
      "hits": 0,
-     "n": 137,
+     "n": 81,
      "rate": 0.0,
-     "mean_edit_norm": 2.2256928569208965,
-     "n_distinct_top_words": 21,
+     "mean_edit_norm": 2.19617360903893,
+     "n_distinct_top_words": 16,
      "most_common_top_word": [
       [
-       " what",
-       24
+       " Red",
+       11
       ]
      ]
     },
     "64": {
      "hits": 0,
-     "n": 137,
+     "n": 81,
      "rate": 0.0,
-     "mean_edit_norm": 3.0127638491400837,
-     "n_distinct_top_words": 21,
+     "mean_edit_norm": 2.93442498754572,
+     "n_distinct_top_words": 17,
      "most_common_top_word": [
       [
-       " What",
-       16
+       " Apple",
+       11
       ]
      ]
     },
     "128": {
      "hits": 0,
-     "n": 137,
+     "n": 81,
      "rate": 0.0,
-     "mean_edit_norm": 3.922274316314363,
-     "n_distinct_top_words": 18,
+     "mean_edit_norm": 3.827220648895075,
+     "n_distinct_top_words": 13,
      "most_common_top_word": [
       [
-       " what",
-       16
+       " Apple",
+       11
       ]
      ]
     }
@@ -1038,112 +1038,112 @@
      ]
     }
    },
-   "share_attention_heads_edited": 0.1509943181818182,
+   "share_attention_heads_edited": 0.16530106707317074,
    "n_skipped_heads": 0
   },
   "j_pre": {
    "verbal_report/main": {
     "hits": 2,
-    "n": 137,
-    "rate": 0.014598540145985401,
-    "mean_edit_norm": 3.207680881458477,
-    "n_distinct_top_words": 27,
+    "n": 81,
+    "rate": 0.024691358024691357,
+    "mean_edit_norm": 3.1010124065257885,
+    "n_distinct_top_words": 23,
     "most_common_top_word": [
      [
-      " What",
-      18
+      " Apple",
+      11
      ]
     ]
    },
    "verbal_report/unrelated": {
     "hits": 0,
-    "n": 137,
+    "n": 81,
     "rate": 0.0,
-    "mean_edit_norm": 4.316014147152866,
-    "n_distinct_top_words": 22,
+    "mean_edit_norm": 5.009496635860867,
+    "n_distinct_top_words": 18,
     "most_common_top_word": [
      [
-      " what",
-      45
+      " the",
+      23
      ]
     ]
    },
    "verbal_report/main/alpha2": {
     "hits": 28,
-    "n": 137,
-    "rate": 0.20437956204379562,
-    "mean_edit_norm": 5.800580435425696,
-    "n_distinct_top_words": 53,
+    "n": 81,
+    "rate": 0.345679012345679,
+    "mean_edit_norm": 6.108378775325822,
+    "n_distinct_top_words": 46,
     "most_common_top_word": [
      [
-      " What",
-      13
+      " Apple",
+      10
      ]
     ]
    },
    "verbal_report/curve": {
     "8": {
      "hits": 1,
-     "n": 137,
-     "rate": 0.0072992700729927005,
-     "mean_edit_norm": 1.285726941197458,
-     "n_distinct_top_words": 17,
+     "n": 81,
+     "rate": 0.012345679012345678,
+     "mean_edit_norm": 1.6379808062388572,
+     "n_distinct_top_words": 14,
      "most_common_top_word": [
       [
-       " what",
-       48
+       " Red",
+       11
       ]
      ]
     },
     "16": {
      "hits": 1,
-     "n": 137,
-     "rate": 0.0072992700729927005,
-     "mean_edit_norm": 1.7237558334413237,
-     "n_distinct_top_words": 21,
+     "n": 81,
+     "rate": 0.012345679012345678,
+     "mean_edit_norm": 1.9534423579404383,
+     "n_distinct_top_words": 16,
      "most_common_top_word": [
       [
-       " what",
-       29
+       " Red",
+       11
       ]
      ]
     },
     "32": {
      "hits": 1,
-     "n": 137,
-     "rate": 0.0072992700729927005,
-     "mean_edit_norm": 2.205167558071387,
-     "n_distinct_top_words": 23,
+     "n": 81,
+     "rate": 0.012345679012345678,
+     "mean_edit_norm": 2.3806565911681563,
+     "n_distinct_top_words": 19,
      "most_common_top_word": [
       [
-       " what",
-       28
+       " Apple",
+       11
       ]
      ]
     },
     "64": {
      "hits": 2,
-     "n": 137,
-     "rate": 0.014598540145985401,
-     "mean_edit_norm": 3.207680881458477,
-     "n_distinct_top_words": 27,
+     "n": 81,
+     "rate": 0.024691358024691357,
+     "mean_edit_norm": 3.1010124065257885,
+     "n_distinct_top_words": 23,
      "most_common_top_word": [
       [
-       " What",
-       18
+       " Apple",
+       11
       ]
      ]
     },
     "128": {
      "hits": 6,
-     "n": 137,
-     "rate": 0.043795620437956206,
-     "mean_edit_norm": 4.157600736966098,
-     "n_distinct_top_words": 33,
+     "n": 81,
+     "rate": 0.07407407407407407,
+     "mean_edit_norm": 4.004559802420346,
+     "n_distinct_top_words": 29,
      "most_common_top_word": [
       [
-       " What",
-       18
+       " Red",
+       9
       ]
      ]
     }
@@ -1267,112 +1267,112 @@
      ]
     }
    },
-   "share_attention_heads_edited": 0.22052556818181818,
+   "share_attention_heads_edited": 0.24361661585365854,
    "n_skipped_heads": 0
   },
   "j_post": {
    "verbal_report/main": {
     "hits": 1,
-    "n": 137,
-    "rate": 0.0072992700729927005,
-    "mean_edit_norm": 2.968354978700624,
-    "n_distinct_top_words": 28,
+    "n": 81,
+    "rate": 0.012345679012345678,
+    "mean_edit_norm": 2.9765900049680547,
+    "n_distinct_top_words": 23,
     "most_common_top_word": [
      [
-      " what",
-      23
+      " Apple",
+      11
      ]
     ]
    },
    "verbal_report/unrelated": {
     "hits": 0,
-    "n": 137,
+    "n": 81,
     "rate": 0.0,
-    "mean_edit_norm": 4.068561888089145,
-    "n_distinct_top_words": 22,
+    "mean_edit_norm": 4.851215874707258,
+    "n_distinct_top_words": 20,
     "most_common_top_word": [
      [
       " what",
-      46
+      15
      ]
     ]
    },
    "verbal_report/main/alpha2": {
     "hits": 27,
-    "n": 137,
-    "rate": 0.19708029197080293,
-    "mean_edit_norm": 5.3703228000306735,
-    "n_distinct_top_words": 51,
+    "n": 81,
+    "rate": 0.3333333333333333,
+    "mean_edit_norm": 5.840214935349829,
+    "n_distinct_top_words": 43,
     "most_common_top_word": [
      [
-      " Doctor",
-      12
+      " Apple",
+      11
      ]
     ]
    },
    "verbal_report/curve": {
     "8": {
      "hits": 1,
-     "n": 137,
-     "rate": 0.0072992700729927005,
-     "mean_edit_norm": 1.200030595934304,
-     "n_distinct_top_words": 17,
+     "n": 81,
+     "rate": 0.012345679012345678,
+     "mean_edit_norm": 1.5563501377164581,
+     "n_distinct_top_words": 14,
      "most_common_top_word": [
       [
-       " what",
-       38
+       " Red",
+       11
       ]
      ]
     },
     "16": {
      "hits": 1,
-     "n": 137,
-     "rate": 0.0072992700729927005,
-     "mean_edit_norm": 1.5837989606126381,
-     "n_distinct_top_words": 21,
+     "n": 81,
+     "rate": 0.012345679012345678,
+     "mean_edit_norm": 1.9382837054170208,
+     "n_distinct_top_words": 16,
      "most_common_top_word": [
       [
-       " what",
-       27
+       " Red",
+       11
       ]
      ]
     },
     "32": {
      "hits": 1,
-     "n": 137,
-     "rate": 0.0072992700729927005,
-     "mean_edit_norm": 2.17729954475904,
-     "n_distinct_top_words": 23,
+     "n": 81,
+     "rate": 0.012345679012345678,
+     "mean_edit_norm": 2.355894621507621,
+     "n_distinct_top_words": 19,
      "most_common_top_word": [
       [
-       " what",
-       23
+       " Red",
+       11
       ]
      ]
     },
     "64": {
      "hits": 1,
-     "n": 137,
-     "rate": 0.0072992700729927005,
-     "mean_edit_norm": 2.968354978700624,
-     "n_distinct_top_words": 28,
+     "n": 81,
+     "rate": 0.012345679012345678,
+     "mean_edit_norm": 2.9765900049680547,
+     "n_distinct_top_words": 23,
      "most_common_top_word": [
       [
-       " what",
-       23
+       " Apple",
+       11
       ]
      ]
     },
     "128": {
      "hits": 5,
-     "n": 137,
-     "rate": 0.0364963503649635,
-     "mean_edit_norm": 4.085686140686926,
-     "n_distinct_top_words": 33,
+     "n": 81,
+     "rate": 0.06172839506172839,
+     "mean_edit_norm": 3.875691675845488,
+     "n_distinct_top_words": 27,
      "most_common_top_word": [
       [
-       " What",
-       14
+       " Apple",
+       10
       ]
      ]
     }
@@ -1496,112 +1496,112 @@
      ]
     }
    },
-   "share_attention_heads_edited": 0.21676136363636364,
+   "share_attention_heads_edited": 0.24066310975609756,
    "n_skipped_heads": 0
   },
   "r_pre": {
    "verbal_report/main": {
     "hits": 2,
-    "n": 137,
-    "rate": 0.014598540145985401,
-    "mean_edit_norm": 3.600747623582826,
-    "n_distinct_top_words": 30,
+    "n": 81,
+    "rate": 0.024691358024691357,
+    "mean_edit_norm": 3.3355380752940236,
+    "n_distinct_top_words": 24,
     "most_common_top_word": [
      [
-      " What",
-      15
+      " Apple",
+      11
      ]
     ]
    },
    "verbal_report/unrelated": {
     "hits": 0,
-    "n": 137,
+    "n": 81,
     "rate": 0.0,
-    "mean_edit_norm": 4.216535750966873,
-    "n_distinct_top_words": 21,
+    "mean_edit_norm": 4.754693028367596,
+    "n_distinct_top_words": 18,
     "most_common_top_word": [
      [
-      " what",
-      41
+      " the",
+      17
      ]
     ]
    },
    "verbal_report/main/alpha2": {
-    "hits": 32,
-    "n": 137,
-    "rate": 0.23357664233576642,
-    "mean_edit_norm": 6.244455584644401,
-    "n_distinct_top_words": 56,
+    "hits": 30,
+    "n": 81,
+    "rate": 0.37037037037037035,
+    "mean_edit_norm": 6.208669903837604,
+    "n_distinct_top_words": 48,
     "most_common_top_word": [
      [
-      " What",
-      19
+      " Apple",
+      10
      ]
     ]
    },
    "verbal_report/curve": {
     "8": {
      "hits": 1,
-     "n": 137,
-     "rate": 0.0072992700729927005,
-     "mean_edit_norm": 1.2844622137337705,
-     "n_distinct_top_words": 18,
+     "n": 81,
+     "rate": 0.012345679012345678,
+     "mean_edit_norm": 1.6046536730395422,
+     "n_distinct_top_words": 15,
      "most_common_top_word": [
       [
-       " what",
-       48
+       " Red",
+       11
       ]
      ]
     },
     "16": {
      "hits": 1,
-     "n": 137,
-     "rate": 0.0072992700729927005,
-     "mean_edit_norm": 1.782215516497619,
-     "n_distinct_top_words": 23,
+     "n": 81,
+     "rate": 0.012345679012345678,
+     "mean_edit_norm": 2.0282163237348017,
+     "n_distinct_top_words": 18,
      "most_common_top_word": [
       [
-       " what",
-       29
+       " Red",
+       11
       ]
      ]
     },
     "32": {
      "hits": 1,
-     "n": 137,
-     "rate": 0.0072992700729927005,
-     "mean_edit_norm": 2.5076265561319615,
-     "n_distinct_top_words": 25,
+     "n": 81,
+     "rate": 0.012345679012345678,
+     "mean_edit_norm": 2.5095814113263732,
+     "n_distinct_top_words": 21,
      "most_common_top_word": [
       [
-       " what",
-       22
+       " Red",
+       11
       ]
      ]
     },
     "64": {
      "hits": 2,
-     "n": 137,
-     "rate": 0.014598540145985401,
-     "mean_edit_norm": 3.600747623582826,
-     "n_distinct_top_words": 30,
+     "n": 81,
+     "rate": 0.024691358024691357,
+     "mean_edit_norm": 3.3355380752940236,
+     "n_distinct_top_words": 24,
      "most_common_top_word": [
       [
-       " What",
-       15
+       " Apple",
+       11
       ]
      ]
     },
     "128": {
      "hits": 9,
-     "n": 137,
-     "rate": 0.06569343065693431,
-     "mean_edit_norm": 4.563581219554818,
-     "n_distinct_top_words": 33,
+     "n": 81,
+     "rate": 0.1111111111111111,
+     "mean_edit_norm": 4.210753281911214,
+     "n_distinct_top_words": 27,
      "most_common_top_word": [
       [
-       " Doctor",
-       13
+       " Apple",
+       11
       ]
      ]
     }
@@ -1725,112 +1725,112 @@
      ]
     }
    },
-   "share_attention_heads_edited": 0.2237215909090909,
+   "share_attention_heads_edited": 0.24075838414634146,
    "n_skipped_heads": 0
   },
   "r_post": {
    "verbal_report/main": {
     "hits": 3,
-    "n": 137,
-    "rate": 0.021897810218978103,
-    "mean_edit_norm": 3.4467756052086824,
-    "n_distinct_top_words": 27,
+    "n": 81,
+    "rate": 0.037037037037037035,
+    "mean_edit_norm": 3.1904120945636136,
+    "n_distinct_top_words": 21,
     "most_common_top_word": [
      [
-      " What",
-      16
+      " Apple",
+      11
      ]
     ]
    },
    "verbal_report/unrelated": {
     "hits": 0,
-    "n": 137,
+    "n": 81,
     "rate": 0.0,
-    "mean_edit_norm": 4.064620084136072,
-    "n_distinct_top_words": 26,
+    "mean_edit_norm": 4.604194714699262,
+    "n_distinct_top_words": 23,
     "most_common_top_word": [
      [
       " what",
-      40
+      10
      ]
     ]
    },
    "verbal_report/main/alpha2": {
-    "hits": 31,
-    "n": 137,
-    "rate": 0.22627737226277372,
-    "mean_edit_norm": 5.955710090859963,
-    "n_distinct_top_words": 53,
+    "hits": 30,
+    "n": 81,
+    "rate": 0.37037037037037035,
+    "mean_edit_norm": 5.925124315567959,
+    "n_distinct_top_words": 46,
     "most_common_top_word": [
      [
-      " What",
-      19
+      " Apple",
+      10
      ]
     ]
    },
    "verbal_report/curve": {
     "8": {
      "hits": 1,
-     "n": 137,
-     "rate": 0.0072992700729927005,
-     "mean_edit_norm": 1.308035490069076,
-     "n_distinct_top_words": 18,
+     "n": 81,
+     "rate": 0.012345679012345678,
+     "mean_edit_norm": 1.5847299091609908,
+     "n_distinct_top_words": 14,
      "most_common_top_word": [
       [
-       " what",
-       41
+       " Red",
+       11
       ]
      ]
     },
     "16": {
      "hits": 1,
-     "n": 137,
-     "rate": 0.0072992700729927005,
-     "mean_edit_norm": 1.744217848690757,
-     "n_distinct_top_words": 22,
+     "n": 81,
+     "rate": 0.012345679012345678,
+     "mean_edit_norm": 1.96818314437513,
+     "n_distinct_top_words": 17,
      "most_common_top_word": [
       [
-       " what",
-       29
+       " Red",
+       11
       ]
      ]
     },
     "32": {
      "hits": 1,
-     "n": 137,
-     "rate": 0.0072992700729927005,
-     "mean_edit_norm": 2.509740872104673,
-     "n_distinct_top_words": 24,
+     "n": 81,
+     "rate": 0.012345679012345678,
+     "mean_edit_norm": 2.519498801525728,
+     "n_distinct_top_words": 20,
      "most_common_top_word": [
       [
-       " what",
-       21
+       " Red",
+       11
       ]
      ]
     },
     "64": {
      "hits": 3,
-     "n": 137,
-     "rate": 0.021897810218978103,
-     "mean_edit_norm": 3.4467756052086824,
-     "n_distinct_top_words": 27,
+     "n": 81,
+     "rate": 0.037037037037037035,
+     "mean_edit_norm": 3.1904120945636136,
+     "n_distinct_top_words": 21,
      "most_common_top_word": [
       [
-       " What",
-       16
+       " Apple",
+       11
       ]
      ]
     },
     "128": {
      "hits": 7,
-     "n": 137,
-     "rate": 0.051094890510948905,
-     "mean_edit_norm": 4.3681070038872045,
-     "n_distinct_top_words": 27,
+     "n": 81,
+     "rate": 0.08641975308641975,
+     "mean_edit_norm": 4.059466515058353,
+     "n_distinct_top_words": 21,
      "most_common_top_word": [
       [
-       " Doctor",
-       13
+       " Apple",
+       11
       ]
      ]
     }
@@ -1954,112 +1954,112 @@
      ]
     }
    },
-   "share_attention_heads_edited": 0.21413352272727273,
+   "share_attention_heads_edited": 0.22970655487804878,
    "n_skipped_heads": 0
   },
   "jpp_post": {
    "verbal_report/main": {
     "hits": 2,
-    "n": 137,
-    "rate": 0.014598540145985401,
-    "mean_edit_norm": 3.0922616911630563,
-    "n_distinct_top_words": 25,
+    "n": 81,
+    "rate": 0.024691358024691357,
+    "mean_edit_norm": 3.083224615932983,
+    "n_distinct_top_words": 22,
     "most_common_top_word": [
      [
-      " What",
-      22
+      " Red",
+      11
      ]
     ]
    },
    "verbal_report/unrelated": {
     "hits": 0,
-    "n": 137,
+    "n": 81,
     "rate": 0.0,
-    "mean_edit_norm": 3.7988641035817836,
-    "n_distinct_top_words": 25,
+    "mean_edit_norm": 4.478328286865612,
+    "n_distinct_top_words": 22,
     "most_common_top_word": [
      [
-      " what",
-      38
+      " red",
+      11
      ]
     ]
    },
    "verbal_report/main/alpha2": {
     "hits": 22,
-    "n": 137,
-    "rate": 0.16058394160583941,
-    "mean_edit_norm": 5.3334650297234525,
-    "n_distinct_top_words": 42,
+    "n": 81,
+    "rate": 0.2716049382716049,
+    "mean_edit_norm": 5.654298270190203,
+    "n_distinct_top_words": 38,
     "most_common_top_word": [
      [
-      " What",
-      28
+      " Apple",
+      11
      ]
     ]
    },
    "verbal_report/curve": {
     "8": {
      "hits": 0,
-     "n": 137,
+     "n": 81,
      "rate": 0.0,
-     "mean_edit_norm": 1.4743546071278788,
-     "n_distinct_top_words": 20,
+     "mean_edit_norm": 1.6702865682266377,
+     "n_distinct_top_words": 16,
      "most_common_top_word": [
       [
-       " what",
-       31
+       " Red",
+       11
       ]
      ]
     },
     "16": {
      "hits": 0,
-     "n": 137,
+     "n": 81,
      "rate": 0.0,
-     "mean_edit_norm": 1.8352365654750462,
-     "n_distinct_top_words": 24,
+     "mean_edit_norm": 1.9835465962504164,
+     "n_distinct_top_words": 19,
      "most_common_top_word": [
       [
-       " what",
-       29
+       " Red",
+       11
       ]
      ]
     },
     "32": {
      "hits": 1,
-     "n": 137,
-     "rate": 0.0072992700729927005,
-     "mean_edit_norm": 2.3862763303909857,
-     "n_distinct_top_words": 24,
+     "n": 81,
+     "rate": 0.012345679012345678,
+     "mean_edit_norm": 2.49368393862689,
+     "n_distinct_top_words": 19,
      "most_common_top_word": [
       [
-       " what",
-       23
+       " Red",
+       11
       ]
      ]
     },
     "64": {
      "hits": 2,
-     "n": 137,
-     "rate": 0.014598540145985401,
-     "mean_edit_norm": 3.0922616911630563,
-     "n_distinct_top_words": 25,
+     "n": 81,
+     "rate": 0.024691358024691357,
+     "mean_edit_norm": 3.083224615932983,
+     "n_distinct_top_words": 22,
      "most_common_top_word": [
       [
-       " What",
-       22
+       " Red",
+       11
       ]
      ]
     },
     "128": {
      "hits": 2,
-     "n": 137,
-     "rate": 0.014598540145985401,
-     "mean_edit_norm": 4.069631188455289,
-     "n_distinct_top_words": 23,
+     "n": 81,
+     "rate": 0.024691358024691357,
+     "mean_edit_norm": 3.995902352862888,
+     "n_distinct_top_words": 20,
      "most_common_top_word": [
       [
-       " What",
-       27
+       " Apple",
+       10
       ]
      ]
     }
@@ -2183,8 +2183,28 @@
      ]
     }
    },
-   "share_attention_heads_edited": 0.19389204545454544,
+   "share_attention_heads_edited": 0.22418064024390244,
    "n_skipped_heads": 0
+  }
+ },
+ "verbal_report_categories": {
+  "kept": {
+   "beverage": "coffee",
+   "color": "Red",
+   "country": "France",
+   "fruit": "Apple",
+   "instrument": "violin",
+   "language": "English",
+   "organ": "heart",
+   "planet": "Earth",
+   "sport": "Football"
+  },
+  "left_out": {
+   "bird": "what",
+   "city": "what",
+   "profession": "what",
+   "river": "Is",
+   "tree": "what"
   }
  }
 }

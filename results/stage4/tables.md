@@ -1,26 +1,26 @@
 # Stage 4 tables
 
-Reading: main split test pairs, pass@1 of the best of 896 heads (%), mean over the five sets. Editing: alpha = 1.0, 64 heads in blocks 8–23; successes out of counted trials.
+Reading: main split test pairs, pass@1 of the best of 896 heads (%), mean over the five sets. Editing: alpha = 1.0, 64 heads in blocks 8–23; successes out of counted trials. Verbal report: the 9 categories whose clean answer is a member; left out bird ("what"), city ("what"), profession ("what"), river ("Is"), tree ("what").
 
 | Lens | Reading pass@1 | Chance | Verbal report | Intermediate replacement | Edit norm (VR / IR) |
 |---|---|---|---|---|---|
-| Logit | 42.1 | 6.9 | 0/137 | 11/56 | 3.01 / 3.96 |
-| J-pre | 48.1 | 7.2 | 2/137 | 21/56 | 3.21 / 4.17 |
-| J-post | 50.5 | 6.4 | 1/137 | 20/56 | 2.97 / 4.14 |
-| R-pre | 52.6 | 6.2 | 2/137 | 18/56 | 3.60 / 4.16 |
-| R-post | 51.3 | 7.4 | 3/137 | 17/56 | 3.45 / 4.15 |
-| J++-post | 51.8 | 8.1 | 2/137 | 18/56 | 3.09 / 3.97 |
+| Logit | 42.1 | 6.9 | 0/81 | 11/56 | 2.93 / 3.96 |
+| J-pre | 48.1 | 7.2 | 2/81 | 21/56 | 3.10 / 4.17 |
+| J-post | 50.5 | 6.4 | 1/81 | 20/56 | 2.98 / 4.14 |
+| R-pre | 52.6 | 6.2 | 2/81 | 18/56 | 3.34 / 4.16 |
+| R-post | 51.3 | 7.4 | 3/81 | 17/56 | 3.19 / 4.15 |
+| J++-post | 51.8 | 8.1 | 2/81 | 18/56 | 3.08 / 3.97 |
 
 ## Controls (same heads)
 
 | Lens | IR answer swap | IR unrelated | VR unrelated |
 |---|---|---|---|
-| Logit | 6/56 | 1/56 | 0/137 |
-| J-pre | 15/56 | 2/56 | 0/137 |
-| J-post | 13/56 | 3/56 | 0/137 |
-| R-pre | 13/56 | 4/56 | 0/137 |
-| R-post | 12/56 | 4/56 | 0/137 |
-| J++-post | 12/56 | 3/56 | 0/137 |
+| Logit | 6/56 | 1/56 | 0/81 |
+| J-pre | 15/56 | 2/56 | 0/81 |
+| J-post | 13/56 | 3/56 | 0/81 |
+| R-pre | 13/56 | 4/56 | 0/81 |
+| R-post | 12/56 | 4/56 | 0/81 |
+| J++-post | 12/56 | 3/56 | 0/81 |
 
 ## Reading per set (hits/pairs)
 
@@ -59,37 +59,37 @@ Reading: main split test pairs, pass@1 of the best of 896 heads (%), mean over t
 
 | Lens | Verbal report | Intermediate replacement | Edit norm (VR / IR) |
 |---|---|---|---|
-| Logit | 7/137 | 21/56 | 4.89 / 6.51 |
-| J-pre | 28/137 | 33/56 | 5.80 / 7.86 |
-| J-post | 27/137 | 32/56 | 5.37 / 7.73 |
-| R-pre | 32/137 | 32/56 | 6.24 / 7.57 |
-| R-post | 31/137 | 32/56 | 5.96 / 7.48 |
-| J++-post | 22/137 | 29/56 | 5.33 / 7.05 |
+| Logit | 7/81 | 21/56 | 4.92 / 6.51 |
+| J-pre | 28/81 | 33/56 | 6.11 / 7.86 |
+| J-post | 27/81 | 32/56 | 5.84 / 7.73 |
+| R-pre | 30/81 | 32/56 | 6.21 / 7.57 |
+| R-post | 30/81 | 32/56 | 5.93 / 7.48 |
+| J++-post | 22/81 | 29/56 | 5.65 / 7.05 |
 
 ## Editing against the number of heads, alpha = 1 (successes/trials)
 
 | Lens | Task | 8 | 16 | 32 | 64 | 128 |
 |---|---|---|---|---|---|---|
-| Logit | Verbal report | 0/137 | 0/137 | 0/137 | 0/137 | 0/137 |
+| Logit | Verbal report | 0/81 | 0/81 | 0/81 | 0/81 | 0/81 |
 | Logit | Intermediate replacement | 7/56 | 7/56 | 8/56 | 11/56 | 11/56 |
-| J-pre | Verbal report | 1/137 | 1/137 | 1/137 | 2/137 | 6/137 |
+| J-pre | Verbal report | 1/81 | 1/81 | 1/81 | 2/81 | 6/81 |
 | J-pre | Intermediate replacement | 17/56 | 18/56 | 18/56 | 21/56 | 21/56 |
-| J-post | Verbal report | 1/137 | 1/137 | 1/137 | 1/137 | 5/137 |
+| J-post | Verbal report | 1/81 | 1/81 | 1/81 | 1/81 | 5/81 |
 | J-post | Intermediate replacement | 17/56 | 18/56 | 18/56 | 20/56 | 20/56 |
-| R-pre | Verbal report | 1/137 | 1/137 | 1/137 | 2/137 | 9/137 |
+| R-pre | Verbal report | 1/81 | 1/81 | 1/81 | 2/81 | 9/81 |
 | R-pre | Intermediate replacement | 17/56 | 19/56 | 19/56 | 18/56 | 20/56 |
-| R-post | Verbal report | 1/137 | 1/137 | 1/137 | 3/137 | 7/137 |
+| R-post | Verbal report | 1/81 | 1/81 | 1/81 | 3/81 | 7/81 |
 | R-post | Intermediate replacement | 16/56 | 19/56 | 19/56 | 17/56 | 20/56 |
-| J++-post | Verbal report | 0/137 | 0/137 | 1/137 | 2/137 | 2/137 |
+| J++-post | Verbal report | 0/81 | 0/81 | 1/81 | 2/81 | 2/81 |
 | J++-post | Intermediate replacement | 15/56 | 18/56 | 19/56 | 18/56 | 20/56 |
 
 ## Checks
 
 | Lens | Share of attention heads edited | Heads skipped (near-parallel) | Distinct edited top words, VR / IR |
 |---|---|---|---|
-| Logit | 15.1 | 0 | 21 / 43 |
-| J-pre | 22.1 | 0 | 27 / 44 |
-| J-post | 21.7 | 0 | 28 / 44 |
-| R-pre | 22.4 | 0 | 30 / 43 |
-| R-post | 21.4 | 0 | 27 / 44 |
-| J++-post | 19.4 | 0 | 25 / 43 |
+| Logit | 16.5 | 0 | 17 / 43 |
+| J-pre | 24.4 | 0 | 23 / 44 |
+| J-post | 24.1 | 0 | 23 / 44 |
+| R-pre | 24.1 | 0 | 24 / 43 |
+| R-post | 23.0 | 0 | 21 / 44 |
+| J++-post | 22.4 | 0 | 22 / 43 |

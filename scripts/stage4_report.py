@@ -5,6 +5,11 @@ Reads ``results/stage4/read.json`` and ``results/stage4/edit_{lens}.jsonl`` and 
 ``paper/figures``. A trial counts when it was not dropped and the clean answer is the top
 word; it succeeds when the success answer becomes the top word.
 
+Verbal report keeps only the categories whose clean answer (the source concept) is one of
+that category's own candidates, ignoring case. With the raw prompt, some categories are
+answered with a word that is not a member (such as "what"), and swapping that word out
+does not test a concept; those categories are listed in ``report.json`` and left out.
+
 Usage: python scripts/stage4_report.py
 """
 
@@ -19,6 +24,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 from whlens.config import REPO_ROOT, load_config  # noqa: E402
+from whlens.items import ITEMS_DIR  # noqa: E402
 from whlens.lenses import LENS_NAMES  # noqa: E402
 
 LABELS = {"logit": "Logit", "j_pre": "J-pre", "j_post": "J-post", "r_pre": "R-pre", "r_post": "R-post",
@@ -52,9 +58,18 @@ def main() -> None:
     read = json.loads((results / "read.json").read_text())
     main_split = read["splits"][str(config["items"]["split_seeds"][0])]
     edits = {lens: [json.loads(line) for line in open(results / f"edit_{lens}.jsonl")] for lens in LENS_NAMES}
+    members = {c: {w.lower() for w in words}
+               for c, words in json.loads((ITEMS_DIR / "verbal-report.json").read_text())["candidates"].items()}
+    answers = {r["item"]: r["selection_concept"] for r in edits[LENS_NAMES[0]] if r["task"] == "verbal_report"}
+    for lens in LENS_NAMES:  # the answer depends only on the clean pass, so it is the same for every lens
+        assert {r["item"]: r["selection_concept"] for r in edits[lens] if r["task"] == "verbal_report"} == answers
+    kept = sorted(c for c, a in answers.items() if a.lower() in members[c])
+    left_out = {c: a for c, a in sorted(answers.items()) if c not in kept}
+    edits = {lens: [r for r in rows if r["task"] != "verbal_report" or r["item"] in kept] for lens, rows in edits.items()}
     n_main, alpha = edit_config["n_heads"], edit_config["alpha"]
 
-    report = {"reading": {}, "editing": {}}
+    report = {"reading": {}, "editing": {},
+              "verbal_report_categories": {"kept": {c: answers[c] for c in kept}, "left_out": left_out}}
     for lens in LENS_NAMES:
         r = main_split[lens]
         report["reading"][lens] = {k: r[k] for k in ("pass1", "chance", "deltanet_only", "attention_only")}
@@ -80,7 +95,9 @@ def main() -> None:
 
     lines = [f"# Stage 4 tables\n\nReading: main split test pairs, pass@1 of the best of 896 heads (%), "
              f"mean over the five sets. Editing: alpha = {alpha}, {n_main} heads in blocks "
-             f"{edit_config['band_first']}–{edit_config['band_last']}; successes out of counted trials.\n",
+             f"{edit_config['band_first']}–{edit_config['band_last']}; successes out of counted trials. "
+             f"Verbal report: the {len(kept)} categories whose clean answer is a member; left out "
+             + ", ".join(f"{c} (\"{a}\")" for c, a in left_out.items()) + ".\n",
              "| Lens | Reading pass@1 | Chance | Verbal report | Intermediate replacement | Edit norm (VR / IR) |",
              "|---|---|---|---|---|---|"]
     for lens in LENS_NAMES:
