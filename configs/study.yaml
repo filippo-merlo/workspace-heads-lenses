@@ -33,6 +33,7 @@ jpp:
   kmeans_seed: 0
   kmeans_max_iterations: 100
   kmeans_tolerance: 1.0e-6
+  # An expert with fewer fit positions is replaced by the block's pooled lens (R-post).
   min_expert_positions: 50
   weight_k: 10
   weight_learning_rate: 0.05
@@ -44,7 +45,12 @@ jpp:
 items:
   reading_sets: [multihop, multilingual, typo, association, poetry]
   dev_fraction: 0.2
-  split_seed: 0
+  # The first seed gives the main split; the other four are the appendix splits.
+  split_seeds: [0, 1, 2, 3, 4]
+  # Prompts are raw text, truncated at this length (no reading prompt comes close).
+  max_prompt_tokens: 512
+  # Greedy tokens saved per item, for reading the replies; only the first is graded.
+  reply_tokens: 16
 
 editing:
   band_first: 8

@@ -9,9 +9,9 @@ For each run (J and R):
    compared anchor by anchor, as the largest absolute difference relative to the largest
    absolute entry of that anchor's sum.
 4. R run only: the experts weighted by their counts add up to the pooled ``post`` sums,
-   and the number of fit positions per expert is recorded (the J++ code drops an expert
-   with fewer than ``jpp.min_expert_positions``; that rule is applied when the weights
-   are learned, in Stage 3).
+   and the number of fit positions per expert is recorded (an expert with fewer than
+   ``jpp.min_expert_positions`` is replaced by the pooled lens when the weights are
+   learned, in Stage 3).
 
 The merged sums are written to ``artifacts/stage2/{j,r}_sums.safetensors`` and the checks
 to ``results/stage2/merge.json``.
