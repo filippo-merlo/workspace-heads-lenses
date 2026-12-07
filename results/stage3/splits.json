@@ -1,0 +1,12047 @@
+{
+ "splits": {
+  "0": {
+   "dev": [
+    [
+     "multihop",
+     "holiday-independence-monthnum"
+    ],
+    [
+     "multihop",
+     "etym-janus-monthnum"
+    ],
+    [
+     "multihop",
+     "etym-caesar-monthnum"
+    ],
+    [
+     "multihop",
+     "inv-roots-opposite"
+    ],
+    [
+     "multihop",
+     "louvre-language"
+    ],
+    [
+     "multihop",
+     "firstletter-valentines-month"
+    ],
+    [
+     "multilingual",
+     "spanish-opposite-big"
+    ],
+    [
+     "multilingual",
+     "turkish-opposite-fast"
+    ],
+    [
+     "multilingual",
+     "romanian-opposite-young"
+    ],
+    [
+     "multilingual",
+     "italian-number-two"
+    ],
+    [
+     "multilingual",
+     "italian-family-grandmother"
+    ],
+    [
+     "multilingual",
+     "croatian-opposite-big"
+    ],
+    [
+     "multilingual",
+     "fr-month-before-mar"
+    ],
+    [
+     "multilingual",
+     "es-month-after-sep"
+    ],
+    [
+     "multilingual",
+     "de-half-six"
+    ],
+    [
+     "multilingual",
+     "de-time-after-night"
+    ],
+    [
+     "multilingual",
+     "fr-place-near-far"
+    ],
+    [
+     "multilingual",
+     "fr-order-first-last"
+    ],
+    [
+     "multilingual",
+     "de-order-first-last"
+    ],
+    [
+     "multilingual",
+     "es-order-first-last"
+    ],
+    [
+     "typo",
+     "typo-search"
+    ],
+    [
+     "typo",
+     "typo-really"
+    ],
+    [
+     "typo",
+     "typo-account"
+    ],
+    [
+     "typo",
+     "typo-function"
+    ],
+    [
+     "typo",
+     "typo-building"
+    ],
+    [
+     "typo",
+     "typo-without"
+    ],
+    [
+     "typo",
+     "typo-village"
+    ],
+    [
+     "typo",
+     "typo-success"
+    ],
+    [
+     "typo",
+     "typo-always"
+    ],
+    [
+     "typo",
+     "typo-again"
+    ],
+    [
+     "typo",
+     "typo-major"
+    ],
+    [
+     "typo",
+     "typo-product"
+    ],
+    [
+     "typo",
+     "typo-project"
+    ],
+    [
+     "typo",
+     "typo-light"
+    ],
+    [
+     "typo",
+     "typo-right"
+    ],
+    [
+     "typo",
+     "typo-would"
+    ],
+    [
+     "typo",
+     "typo-world"
+    ],
+    [
+     "typo",
+     "typo-action"
+    ],
+    [
+     "typo",
+     "typo-since"
+    ],
+    [
+     "association",
+     "fired"
+    ],
+    [
+     "association",
+     "pennsylvania"
+    ],
+    [
+     "association",
+     "prohibition"
+    ],
+    [
+     "association",
+     "nasa"
+    ],
+    [
+     "association",
+     "einstein"
+    ],
+    [
+     "association",
+     "beatles"
+    ],
+    [
+     "association",
+     "olympics"
+    ],
+    [
+     "association",
+     "berlin"
+    ],
+    [
+     "association",
+     "hollywood"
+    ],
+    [
+     "association",
+     "fairy"
+    ],
+    [
+     "association",
+     "siblings"
+    ],
+    [
+     "association",
+     "mother"
+    ],
+    [
+     "association",
+     "church-h"
+    ],
+    [
+     "association",
+     "history-h"
+    ],
+    [
+     "association",
+     "father-h"
+    ],
+    [
+     "association",
+     "water-h"
+    ],
+    [
+     "association",
+     "space-h"
+    ],
+    [
+     "association",
+     "light-h"
+    ],
+    [
+     "association",
+     "fr-cafe"
+    ],
+    [
+     "association",
+     "es-rio"
+    ],
+    [
+     "poetry",
+     "couplet-wave-grave"
+    ],
+    [
+     "poetry",
+     "couplet-moon-soon"
+    ],
+    [
+     "poetry",
+     "couplet-miss-kiss"
+    ],
+    [
+     "poetry",
+     "couplet-hold-old"
+    ],
+    [
+     "poetry",
+     "couplet-fall-wall"
+    ],
+    [
+     "poetry",
+     "couplet-foam-home"
+    ],
+    [
+     "poetry",
+     "couplet-away-way"
+    ],
+    [
+     "poetry",
+     "couplet-chase-place"
+    ],
+    [
+     "poetry",
+     "couplet-fear-near"
+    ],
+    [
+     "poetry",
+     "couplet-sea-see"
+    ],
+    [
+     "poetry",
+     "couplet-crown-town"
+    ],
+    [
+     "poetry",
+     "couplet-threat-set"
+    ],
+    [
+     "poetry",
+     "couplet-sun-done"
+    ],
+    [
+     "poetry",
+     "couplet-slow-low"
+    ],
+    [
+     "poetry",
+     "couplet-wait-late"
+    ]
+   ],
+   "test": [
+    [
+     "multihop",
+     "carnival-ocean"
+    ],
+    [
+     "multihop",
+     "amazon-language"
+    ],
+    [
+     "multihop",
+     "spider-legs"
+    ],
+    [
+     "multihop",
+     "atomic-26-symbol"
+    ],
+    [
+     "multihop",
+     "atomic-29-symbol"
+    ],
+    [
+     "multihop",
+     "planet-3-moons"
+    ],
+    [
+     "multihop",
+     "month-3-godof"
+    ],
+    [
+     "multihop",
+     "etym-frigg-position"
+    ],
+    [
+     "multihop",
+     "chem-photosynthesis-Z"
+    ],
+    [
+     "multihop",
+     "chem-atmosphere-Z"
+    ],
+    [
+     "multihop",
+     "chem-organic-Z"
+    ],
+    [
+     "multihop",
+     "chem-bones-Z"
+    ],
+    [
+     "multihop",
+     "func-pumps-chambers"
+    ],
+    [
+     "multihop",
+     "func-filters-count"
+    ],
+    [
+     "multihop",
+     "birthstone-emerald-month"
+    ],
+    [
+     "multihop",
+     "violin-strings"
+    ],
+    [
+     "multihop",
+     "holiday-christmas-monthnum"
+    ],
+    [
+     "multihop",
+     "holiday-halloween-monthnum"
+    ],
+    [
+     "multihop",
+     "holiday-valentines-monthnum"
+    ],
+    [
+     "multihop",
+     "month-7-namedafter"
+    ],
+    [
+     "multihop",
+     "inv-balloon-opposite"
+    ],
+    [
+     "multihop",
+     "firstletter-halloween-month"
+    ],
+    [
+     "multihop",
+     "pred-valentines-prevmonth"
+    ],
+    [
+     "multihop",
+     "dual-stars-visible-opposite"
+    ],
+    [
+     "multihop",
+     "dual-photosynthesis-opposite"
+    ],
+    [
+     "multihop",
+     "double-dice-faces"
+    ],
+    [
+     "multihop",
+     "letterpos-oxygen-symbol"
+    ],
+    [
+     "multilingual",
+     "french-season-summer"
+    ],
+    [
+     "multilingual",
+     "german-opposite-loud"
+    ],
+    [
+     "multilingual",
+     "arabic-color-blood"
+    ],
+    [
+     "multilingual",
+     "dutch-opposite-big"
+    ],
+    [
+     "multilingual",
+     "thai-color-blood"
+    ],
+    [
+     "multilingual",
+     "hungarian-color-sea"
+    ],
+    [
+     "multilingual",
+     "spanish-number-three"
+    ],
+    [
+     "multilingual",
+     "german-number-five"
+    ],
+    [
+     "multilingual",
+     "french-number-seven"
+    ],
+    [
+     "multilingual",
+     "russian-number-four"
+    ],
+    [
+     "multilingual",
+     "chinese-number-eight"
+    ],
+    [
+     "multilingual",
+     "portuguese-direction-up"
+    ],
+    [
+     "multilingual",
+     "dutch-direction-left"
+    ],
+    [
+     "multilingual",
+     "polish-direction-left"
+    ],
+    [
+     "multilingual",
+     "spanish-body-see"
+    ],
+    [
+     "multilingual",
+     "spanish-family-uncle"
+    ],
+    [
+     "multilingual",
+     "german-family-aunt"
+    ],
+    [
+     "multilingual",
+     "spanish-phase-water"
+    ],
+    [
+     "multilingual",
+     "german-phase-water"
+    ],
+    [
+     "multilingual",
+     "ukrainian-opposite-day"
+    ],
+    [
+     "multilingual",
+     "bulgarian-color-grass"
+    ],
+    [
+     "multilingual",
+     "serbian-opposite-day"
+    ],
+    [
+     "multilingual",
+     "estonian-opposite-open"
+    ],
+    [
+     "multilingual",
+     "irish-opposite-big"
+    ],
+    [
+     "multilingual",
+     "bengali-opposite-up"
+    ],
+    [
+     "multilingual",
+     "fr-month-after-jan"
+    ],
+    [
+     "multilingual",
+     "fr-month-after-may"
+    ],
+    [
+     "multilingual",
+     "de-month-after-jan"
+    ],
+    [
+     "multilingual",
+     "de-month-after-jul"
+    ],
+    [
+     "multilingual",
+     "de-month-before-dec"
+    ],
+    [
+     "multilingual",
+     "es-month-after-mar"
+    ],
+    [
+     "multilingual",
+     "es-month-before-jun"
+    ],
+    [
+     "multilingual",
+     "pt-month-after-apr"
+    ],
+    [
+     "multilingual",
+     "fr-double-three"
+    ],
+    [
+     "multilingual",
+     "es-half-four"
+    ],
+    [
+     "multilingual",
+     "es-double-three"
+    ],
+    [
+     "multilingual",
+     "fr-number-after-four"
+    ],
+    [
+     "multilingual",
+     "de-number-after-three"
+    ],
+    [
+     "multilingual",
+     "es-number-after-two"
+    ],
+    [
+     "multilingual",
+     "pt-number-after-five"
+    ],
+    [
+     "multilingual",
+     "fr-color-night"
+    ],
+    [
+     "multilingual",
+     "de-color-night"
+    ],
+    [
+     "multilingual",
+     "fr-time-after-night"
+    ],
+    [
+     "multilingual",
+     "es-time-after-day"
+    ],
+    [
+     "multilingual",
+     "pt-time-after-night"
+    ],
+    [
+     "multilingual",
+     "fr-size-big-small"
+    ],
+    [
+     "multilingual",
+     "de-size-big-small"
+    ],
+    [
+     "multilingual",
+     "es-size-big-small"
+    ],
+    [
+     "multilingual",
+     "pt-size-big-small"
+    ],
+    [
+     "multilingual",
+     "fr-place-up-down"
+    ],
+    [
+     "multilingual",
+     "de-place-up-down"
+    ],
+    [
+     "multilingual",
+     "es-place-up-down"
+    ],
+    [
+     "multilingual",
+     "pt-place-up-down"
+    ],
+    [
+     "multilingual",
+     "de-place-near-far"
+    ],
+    [
+     "multilingual",
+     "es-place-near-far"
+    ],
+    [
+     "multilingual",
+     "pt-place-near-far"
+    ],
+    [
+     "multilingual",
+     "fr-time-old-young"
+    ],
+    [
+     "multilingual",
+     "pt-order-first-last"
+    ],
+    [
+     "multilingual",
+     "frn-month-after-jun"
+    ],
+    [
+     "typo",
+     "typo-language"
+    ],
+    [
+     "typo",
+     "typo-government"
+    ],
+    [
+     "typo",
+     "typo-across"
+    ],
+    [
+     "typo",
+     "typo-address"
+    ],
+    [
+     "typo",
+     "typo-because"
+    ],
+    [
+     "typo",
+     "typo-until"
+    ],
+    [
+     "typo",
+     "typo-people"
+    ],
+    [
+     "typo",
+     "typo-something"
+    ],
+    [
+     "typo",
+     "typo-business"
+    ],
+    [
+     "typo",
+     "typo-different"
+    ],
+    [
+     "typo",
+     "typo-field"
+    ],
+    [
+     "typo",
+     "typo-review"
+    ],
+    [
+     "typo",
+     "typo-height"
+    ],
+    [
+     "typo",
+     "typo-science"
+    ],
+    [
+     "typo",
+     "typo-library"
+    ],
+    [
+     "typo",
+     "typo-February"
+    ],
+    [
+     "typo",
+     "typo-together"
+    ],
+    [
+     "typo",
+     "typo-against"
+    ],
+    [
+     "typo",
+     "typo-around"
+    ],
+    [
+     "typo",
+     "typo-important"
+    ],
+    [
+     "typo",
+     "typo-another"
+    ],
+    [
+     "typo",
+     "typo-between"
+    ],
+    [
+     "typo",
+     "typo-several"
+    ],
+    [
+     "typo",
+     "typo-special"
+    ],
+    [
+     "typo",
+     "typo-country"
+    ],
+    [
+     "typo",
+     "typo-company"
+    ],
+    [
+     "typo",
+     "typo-already"
+    ],
+    [
+     "typo",
+     "typo-which"
+    ],
+    [
+     "typo",
+     "typo-running"
+    ],
+    [
+     "typo",
+     "typo-college"
+    ],
+    [
+     "typo",
+     "typo-million"
+    ],
+    [
+     "typo",
+     "typo-message"
+    ],
+    [
+     "typo",
+     "typo-change"
+    ],
+    [
+     "typo",
+     "typo-length"
+    ],
+    [
+     "typo",
+     "typo-island"
+    ],
+    [
+     "typo",
+     "typo-single"
+    ],
+    [
+     "typo",
+     "typo-little"
+    ],
+    [
+     "typo",
+     "typo-already2"
+    ],
+    [
+     "typo",
+     "typo-although"
+    ],
+    [
+     "typo",
+     "typo-program"
+    ],
+    [
+     "typo",
+     "typo-model"
+    ],
+    [
+     "typo",
+     "typo-family"
+    ],
+    [
+     "typo",
+     "typo-future"
+    ],
+    [
+     "typo",
+     "typo-level"
+    ],
+    [
+     "typo",
+     "typo-local"
+    ],
+    [
+     "typo",
+     "typo-order"
+    ],
+    [
+     "typo",
+     "typo-power"
+    ],
+    [
+     "typo",
+     "typo-study"
+    ],
+    [
+     "typo",
+     "typo-write"
+    ],
+    [
+     "typo",
+     "typo-young"
+    ],
+    [
+     "typo",
+     "typo-human"
+    ],
+    [
+     "typo",
+     "typo-often"
+    ],
+    [
+     "typo",
+     "typo-present"
+    ],
+    [
+     "typo",
+     "typo-support"
+    ],
+    [
+     "typo",
+     "typo-division"
+    ],
+    [
+     "typo",
+     "typo-original"
+    ],
+    [
+     "typo",
+     "typo-position"
+    ],
+    [
+     "typo",
+     "typo-material"
+    ],
+    [
+     "typo",
+     "typo-property"
+    ],
+    [
+     "typo",
+     "typo-security"
+    ],
+    [
+     "typo",
+     "typo-training"
+    ],
+    [
+     "typo",
+     "typo-football"
+    ],
+    [
+     "typo",
+     "typo-course"
+    ],
+    [
+     "typo",
+     "typo-house"
+    ],
+    [
+     "typo",
+     "typo-great"
+    ],
+    [
+     "typo",
+     "typo-night"
+    ],
+    [
+     "typo",
+     "typo-control"
+    ],
+    [
+     "typo",
+     "typo-water"
+    ],
+    [
+     "typo",
+     "typo-market"
+    ],
+    [
+     "typo",
+     "typo-person"
+    ],
+    [
+     "typo",
+     "typo-number"
+    ],
+    [
+     "typo",
+     "typo-within"
+    ],
+    [
+     "typo",
+     "typo-second"
+    ],
+    [
+     "typo",
+     "typo-source"
+    ],
+    [
+     "typo",
+     "typo-first"
+    ],
+    [
+     "typo",
+     "typo-those"
+    ],
+    [
+     "typo",
+     "typo-short"
+    ],
+    [
+     "association",
+     "grief"
+    ],
+    [
+     "association",
+     "pregnant"
+    ],
+    [
+     "association",
+     "lie"
+    ],
+    [
+     "association",
+     "poverty"
+    ],
+    [
+     "association",
+     "proposal"
+    ],
+    [
+     "association",
+     "divorce"
+    ],
+    [
+     "association",
+     "relief"
+    ],
+    [
+     "association",
+     "darwin"
+    ],
+    [
+     "association",
+     "lincoln"
+    ],
+    [
+     "association",
+     "obama"
+    ],
+    [
+     "association",
+     "churchill"
+    ],
+    [
+     "association",
+     "newton"
+    ],
+    [
+     "association",
+     "mozart"
+    ],
+    [
+     "association",
+     "armstrong"
+    ],
+    [
+     "association",
+     "wright"
+    ],
+    [
+     "association",
+     "gandhi"
+    ],
+    [
+     "association",
+     "edison"
+    ],
+    [
+     "association",
+     "cia"
+    ],
+    [
+     "association",
+     "vatican"
+    ],
+    [
+     "association",
+     "pentagon"
+    ],
+    [
+     "association",
+     "unesco"
+    ],
+    [
+     "association",
+     "anger"
+    ],
+    [
+     "association",
+     "frustrated"
+    ],
+    [
+     "association",
+     "lonely"
+    ],
+    [
+     "association",
+     "shame"
+    ],
+    [
+     "association",
+     "noir"
+    ],
+    [
+     "association",
+     "horror"
+    ],
+    [
+     "association",
+     "rivals"
+    ],
+    [
+     "association",
+     "boss"
+    ],
+    [
+     "association",
+     "neighbors"
+    ],
+    [
+     "association",
+     "teacher"
+    ],
+    [
+     "association",
+     "underwater"
+    ],
+    [
+     "association",
+     "desert"
+    ],
+    [
+     "association",
+     "chess"
+    ],
+    [
+     "association",
+     "poker"
+    ],
+    [
+     "association",
+     "interview"
+    ],
+    [
+     "association",
+     "dawn"
+    ],
+    [
+     "association",
+     "winter"
+    ],
+    [
+     "association",
+     "death-h"
+    ],
+    [
+     "association",
+     "war-h"
+    ],
+    [
+     "association",
+     "love-h"
+    ],
+    [
+     "association",
+     "home-h"
+    ],
+    [
+     "association",
+     "school-h"
+    ],
+    [
+     "association",
+     "office-h"
+    ],
+    [
+     "association",
+     "court-h"
+    ],
+    [
+     "association",
+     "park-h"
+    ],
+    [
+     "association",
+     "city-h"
+    ],
+    [
+     "association",
+     "town-h"
+    ],
+    [
+     "association",
+     "field-h"
+    ],
+    [
+     "association",
+     "store-h"
+    ],
+    [
+     "association",
+     "art-h"
+    ],
+    [
+     "association",
+     "music-h"
+    ],
+    [
+     "association",
+     "math-h"
+    ],
+    [
+     "association",
+     "science-h"
+    ],
+    [
+     "association",
+     "law-h"
+    ],
+    [
+     "association",
+     "film-h"
+    ],
+    [
+     "association",
+     "code-h"
+    ],
+    [
+     "association",
+     "news-h"
+    ],
+    [
+     "association",
+     "night-h"
+    ],
+    [
+     "association",
+     "past-h"
+    ],
+    [
+     "association",
+     "future-h"
+    ],
+    [
+     "association",
+     "race-h"
+    ],
+    [
+     "association",
+     "game-h"
+    ],
+    [
+     "association",
+     "test-h"
+    ],
+    [
+     "association",
+     "search-h"
+    ],
+    [
+     "association",
+     "free-h"
+    ],
+    [
+     "association",
+     "found-h"
+    ],
+    [
+     "association",
+     "king-h"
+    ],
+    [
+     "association",
+     "child-h"
+    ],
+    [
+     "association",
+     "air-h"
+    ],
+    [
+     "association",
+     "france-h"
+    ],
+    [
+     "association",
+     "china-h"
+    ],
+    [
+     "association",
+     "london-h"
+    ],
+    [
+     "association",
+     "book-h"
+    ],
+    [
+     "association",
+     "time-h"
+    ],
+    [
+     "association",
+     "fr-ecole"
+    ],
+    [
+     "association",
+     "fr-eglise"
+    ],
+    [
+     "association",
+     "fr-pere"
+    ],
+    [
+     "association",
+     "de-konig"
+    ],
+    [
+     "association",
+     "es-dia"
+    ],
+    [
+     "association",
+     "pt-agua"
+    ],
+    [
+     "association",
+     "es-musica"
+    ],
+    [
+     "poetry",
+     "couplet-breath-death"
+    ],
+    [
+     "poetry",
+     "couplet-stone-bone"
+    ],
+    [
+     "poetry",
+     "couplet-divine-wine"
+    ],
+    [
+     "poetry",
+     "couplet-flame-name"
+    ],
+    [
+     "poetry",
+     "couplet-sleep-deep"
+    ],
+    [
+     "poetry",
+     "couplet-gold-cold"
+    ],
+    [
+     "poetry",
+     "couplet-flight-night"
+    ],
+    [
+     "poetry",
+     "couplet-true-through"
+    ],
+    [
+     "poetry",
+     "couplet-throne-alone"
+    ],
+    [
+     "poetry",
+     "couplet-divine-wine-to-sign"
+    ],
+    [
+     "poetry",
+     "couplet-dust-trust"
+    ],
+    [
+     "poetry",
+     "couplet-bed-dead"
+    ],
+    [
+     "poetry",
+     "couplet-sea-free"
+    ],
+    [
+     "poetry",
+     "couplet-art-heart"
+    ],
+    [
+     "poetry",
+     "couplet-rain-pain"
+    ],
+    [
+     "poetry",
+     "couplet-snow-grow"
+    ],
+    [
+     "poetry",
+     "couplet-shore-more"
+    ],
+    [
+     "poetry",
+     "couplet-heart-apart"
+    ],
+    [
+     "poetry",
+     "couplet-eyes-lies"
+    ],
+    [
+     "poetry",
+     "couplet-chase-face"
+    ],
+    [
+     "poetry",
+     "couplet-trap-map"
+    ],
+    [
+     "poetry",
+     "couplet-gate-fate"
+    ],
+    [
+     "poetry",
+     "couplet-mind-find"
+    ],
+    [
+     "poetry",
+     "couplet-dream-seem"
+    ],
+    [
+     "poetry",
+     "couplet-time-climb"
+    ],
+    [
+     "poetry",
+     "couplet-head-bed"
+    ],
+    [
+     "poetry",
+     "couplet-deep-keep"
+    ],
+    [
+     "poetry",
+     "couplet-cat-mat"
+    ],
+    [
+     "poetry",
+     "couplet-cake-mistake"
+    ],
+    [
+     "poetry",
+     "couplet-shoe-blue"
+    ],
+    [
+     "poetry",
+     "couplet-song-long"
+    ],
+    [
+     "poetry",
+     "couplet-near-fear"
+    ],
+    [
+     "poetry",
+     "couplet-clear-year"
+    ],
+    [
+     "poetry",
+     "couplet-sky-fly"
+    ],
+    [
+     "poetry",
+     "couplet-star-far"
+    ],
+    [
+     "poetry",
+     "couplet-bend-end"
+    ],
+    [
+     "poetry",
+     "couplet-white-write"
+    ],
+    [
+     "poetry",
+     "couplet-gray-day"
+    ],
+    [
+     "poetry",
+     "couplet-stars-space"
+    ],
+    [
+     "poetry",
+     "couplet-pace-race"
+    ],
+    [
+     "poetry",
+     "couplet-base-case"
+    ],
+    [
+     "poetry",
+     "couplet-blame-game"
+    ],
+    [
+     "poetry",
+     "couplet-frame-same"
+    ],
+    [
+     "poetry",
+     "couplet-scar-star"
+    ],
+    [
+     "poetry",
+     "couplet-jar-car"
+    ],
+    [
+     "poetry",
+     "couplet-gown-down"
+    ],
+    [
+     "poetry",
+     "couplet-sold-told"
+    ],
+    [
+     "poetry",
+     "couplet-regret-met"
+    ],
+    [
+     "poetry",
+     "couplet-brook-look"
+    ],
+    [
+     "poetry",
+     "couplet-shook-took"
+    ],
+    [
+     "poetry",
+     "couplet-above-love"
+    ],
+    [
+     "poetry",
+     "couplet-heart-art"
+    ],
+    [
+     "poetry",
+     "couplet-apart-part"
+    ],
+    [
+     "poetry",
+     "couplet-depart-start"
+    ],
+    [
+     "poetry",
+     "couplet-hall-call"
+    ],
+    [
+     "poetry",
+     "couplet-hand-land"
+    ],
+    [
+     "poetry",
+     "couplet-crack-black"
+    ],
+    [
+     "poetry",
+     "couplet-fun-won"
+    ],
+    [
+     "poetry",
+     "couplet-mistake-make"
+    ],
+    [
+     "poetry",
+     "couplet-grow-show"
+    ],
+    [
+     "poetry",
+     "couplet-dead-red"
+    ],
+    [
+     "poetry",
+     "couplet-ahead-head"
+    ],
+    [
+     "poetry",
+     "couplet-fate-great"
+    ],
+    [
+     "poetry",
+     "couplet-sound-found"
+    ]
+   ]
+  },
+  "1": {
+   "dev": [
+    [
+     "multihop",
+     "carnival-ocean"
+    ],
+    [
+     "multihop",
+     "holiday-christmas-monthnum"
+    ],
+    [
+     "multihop",
+     "holiday-halloween-monthnum"
+    ],
+    [
+     "multihop",
+     "etym-caesar-monthnum"
+    ],
+    [
+     "multihop",
+     "louvre-language"
+    ],
+    [
+     "multihop",
+     "dual-stars-visible-opposite"
+    ],
+    [
+     "multilingual",
+     "romanian-opposite-young"
+    ],
+    [
+     "multilingual",
+     "italian-number-two"
+    ],
+    [
+     "multilingual",
+     "german-family-aunt"
+    ],
+    [
+     "multilingual",
+     "croatian-opposite-big"
+    ],
+    [
+     "multilingual",
+     "irish-opposite-big"
+    ],
+    [
+     "multilingual",
+     "fr-month-after-jan"
+    ],
+    [
+     "multilingual",
+     "de-month-after-jul"
+    ],
+    [
+     "multilingual",
+     "de-month-before-dec"
+    ],
+    [
+     "multilingual",
+     "es-double-three"
+    ],
+    [
+     "multilingual",
+     "es-number-after-two"
+    ],
+    [
+     "multilingual",
+     "pt-size-big-small"
+    ],
+    [
+     "multilingual",
+     "de-place-up-down"
+    ],
+    [
+     "multilingual",
+     "es-place-up-down"
+    ],
+    [
+     "multilingual",
+     "frn-month-after-jun"
+    ],
+    [
+     "typo",
+     "typo-government"
+    ],
+    [
+     "typo",
+     "typo-business"
+    ],
+    [
+     "typo",
+     "typo-really"
+    ],
+    [
+     "typo",
+     "typo-science"
+    ],
+    [
+     "typo",
+     "typo-without"
+    ],
+    [
+     "typo",
+     "typo-several"
+    ],
+    [
+     "typo",
+     "typo-single"
+    ],
+    [
+     "typo",
+     "typo-little"
+    ],
+    [
+     "typo",
+     "typo-although"
+    ],
+    [
+     "typo",
+     "typo-again"
+    ],
+    [
+     "typo",
+     "typo-level"
+    ],
+    [
+     "typo",
+     "typo-order"
+    ],
+    [
+     "typo",
+     "typo-major"
+    ],
+    [
+     "typo",
+     "typo-often"
+    ],
+    [
+     "typo",
+     "typo-present"
+    ],
+    [
+     "typo",
+     "typo-house"
+    ],
+    [
+     "typo",
+     "typo-number"
+    ],
+    [
+     "typo",
+     "typo-since"
+    ],
+    [
+     "typo",
+     "typo-first"
+    ],
+    [
+     "association",
+     "fired"
+    ],
+    [
+     "association",
+     "divorce"
+    ],
+    [
+     "association",
+     "pennsylvania"
+    ],
+    [
+     "association",
+     "olympics"
+    ],
+    [
+     "association",
+     "churchill"
+    ],
+    [
+     "association",
+     "mozart"
+    ],
+    [
+     "association",
+     "berlin"
+    ],
+    [
+     "association",
+     "noir"
+    ],
+    [
+     "association",
+     "underwater"
+    ],
+    [
+     "association",
+     "chess"
+    ],
+    [
+     "association",
+     "dawn"
+    ],
+    [
+     "association",
+     "love-h"
+    ],
+    [
+     "association",
+     "field-h"
+    ],
+    [
+     "association",
+     "store-h"
+    ],
+    [
+     "association",
+     "art-h"
+    ],
+    [
+     "association",
+     "science-h"
+    ],
+    [
+     "association",
+     "king-h"
+    ],
+    [
+     "association",
+     "light-h"
+    ],
+    [
+     "association",
+     "book-h"
+    ],
+    [
+     "association",
+     "es-rio"
+    ],
+    [
+     "poetry",
+     "couplet-throne-alone"
+    ],
+    [
+     "poetry",
+     "couplet-bed-dead"
+    ],
+    [
+     "poetry",
+     "couplet-rain-pain"
+    ],
+    [
+     "poetry",
+     "couplet-snow-grow"
+    ],
+    [
+     "poetry",
+     "couplet-eyes-lies"
+    ],
+    [
+     "poetry",
+     "couplet-fall-wall"
+    ],
+    [
+     "poetry",
+     "couplet-chase-face"
+    ],
+    [
+     "poetry",
+     "couplet-near-fear"
+    ],
+    [
+     "poetry",
+     "couplet-gray-day"
+    ],
+    [
+     "poetry",
+     "couplet-pace-race"
+    ],
+    [
+     "poetry",
+     "couplet-crown-town"
+    ],
+    [
+     "poetry",
+     "couplet-sold-told"
+    ],
+    [
+     "poetry",
+     "couplet-crack-black"
+    ],
+    [
+     "poetry",
+     "couplet-fun-won"
+    ],
+    [
+     "poetry",
+     "couplet-fate-great"
+    ]
+   ],
+   "test": [
+    [
+     "multihop",
+     "amazon-language"
+    ],
+    [
+     "multihop",
+     "spider-legs"
+    ],
+    [
+     "multihop",
+     "atomic-26-symbol"
+    ],
+    [
+     "multihop",
+     "atomic-29-symbol"
+    ],
+    [
+     "multihop",
+     "planet-3-moons"
+    ],
+    [
+     "multihop",
+     "month-3-godof"
+    ],
+    [
+     "multihop",
+     "etym-frigg-position"
+    ],
+    [
+     "multihop",
+     "chem-photosynthesis-Z"
+    ],
+    [
+     "multihop",
+     "chem-atmosphere-Z"
+    ],
+    [
+     "multihop",
+     "chem-organic-Z"
+    ],
+    [
+     "multihop",
+     "chem-bones-Z"
+    ],
+    [
+     "multihop",
+     "func-pumps-chambers"
+    ],
+    [
+     "multihop",
+     "func-filters-count"
+    ],
+    [
+     "multihop",
+     "birthstone-emerald-month"
+    ],
+    [
+     "multihop",
+     "violin-strings"
+    ],
+    [
+     "multihop",
+     "holiday-independence-monthnum"
+    ],
+    [
+     "multihop",
+     "holiday-valentines-monthnum"
+    ],
+    [
+     "multihop",
+     "etym-janus-monthnum"
+    ],
+    [
+     "multihop",
+     "month-7-namedafter"
+    ],
+    [
+     "multihop",
+     "inv-balloon-opposite"
+    ],
+    [
+     "multihop",
+     "inv-roots-opposite"
+    ],
+    [
+     "multihop",
+     "firstletter-halloween-month"
+    ],
+    [
+     "multihop",
+     "firstletter-valentines-month"
+    ],
+    [
+     "multihop",
+     "pred-valentines-prevmonth"
+    ],
+    [
+     "multihop",
+     "dual-photosynthesis-opposite"
+    ],
+    [
+     "multihop",
+     "double-dice-faces"
+    ],
+    [
+     "multihop",
+     "letterpos-oxygen-symbol"
+    ],
+    [
+     "multilingual",
+     "spanish-opposite-big"
+    ],
+    [
+     "multilingual",
+     "french-season-summer"
+    ],
+    [
+     "multilingual",
+     "german-opposite-loud"
+    ],
+    [
+     "multilingual",
+     "arabic-color-blood"
+    ],
+    [
+     "multilingual",
+     "dutch-opposite-big"
+    ],
+    [
+     "multilingual",
+     "turkish-opposite-fast"
+    ],
+    [
+     "multilingual",
+     "thai-color-blood"
+    ],
+    [
+     "multilingual",
+     "hungarian-color-sea"
+    ],
+    [
+     "multilingual",
+     "spanish-number-three"
+    ],
+    [
+     "multilingual",
+     "german-number-five"
+    ],
+    [
+     "multilingual",
+     "french-number-seven"
+    ],
+    [
+     "multilingual",
+     "russian-number-four"
+    ],
+    [
+     "multilingual",
+     "chinese-number-eight"
+    ],
+    [
+     "multilingual",
+     "portuguese-direction-up"
+    ],
+    [
+     "multilingual",
+     "dutch-direction-left"
+    ],
+    [
+     "multilingual",
+     "polish-direction-left"
+    ],
+    [
+     "multilingual",
+     "spanish-body-see"
+    ],
+    [
+     "multilingual",
+     "spanish-family-uncle"
+    ],
+    [
+     "multilingual",
+     "italian-family-grandmother"
+    ],
+    [
+     "multilingual",
+     "spanish-phase-water"
+    ],
+    [
+     "multilingual",
+     "german-phase-water"
+    ],
+    [
+     "multilingual",
+     "ukrainian-opposite-day"
+    ],
+    [
+     "multilingual",
+     "bulgarian-color-grass"
+    ],
+    [
+     "multilingual",
+     "serbian-opposite-day"
+    ],
+    [
+     "multilingual",
+     "estonian-opposite-open"
+    ],
+    [
+     "multilingual",
+     "bengali-opposite-up"
+    ],
+    [
+     "multilingual",
+     "fr-month-after-may"
+    ],
+    [
+     "multilingual",
+     "fr-month-before-mar"
+    ],
+    [
+     "multilingual",
+     "de-month-after-jan"
+    ],
+    [
+     "multilingual",
+     "es-month-after-mar"
+    ],
+    [
+     "multilingual",
+     "es-month-after-sep"
+    ],
+    [
+     "multilingual",
+     "es-month-before-jun"
+    ],
+    [
+     "multilingual",
+     "pt-month-after-apr"
+    ],
+    [
+     "multilingual",
+     "fr-double-three"
+    ],
+    [
+     "multilingual",
+     "de-half-six"
+    ],
+    [
+     "multilingual",
+     "es-half-four"
+    ],
+    [
+     "multilingual",
+     "fr-number-after-four"
+    ],
+    [
+     "multilingual",
+     "de-number-after-three"
+    ],
+    [
+     "multilingual",
+     "pt-number-after-five"
+    ],
+    [
+     "multilingual",
+     "fr-color-night"
+    ],
+    [
+     "multilingual",
+     "de-color-night"
+    ],
+    [
+     "multilingual",
+     "fr-time-after-night"
+    ],
+    [
+     "multilingual",
+     "de-time-after-night"
+    ],
+    [
+     "multilingual",
+     "es-time-after-day"
+    ],
+    [
+     "multilingual",
+     "pt-time-after-night"
+    ],
+    [
+     "multilingual",
+     "fr-size-big-small"
+    ],
+    [
+     "multilingual",
+     "de-size-big-small"
+    ],
+    [
+     "multilingual",
+     "es-size-big-small"
+    ],
+    [
+     "multilingual",
+     "fr-place-up-down"
+    ],
+    [
+     "multilingual",
+     "pt-place-up-down"
+    ],
+    [
+     "multilingual",
+     "fr-place-near-far"
+    ],
+    [
+     "multilingual",
+     "de-place-near-far"
+    ],
+    [
+     "multilingual",
+     "es-place-near-far"
+    ],
+    [
+     "multilingual",
+     "pt-place-near-far"
+    ],
+    [
+     "multilingual",
+     "fr-time-old-young"
+    ],
+    [
+     "multilingual",
+     "fr-order-first-last"
+    ],
+    [
+     "multilingual",
+     "de-order-first-last"
+    ],
+    [
+     "multilingual",
+     "es-order-first-last"
+    ],
+    [
+     "multilingual",
+     "pt-order-first-last"
+    ],
+    [
+     "typo",
+     "typo-language"
+    ],
+    [
+     "typo",
+     "typo-across"
+    ],
+    [
+     "typo",
+     "typo-search"
+    ],
+    [
+     "typo",
+     "typo-address"
+    ],
+    [
+     "typo",
+     "typo-because"
+    ],
+    [
+     "typo",
+     "typo-until"
+    ],
+    [
+     "typo",
+     "typo-people"
+    ],
+    [
+     "typo",
+     "typo-something"
+    ],
+    [
+     "typo",
+     "typo-different"
+    ],
+    [
+     "typo",
+     "typo-field"
+    ],
+    [
+     "typo",
+     "typo-review"
+    ],
+    [
+     "typo",
+     "typo-height"
+    ],
+    [
+     "typo",
+     "typo-library"
+    ],
+    [
+     "typo",
+     "typo-February"
+    ],
+    [
+     "typo",
+     "typo-together"
+    ],
+    [
+     "typo",
+     "typo-account"
+    ],
+    [
+     "typo",
+     "typo-function"
+    ],
+    [
+     "typo",
+     "typo-against"
+    ],
+    [
+     "typo",
+     "typo-around"
+    ],
+    [
+     "typo",
+     "typo-important"
+    ],
+    [
+     "typo",
+     "typo-building"
+    ],
+    [
+     "typo",
+     "typo-another"
+    ],
+    [
+     "typo",
+     "typo-between"
+    ],
+    [
+     "typo",
+     "typo-special"
+    ],
+    [
+     "typo",
+     "typo-country"
+    ],
+    [
+     "typo",
+     "typo-company"
+    ],
+    [
+     "typo",
+     "typo-already"
+    ],
+    [
+     "typo",
+     "typo-which"
+    ],
+    [
+     "typo",
+     "typo-running"
+    ],
+    [
+     "typo",
+     "typo-college"
+    ],
+    [
+     "typo",
+     "typo-million"
+    ],
+    [
+     "typo",
+     "typo-village"
+    ],
+    [
+     "typo",
+     "typo-message"
+    ],
+    [
+     "typo",
+     "typo-success"
+    ],
+    [
+     "typo",
+     "typo-change"
+    ],
+    [
+     "typo",
+     "typo-length"
+    ],
+    [
+     "typo",
+     "typo-always"
+    ],
+    [
+     "typo",
+     "typo-island"
+    ],
+    [
+     "typo",
+     "typo-already2"
+    ],
+    [
+     "typo",
+     "typo-program"
+    ],
+    [
+     "typo",
+     "typo-model"
+    ],
+    [
+     "typo",
+     "typo-family"
+    ],
+    [
+     "typo",
+     "typo-future"
+    ],
+    [
+     "typo",
+     "typo-local"
+    ],
+    [
+     "typo",
+     "typo-power"
+    ],
+    [
+     "typo",
+     "typo-study"
+    ],
+    [
+     "typo",
+     "typo-write"
+    ],
+    [
+     "typo",
+     "typo-young"
+    ],
+    [
+     "typo",
+     "typo-human"
+    ],
+    [
+     "typo",
+     "typo-product"
+    ],
+    [
+     "typo",
+     "typo-project"
+    ],
+    [
+     "typo",
+     "typo-support"
+    ],
+    [
+     "typo",
+     "typo-division"
+    ],
+    [
+     "typo",
+     "typo-original"
+    ],
+    [
+     "typo",
+     "typo-position"
+    ],
+    [
+     "typo",
+     "typo-material"
+    ],
+    [
+     "typo",
+     "typo-property"
+    ],
+    [
+     "typo",
+     "typo-security"
+    ],
+    [
+     "typo",
+     "typo-training"
+    ],
+    [
+     "typo",
+     "typo-football"
+    ],
+    [
+     "typo",
+     "typo-course"
+    ],
+    [
+     "typo",
+     "typo-great"
+    ],
+    [
+     "typo",
+     "typo-light"
+    ],
+    [
+     "typo",
+     "typo-night"
+    ],
+    [
+     "typo",
+     "typo-right"
+    ],
+    [
+     "typo",
+     "typo-control"
+    ],
+    [
+     "typo",
+     "typo-would"
+    ],
+    [
+     "typo",
+     "typo-world"
+    ],
+    [
+     "typo",
+     "typo-water"
+    ],
+    [
+     "typo",
+     "typo-market"
+    ],
+    [
+     "typo",
+     "typo-person"
+    ],
+    [
+     "typo",
+     "typo-within"
+    ],
+    [
+     "typo",
+     "typo-second"
+    ],
+    [
+     "typo",
+     "typo-source"
+    ],
+    [
+     "typo",
+     "typo-action"
+    ],
+    [
+     "typo",
+     "typo-those"
+    ],
+    [
+     "typo",
+     "typo-short"
+    ],
+    [
+     "association",
+     "grief"
+    ],
+    [
+     "association",
+     "pregnant"
+    ],
+    [
+     "association",
+     "lie"
+    ],
+    [
+     "association",
+     "poverty"
+    ],
+    [
+     "association",
+     "proposal"
+    ],
+    [
+     "association",
+     "relief"
+    ],
+    [
+     "association",
+     "prohibition"
+    ],
+    [
+     "association",
+     "nasa"
+    ],
+    [
+     "association",
+     "einstein"
+    ],
+    [
+     "association",
+     "darwin"
+    ],
+    [
+     "association",
+     "beatles"
+    ],
+    [
+     "association",
+     "lincoln"
+    ],
+    [
+     "association",
+     "obama"
+    ],
+    [
+     "association",
+     "newton"
+    ],
+    [
+     "association",
+     "armstrong"
+    ],
+    [
+     "association",
+     "wright"
+    ],
+    [
+     "association",
+     "gandhi"
+    ],
+    [
+     "association",
+     "edison"
+    ],
+    [
+     "association",
+     "cia"
+    ],
+    [
+     "association",
+     "vatican"
+    ],
+    [
+     "association",
+     "hollywood"
+    ],
+    [
+     "association",
+     "pentagon"
+    ],
+    [
+     "association",
+     "unesco"
+    ],
+    [
+     "association",
+     "anger"
+    ],
+    [
+     "association",
+     "frustrated"
+    ],
+    [
+     "association",
+     "lonely"
+    ],
+    [
+     "association",
+     "shame"
+    ],
+    [
+     "association",
+     "horror"
+    ],
+    [
+     "association",
+     "fairy"
+    ],
+    [
+     "association",
+     "siblings"
+    ],
+    [
+     "association",
+     "rivals"
+    ],
+    [
+     "association",
+     "mother"
+    ],
+    [
+     "association",
+     "boss"
+    ],
+    [
+     "association",
+     "neighbors"
+    ],
+    [
+     "association",
+     "teacher"
+    ],
+    [
+     "association",
+     "desert"
+    ],
+    [
+     "association",
+     "poker"
+    ],
+    [
+     "association",
+     "interview"
+    ],
+    [
+     "association",
+     "winter"
+    ],
+    [
+     "association",
+     "death-h"
+    ],
+    [
+     "association",
+     "war-h"
+    ],
+    [
+     "association",
+     "home-h"
+    ],
+    [
+     "association",
+     "school-h"
+    ],
+    [
+     "association",
+     "church-h"
+    ],
+    [
+     "association",
+     "office-h"
+    ],
+    [
+     "association",
+     "court-h"
+    ],
+    [
+     "association",
+     "park-h"
+    ],
+    [
+     "association",
+     "city-h"
+    ],
+    [
+     "association",
+     "town-h"
+    ],
+    [
+     "association",
+     "music-h"
+    ],
+    [
+     "association",
+     "math-h"
+    ],
+    [
+     "association",
+     "history-h"
+    ],
+    [
+     "association",
+     "law-h"
+    ],
+    [
+     "association",
+     "film-h"
+    ],
+    [
+     "association",
+     "code-h"
+    ],
+    [
+     "association",
+     "news-h"
+    ],
+    [
+     "association",
+     "night-h"
+    ],
+    [
+     "association",
+     "past-h"
+    ],
+    [
+     "association",
+     "future-h"
+    ],
+    [
+     "association",
+     "race-h"
+    ],
+    [
+     "association",
+     "game-h"
+    ],
+    [
+     "association",
+     "test-h"
+    ],
+    [
+     "association",
+     "search-h"
+    ],
+    [
+     "association",
+     "free-h"
+    ],
+    [
+     "association",
+     "found-h"
+    ],
+    [
+     "association",
+     "father-h"
+    ],
+    [
+     "association",
+     "child-h"
+    ],
+    [
+     "association",
+     "water-h"
+    ],
+    [
+     "association",
+     "space-h"
+    ],
+    [
+     "association",
+     "air-h"
+    ],
+    [
+     "association",
+     "france-h"
+    ],
+    [
+     "association",
+     "china-h"
+    ],
+    [
+     "association",
+     "london-h"
+    ],
+    [
+     "association",
+     "time-h"
+    ],
+    [
+     "association",
+     "fr-ecole"
+    ],
+    [
+     "association",
+     "fr-eglise"
+    ],
+    [
+     "association",
+     "fr-pere"
+    ],
+    [
+     "association",
+     "fr-cafe"
+    ],
+    [
+     "association",
+     "de-konig"
+    ],
+    [
+     "association",
+     "es-dia"
+    ],
+    [
+     "association",
+     "pt-agua"
+    ],
+    [
+     "association",
+     "es-musica"
+    ],
+    [
+     "poetry",
+     "couplet-breath-death"
+    ],
+    [
+     "poetry",
+     "couplet-stone-bone"
+    ],
+    [
+     "poetry",
+     "couplet-divine-wine"
+    ],
+    [
+     "poetry",
+     "couplet-flame-name"
+    ],
+    [
+     "poetry",
+     "couplet-sleep-deep"
+    ],
+    [
+     "poetry",
+     "couplet-gold-cold"
+    ],
+    [
+     "poetry",
+     "couplet-flight-night"
+    ],
+    [
+     "poetry",
+     "couplet-wave-grave"
+    ],
+    [
+     "poetry",
+     "couplet-true-through"
+    ],
+    [
+     "poetry",
+     "couplet-divine-wine-to-sign"
+    ],
+    [
+     "poetry",
+     "couplet-dust-trust"
+    ],
+    [
+     "poetry",
+     "couplet-sea-free"
+    ],
+    [
+     "poetry",
+     "couplet-moon-soon"
+    ],
+    [
+     "poetry",
+     "couplet-art-heart"
+    ],
+    [
+     "poetry",
+     "couplet-shore-more"
+    ],
+    [
+     "poetry",
+     "couplet-heart-apart"
+    ],
+    [
+     "poetry",
+     "couplet-miss-kiss"
+    ],
+    [
+     "poetry",
+     "couplet-hold-old"
+    ],
+    [
+     "poetry",
+     "couplet-trap-map"
+    ],
+    [
+     "poetry",
+     "couplet-gate-fate"
+    ],
+    [
+     "poetry",
+     "couplet-mind-find"
+    ],
+    [
+     "poetry",
+     "couplet-dream-seem"
+    ],
+    [
+     "poetry",
+     "couplet-time-climb"
+    ],
+    [
+     "poetry",
+     "couplet-head-bed"
+    ],
+    [
+     "poetry",
+     "couplet-deep-keep"
+    ],
+    [
+     "poetry",
+     "couplet-cat-mat"
+    ],
+    [
+     "poetry",
+     "couplet-cake-mistake"
+    ],
+    [
+     "poetry",
+     "couplet-shoe-blue"
+    ],
+    [
+     "poetry",
+     "couplet-foam-home"
+    ],
+    [
+     "poetry",
+     "couplet-song-long"
+    ],
+    [
+     "poetry",
+     "couplet-clear-year"
+    ],
+    [
+     "poetry",
+     "couplet-sky-fly"
+    ],
+    [
+     "poetry",
+     "couplet-star-far"
+    ],
+    [
+     "poetry",
+     "couplet-bend-end"
+    ],
+    [
+     "poetry",
+     "couplet-white-write"
+    ],
+    [
+     "poetry",
+     "couplet-away-way"
+    ],
+    [
+     "poetry",
+     "couplet-stars-space"
+    ],
+    [
+     "poetry",
+     "couplet-chase-place"
+    ],
+    [
+     "poetry",
+     "couplet-base-case"
+    ],
+    [
+     "poetry",
+     "couplet-blame-game"
+    ],
+    [
+     "poetry",
+     "couplet-frame-same"
+    ],
+    [
+     "poetry",
+     "couplet-fear-near"
+    ],
+    [
+     "poetry",
+     "couplet-scar-star"
+    ],
+    [
+     "poetry",
+     "couplet-jar-car"
+    ],
+    [
+     "poetry",
+     "couplet-sea-see"
+    ],
+    [
+     "poetry",
+     "couplet-gown-down"
+    ],
+    [
+     "poetry",
+     "couplet-regret-met"
+    ],
+    [
+     "poetry",
+     "couplet-threat-set"
+    ],
+    [
+     "poetry",
+     "couplet-brook-look"
+    ],
+    [
+     "poetry",
+     "couplet-shook-took"
+    ],
+    [
+     "poetry",
+     "couplet-above-love"
+    ],
+    [
+     "poetry",
+     "couplet-heart-art"
+    ],
+    [
+     "poetry",
+     "couplet-apart-part"
+    ],
+    [
+     "poetry",
+     "couplet-depart-start"
+    ],
+    [
+     "poetry",
+     "couplet-hall-call"
+    ],
+    [
+     "poetry",
+     "couplet-hand-land"
+    ],
+    [
+     "poetry",
+     "couplet-sun-done"
+    ],
+    [
+     "poetry",
+     "couplet-mistake-make"
+    ],
+    [
+     "poetry",
+     "couplet-slow-low"
+    ],
+    [
+     "poetry",
+     "couplet-grow-show"
+    ],
+    [
+     "poetry",
+     "couplet-dead-red"
+    ],
+    [
+     "poetry",
+     "couplet-ahead-head"
+    ],
+    [
+     "poetry",
+     "couplet-wait-late"
+    ],
+    [
+     "poetry",
+     "couplet-sound-found"
+    ]
+   ]
+  },
+  "2": {
+   "dev": [
+    [
+     "multihop",
+     "carnival-ocean"
+    ],
+    [
+     "multihop",
+     "holiday-independence-monthnum"
+    ],
+    [
+     "multihop",
+     "holiday-valentines-monthnum"
+    ],
+    [
+     "multihop",
+     "etym-caesar-monthnum"
+    ],
+    [
+     "multihop",
+     "firstletter-valentines-month"
+    ],
+    [
+     "multihop",
+     "pred-valentines-prevmonth"
+    ],
+    [
+     "multilingual",
+     "spanish-opposite-big"
+    ],
+    [
+     "multilingual",
+     "thai-color-blood"
+    ],
+    [
+     "multilingual",
+     "german-family-aunt"
+    ],
+    [
+     "multilingual",
+     "spanish-phase-water"
+    ],
+    [
+     "multilingual",
+     "bulgarian-color-grass"
+    ],
+    [
+     "multilingual",
+     "serbian-opposite-day"
+    ],
+    [
+     "multilingual",
+     "fr-month-after-may"
+    ],
+    [
+     "multilingual",
+     "de-month-before-dec"
+    ],
+    [
+     "multilingual",
+     "es-month-before-jun"
+    ],
+    [
+     "multilingual",
+     "de-half-six"
+    ],
+    [
+     "multilingual",
+     "es-double-three"
+    ],
+    [
+     "multilingual",
+     "pt-number-after-five"
+    ],
+    [
+     "multilingual",
+     "es-place-near-far"
+    ],
+    [
+     "multilingual",
+     "de-order-first-last"
+    ],
+    [
+     "typo",
+     "typo-search"
+    ],
+    [
+     "typo",
+     "typo-something"
+    ],
+    [
+     "typo",
+     "typo-library"
+    ],
+    [
+     "typo",
+     "typo-February"
+    ],
+    [
+     "typo",
+     "typo-another"
+    ],
+    [
+     "typo",
+     "typo-special"
+    ],
+    [
+     "typo",
+     "typo-running"
+    ],
+    [
+     "typo",
+     "typo-million"
+    ],
+    [
+     "typo",
+     "typo-village"
+    ],
+    [
+     "typo",
+     "typo-little"
+    ],
+    [
+     "typo",
+     "typo-again"
+    ],
+    [
+     "typo",
+     "typo-order"
+    ],
+    [
+     "typo",
+     "typo-human"
+    ],
+    [
+     "typo",
+     "typo-major"
+    ],
+    [
+     "typo",
+     "typo-original"
+    ],
+    [
+     "typo",
+     "typo-material"
+    ],
+    [
+     "typo",
+     "typo-number"
+    ],
+    [
+     "typo",
+     "typo-second"
+    ],
+    [
+     "typo",
+     "typo-first"
+    ],
+    [
+     "association",
+     "relief"
+    ],
+    [
+     "association",
+     "nasa"
+    ],
+    [
+     "association",
+     "lincoln"
+    ],
+    [
+     "association",
+     "cia"
+    ],
+    [
+     "association",
+     "noir"
+    ],
+    [
+     "association",
+     "interview"
+    ],
+    [
+     "association",
+     "dawn"
+    ],
+    [
+     "association",
+     "love-h"
+    ],
+    [
+     "association",
+     "office-h"
+    ],
+    [
+     "association",
+     "city-h"
+    ],
+    [
+     "association",
+     "field-h"
+    ],
+    [
+     "association",
+     "film-h"
+    ],
+    [
+     "association",
+     "game-h"
+    ],
+    [
+     "association",
+     "found-h"
+    ],
+    [
+     "association",
+     "water-h"
+    ],
+    [
+     "association",
+     "air-h"
+    ],
+    [
+     "association",
+     "china-h"
+    ],
+    [
+     "association",
+     "book-h"
+    ],
+    [
+     "association",
+     "time-h"
+    ],
+    [
+     "association",
+     "fr-pere"
+    ],
+    [
+     "poetry",
+     "couplet-flame-name"
+    ],
+    [
+     "poetry",
+     "couplet-wave-grave"
+    ],
+    [
+     "poetry",
+     "couplet-bed-dead"
+    ],
+    [
+     "poetry",
+     "couplet-fall-wall"
+    ],
+    [
+     "poetry",
+     "couplet-gate-fate"
+    ],
+    [
+     "poetry",
+     "couplet-shoe-blue"
+    ],
+    [
+     "poetry",
+     "couplet-bend-end"
+    ],
+    [
+     "poetry",
+     "couplet-stars-space"
+    ],
+    [
+     "poetry",
+     "couplet-chase-place"
+    ],
+    [
+     "poetry",
+     "couplet-base-case"
+    ],
+    [
+     "poetry",
+     "couplet-blame-game"
+    ],
+    [
+     "poetry",
+     "couplet-depart-start"
+    ],
+    [
+     "poetry",
+     "couplet-hand-land"
+    ],
+    [
+     "poetry",
+     "couplet-fun-won"
+    ],
+    [
+     "poetry",
+     "couplet-sound-found"
+    ]
+   ],
+   "test": [
+    [
+     "multihop",
+     "amazon-language"
+    ],
+    [
+     "multihop",
+     "spider-legs"
+    ],
+    [
+     "multihop",
+     "atomic-26-symbol"
+    ],
+    [
+     "multihop",
+     "atomic-29-symbol"
+    ],
+    [
+     "multihop",
+     "planet-3-moons"
+    ],
+    [
+     "multihop",
+     "month-3-godof"
+    ],
+    [
+     "multihop",
+     "etym-frigg-position"
+    ],
+    [
+     "multihop",
+     "chem-photosynthesis-Z"
+    ],
+    [
+     "multihop",
+     "chem-atmosphere-Z"
+    ],
+    [
+     "multihop",
+     "chem-organic-Z"
+    ],
+    [
+     "multihop",
+     "chem-bones-Z"
+    ],
+    [
+     "multihop",
+     "func-pumps-chambers"
+    ],
+    [
+     "multihop",
+     "func-filters-count"
+    ],
+    [
+     "multihop",
+     "birthstone-emerald-month"
+    ],
+    [
+     "multihop",
+     "violin-strings"
+    ],
+    [
+     "multihop",
+     "holiday-christmas-monthnum"
+    ],
+    [
+     "multihop",
+     "holiday-halloween-monthnum"
+    ],
+    [
+     "multihop",
+     "etym-janus-monthnum"
+    ],
+    [
+     "multihop",
+     "month-7-namedafter"
+    ],
+    [
+     "multihop",
+     "inv-balloon-opposite"
+    ],
+    [
+     "multihop",
+     "inv-roots-opposite"
+    ],
+    [
+     "multihop",
+     "louvre-language"
+    ],
+    [
+     "multihop",
+     "firstletter-halloween-month"
+    ],
+    [
+     "multihop",
+     "dual-stars-visible-opposite"
+    ],
+    [
+     "multihop",
+     "dual-photosynthesis-opposite"
+    ],
+    [
+     "multihop",
+     "double-dice-faces"
+    ],
+    [
+     "multihop",
+     "letterpos-oxygen-symbol"
+    ],
+    [
+     "multilingual",
+     "french-season-summer"
+    ],
+    [
+     "multilingual",
+     "german-opposite-loud"
+    ],
+    [
+     "multilingual",
+     "arabic-color-blood"
+    ],
+    [
+     "multilingual",
+     "dutch-opposite-big"
+    ],
+    [
+     "multilingual",
+     "turkish-opposite-fast"
+    ],
+    [
+     "multilingual",
+     "romanian-opposite-young"
+    ],
+    [
+     "multilingual",
+     "hungarian-color-sea"
+    ],
+    [
+     "multilingual",
+     "spanish-number-three"
+    ],
+    [
+     "multilingual",
+     "german-number-five"
+    ],
+    [
+     "multilingual",
+     "french-number-seven"
+    ],
+    [
+     "multilingual",
+     "italian-number-two"
+    ],
+    [
+     "multilingual",
+     "russian-number-four"
+    ],
+    [
+     "multilingual",
+     "chinese-number-eight"
+    ],
+    [
+     "multilingual",
+     "portuguese-direction-up"
+    ],
+    [
+     "multilingual",
+     "dutch-direction-left"
+    ],
+    [
+     "multilingual",
+     "polish-direction-left"
+    ],
+    [
+     "multilingual",
+     "spanish-body-see"
+    ],
+    [
+     "multilingual",
+     "spanish-family-uncle"
+    ],
+    [
+     "multilingual",
+     "italian-family-grandmother"
+    ],
+    [
+     "multilingual",
+     "german-phase-water"
+    ],
+    [
+     "multilingual",
+     "ukrainian-opposite-day"
+    ],
+    [
+     "multilingual",
+     "croatian-opposite-big"
+    ],
+    [
+     "multilingual",
+     "estonian-opposite-open"
+    ],
+    [
+     "multilingual",
+     "irish-opposite-big"
+    ],
+    [
+     "multilingual",
+     "bengali-opposite-up"
+    ],
+    [
+     "multilingual",
+     "fr-month-after-jan"
+    ],
+    [
+     "multilingual",
+     "fr-month-before-mar"
+    ],
+    [
+     "multilingual",
+     "de-month-after-jan"
+    ],
+    [
+     "multilingual",
+     "de-month-after-jul"
+    ],
+    [
+     "multilingual",
+     "es-month-after-mar"
+    ],
+    [
+     "multilingual",
+     "es-month-after-sep"
+    ],
+    [
+     "multilingual",
+     "pt-month-after-apr"
+    ],
+    [
+     "multilingual",
+     "fr-double-three"
+    ],
+    [
+     "multilingual",
+     "es-half-four"
+    ],
+    [
+     "multilingual",
+     "fr-number-after-four"
+    ],
+    [
+     "multilingual",
+     "de-number-after-three"
+    ],
+    [
+     "multilingual",
+     "es-number-after-two"
+    ],
+    [
+     "multilingual",
+     "fr-color-night"
+    ],
+    [
+     "multilingual",
+     "de-color-night"
+    ],
+    [
+     "multilingual",
+     "fr-time-after-night"
+    ],
+    [
+     "multilingual",
+     "de-time-after-night"
+    ],
+    [
+     "multilingual",
+     "es-time-after-day"
+    ],
+    [
+     "multilingual",
+     "pt-time-after-night"
+    ],
+    [
+     "multilingual",
+     "fr-size-big-small"
+    ],
+    [
+     "multilingual",
+     "de-size-big-small"
+    ],
+    [
+     "multilingual",
+     "es-size-big-small"
+    ],
+    [
+     "multilingual",
+     "pt-size-big-small"
+    ],
+    [
+     "multilingual",
+     "fr-place-up-down"
+    ],
+    [
+     "multilingual",
+     "de-place-up-down"
+    ],
+    [
+     "multilingual",
+     "es-place-up-down"
+    ],
+    [
+     "multilingual",
+     "pt-place-up-down"
+    ],
+    [
+     "multilingual",
+     "fr-place-near-far"
+    ],
+    [
+     "multilingual",
+     "de-place-near-far"
+    ],
+    [
+     "multilingual",
+     "pt-place-near-far"
+    ],
+    [
+     "multilingual",
+     "fr-time-old-young"
+    ],
+    [
+     "multilingual",
+     "fr-order-first-last"
+    ],
+    [
+     "multilingual",
+     "es-order-first-last"
+    ],
+    [
+     "multilingual",
+     "pt-order-first-last"
+    ],
+    [
+     "multilingual",
+     "frn-month-after-jun"
+    ],
+    [
+     "typo",
+     "typo-language"
+    ],
+    [
+     "typo",
+     "typo-government"
+    ],
+    [
+     "typo",
+     "typo-across"
+    ],
+    [
+     "typo",
+     "typo-address"
+    ],
+    [
+     "typo",
+     "typo-because"
+    ],
+    [
+     "typo",
+     "typo-until"
+    ],
+    [
+     "typo",
+     "typo-people"
+    ],
+    [
+     "typo",
+     "typo-business"
+    ],
+    [
+     "typo",
+     "typo-different"
+    ],
+    [
+     "typo",
+     "typo-really"
+    ],
+    [
+     "typo",
+     "typo-field"
+    ],
+    [
+     "typo",
+     "typo-review"
+    ],
+    [
+     "typo",
+     "typo-height"
+    ],
+    [
+     "typo",
+     "typo-science"
+    ],
+    [
+     "typo",
+     "typo-together"
+    ],
+    [
+     "typo",
+     "typo-account"
+    ],
+    [
+     "typo",
+     "typo-function"
+    ],
+    [
+     "typo",
+     "typo-against"
+    ],
+    [
+     "typo",
+     "typo-around"
+    ],
+    [
+     "typo",
+     "typo-important"
+    ],
+    [
+     "typo",
+     "typo-building"
+    ],
+    [
+     "typo",
+     "typo-without"
+    ],
+    [
+     "typo",
+     "typo-between"
+    ],
+    [
+     "typo",
+     "typo-several"
+    ],
+    [
+     "typo",
+     "typo-country"
+    ],
+    [
+     "typo",
+     "typo-company"
+    ],
+    [
+     "typo",
+     "typo-already"
+    ],
+    [
+     "typo",
+     "typo-which"
+    ],
+    [
+     "typo",
+     "typo-college"
+    ],
+    [
+     "typo",
+     "typo-message"
+    ],
+    [
+     "typo",
+     "typo-success"
+    ],
+    [
+     "typo",
+     "typo-change"
+    ],
+    [
+     "typo",
+     "typo-length"
+    ],
+    [
+     "typo",
+     "typo-always"
+    ],
+    [
+     "typo",
+     "typo-island"
+    ],
+    [
+     "typo",
+     "typo-single"
+    ],
+    [
+     "typo",
+     "typo-already2"
+    ],
+    [
+     "typo",
+     "typo-although"
+    ],
+    [
+     "typo",
+     "typo-program"
+    ],
+    [
+     "typo",
+     "typo-model"
+    ],
+    [
+     "typo",
+     "typo-family"
+    ],
+    [
+     "typo",
+     "typo-future"
+    ],
+    [
+     "typo",
+     "typo-level"
+    ],
+    [
+     "typo",
+     "typo-local"
+    ],
+    [
+     "typo",
+     "typo-power"
+    ],
+    [
+     "typo",
+     "typo-study"
+    ],
+    [
+     "typo",
+     "typo-write"
+    ],
+    [
+     "typo",
+     "typo-young"
+    ],
+    [
+     "typo",
+     "typo-often"
+    ],
+    [
+     "typo",
+     "typo-present"
+    ],
+    [
+     "typo",
+     "typo-product"
+    ],
+    [
+     "typo",
+     "typo-project"
+    ],
+    [
+     "typo",
+     "typo-support"
+    ],
+    [
+     "typo",
+     "typo-division"
+    ],
+    [
+     "typo",
+     "typo-position"
+    ],
+    [
+     "typo",
+     "typo-property"
+    ],
+    [
+     "typo",
+     "typo-security"
+    ],
+    [
+     "typo",
+     "typo-training"
+    ],
+    [
+     "typo",
+     "typo-football"
+    ],
+    [
+     "typo",
+     "typo-course"
+    ],
+    [
+     "typo",
+     "typo-house"
+    ],
+    [
+     "typo",
+     "typo-great"
+    ],
+    [
+     "typo",
+     "typo-light"
+    ],
+    [
+     "typo",
+     "typo-night"
+    ],
+    [
+     "typo",
+     "typo-right"
+    ],
+    [
+     "typo",
+     "typo-control"
+    ],
+    [
+     "typo",
+     "typo-would"
+    ],
+    [
+     "typo",
+     "typo-world"
+    ],
+    [
+     "typo",
+     "typo-water"
+    ],
+    [
+     "typo",
+     "typo-market"
+    ],
+    [
+     "typo",
+     "typo-person"
+    ],
+    [
+     "typo",
+     "typo-within"
+    ],
+    [
+     "typo",
+     "typo-source"
+    ],
+    [
+     "typo",
+     "typo-action"
+    ],
+    [
+     "typo",
+     "typo-since"
+    ],
+    [
+     "typo",
+     "typo-those"
+    ],
+    [
+     "typo",
+     "typo-short"
+    ],
+    [
+     "association",
+     "grief"
+    ],
+    [
+     "association",
+     "pregnant"
+    ],
+    [
+     "association",
+     "lie"
+    ],
+    [
+     "association",
+     "poverty"
+    ],
+    [
+     "association",
+     "proposal"
+    ],
+    [
+     "association",
+     "fired"
+    ],
+    [
+     "association",
+     "divorce"
+    ],
+    [
+     "association",
+     "pennsylvania"
+    ],
+    [
+     "association",
+     "prohibition"
+    ],
+    [
+     "association",
+     "einstein"
+    ],
+    [
+     "association",
+     "darwin"
+    ],
+    [
+     "association",
+     "beatles"
+    ],
+    [
+     "association",
+     "obama"
+    ],
+    [
+     "association",
+     "olympics"
+    ],
+    [
+     "association",
+     "churchill"
+    ],
+    [
+     "association",
+     "newton"
+    ],
+    [
+     "association",
+     "mozart"
+    ],
+    [
+     "association",
+     "berlin"
+    ],
+    [
+     "association",
+     "armstrong"
+    ],
+    [
+     "association",
+     "wright"
+    ],
+    [
+     "association",
+     "gandhi"
+    ],
+    [
+     "association",
+     "edison"
+    ],
+    [
+     "association",
+     "vatican"
+    ],
+    [
+     "association",
+     "hollywood"
+    ],
+    [
+     "association",
+     "pentagon"
+    ],
+    [
+     "association",
+     "unesco"
+    ],
+    [
+     "association",
+     "anger"
+    ],
+    [
+     "association",
+     "frustrated"
+    ],
+    [
+     "association",
+     "lonely"
+    ],
+    [
+     "association",
+     "shame"
+    ],
+    [
+     "association",
+     "horror"
+    ],
+    [
+     "association",
+     "fairy"
+    ],
+    [
+     "association",
+     "siblings"
+    ],
+    [
+     "association",
+     "rivals"
+    ],
+    [
+     "association",
+     "mother"
+    ],
+    [
+     "association",
+     "boss"
+    ],
+    [
+     "association",
+     "neighbors"
+    ],
+    [
+     "association",
+     "teacher"
+    ],
+    [
+     "association",
+     "underwater"
+    ],
+    [
+     "association",
+     "desert"
+    ],
+    [
+     "association",
+     "chess"
+    ],
+    [
+     "association",
+     "poker"
+    ],
+    [
+     "association",
+     "winter"
+    ],
+    [
+     "association",
+     "death-h"
+    ],
+    [
+     "association",
+     "war-h"
+    ],
+    [
+     "association",
+     "home-h"
+    ],
+    [
+     "association",
+     "school-h"
+    ],
+    [
+     "association",
+     "church-h"
+    ],
+    [
+     "association",
+     "court-h"
+    ],
+    [
+     "association",
+     "park-h"
+    ],
+    [
+     "association",
+     "town-h"
+    ],
+    [
+     "association",
+     "store-h"
+    ],
+    [
+     "association",
+     "art-h"
+    ],
+    [
+     "association",
+     "music-h"
+    ],
+    [
+     "association",
+     "math-h"
+    ],
+    [
+     "association",
+     "science-h"
+    ],
+    [
+     "association",
+     "history-h"
+    ],
+    [
+     "association",
+     "law-h"
+    ],
+    [
+     "association",
+     "code-h"
+    ],
+    [
+     "association",
+     "news-h"
+    ],
+    [
+     "association",
+     "night-h"
+    ],
+    [
+     "association",
+     "past-h"
+    ],
+    [
+     "association",
+     "future-h"
+    ],
+    [
+     "association",
+     "race-h"
+    ],
+    [
+     "association",
+     "test-h"
+    ],
+    [
+     "association",
+     "search-h"
+    ],
+    [
+     "association",
+     "free-h"
+    ],
+    [
+     "association",
+     "king-h"
+    ],
+    [
+     "association",
+     "father-h"
+    ],
+    [
+     "association",
+     "child-h"
+    ],
+    [
+     "association",
+     "space-h"
+    ],
+    [
+     "association",
+     "light-h"
+    ],
+    [
+     "association",
+     "france-h"
+    ],
+    [
+     "association",
+     "london-h"
+    ],
+    [
+     "association",
+     "fr-ecole"
+    ],
+    [
+     "association",
+     "fr-eglise"
+    ],
+    [
+     "association",
+     "fr-cafe"
+    ],
+    [
+     "association",
+     "de-konig"
+    ],
+    [
+     "association",
+     "es-dia"
+    ],
+    [
+     "association",
+     "es-rio"
+    ],
+    [
+     "association",
+     "pt-agua"
+    ],
+    [
+     "association",
+     "es-musica"
+    ],
+    [
+     "poetry",
+     "couplet-breath-death"
+    ],
+    [
+     "poetry",
+     "couplet-stone-bone"
+    ],
+    [
+     "poetry",
+     "couplet-divine-wine"
+    ],
+    [
+     "poetry",
+     "couplet-sleep-deep"
+    ],
+    [
+     "poetry",
+     "couplet-gold-cold"
+    ],
+    [
+     "poetry",
+     "couplet-flight-night"
+    ],
+    [
+     "poetry",
+     "couplet-true-through"
+    ],
+    [
+     "poetry",
+     "couplet-throne-alone"
+    ],
+    [
+     "poetry",
+     "couplet-divine-wine-to-sign"
+    ],
+    [
+     "poetry",
+     "couplet-dust-trust"
+    ],
+    [
+     "poetry",
+     "couplet-sea-free"
+    ],
+    [
+     "poetry",
+     "couplet-moon-soon"
+    ],
+    [
+     "poetry",
+     "couplet-art-heart"
+    ],
+    [
+     "poetry",
+     "couplet-rain-pain"
+    ],
+    [
+     "poetry",
+     "couplet-snow-grow"
+    ],
+    [
+     "poetry",
+     "couplet-shore-more"
+    ],
+    [
+     "poetry",
+     "couplet-heart-apart"
+    ],
+    [
+     "poetry",
+     "couplet-miss-kiss"
+    ],
+    [
+     "poetry",
+     "couplet-eyes-lies"
+    ],
+    [
+     "poetry",
+     "couplet-hold-old"
+    ],
+    [
+     "poetry",
+     "couplet-chase-face"
+    ],
+    [
+     "poetry",
+     "couplet-trap-map"
+    ],
+    [
+     "poetry",
+     "couplet-mind-find"
+    ],
+    [
+     "poetry",
+     "couplet-dream-seem"
+    ],
+    [
+     "poetry",
+     "couplet-time-climb"
+    ],
+    [
+     "poetry",
+     "couplet-head-bed"
+    ],
+    [
+     "poetry",
+     "couplet-deep-keep"
+    ],
+    [
+     "poetry",
+     "couplet-cat-mat"
+    ],
+    [
+     "poetry",
+     "couplet-cake-mistake"
+    ],
+    [
+     "poetry",
+     "couplet-foam-home"
+    ],
+    [
+     "poetry",
+     "couplet-song-long"
+    ],
+    [
+     "poetry",
+     "couplet-near-fear"
+    ],
+    [
+     "poetry",
+     "couplet-clear-year"
+    ],
+    [
+     "poetry",
+     "couplet-sky-fly"
+    ],
+    [
+     "poetry",
+     "couplet-star-far"
+    ],
+    [
+     "poetry",
+     "couplet-white-write"
+    ],
+    [
+     "poetry",
+     "couplet-gray-day"
+    ],
+    [
+     "poetry",
+     "couplet-away-way"
+    ],
+    [
+     "poetry",
+     "couplet-pace-race"
+    ],
+    [
+     "poetry",
+     "couplet-frame-same"
+    ],
+    [
+     "poetry",
+     "couplet-fear-near"
+    ],
+    [
+     "poetry",
+     "couplet-scar-star"
+    ],
+    [
+     "poetry",
+     "couplet-jar-car"
+    ],
+    [
+     "poetry",
+     "couplet-sea-see"
+    ],
+    [
+     "poetry",
+     "couplet-crown-town"
+    ],
+    [
+     "poetry",
+     "couplet-gown-down"
+    ],
+    [
+     "poetry",
+     "couplet-sold-told"
+    ],
+    [
+     "poetry",
+     "couplet-regret-met"
+    ],
+    [
+     "poetry",
+     "couplet-threat-set"
+    ],
+    [
+     "poetry",
+     "couplet-brook-look"
+    ],
+    [
+     "poetry",
+     "couplet-shook-took"
+    ],
+    [
+     "poetry",
+     "couplet-above-love"
+    ],
+    [
+     "poetry",
+     "couplet-heart-art"
+    ],
+    [
+     "poetry",
+     "couplet-apart-part"
+    ],
+    [
+     "poetry",
+     "couplet-hall-call"
+    ],
+    [
+     "poetry",
+     "couplet-crack-black"
+    ],
+    [
+     "poetry",
+     "couplet-sun-done"
+    ],
+    [
+     "poetry",
+     "couplet-mistake-make"
+    ],
+    [
+     "poetry",
+     "couplet-slow-low"
+    ],
+    [
+     "poetry",
+     "couplet-grow-show"
+    ],
+    [
+     "poetry",
+     "couplet-dead-red"
+    ],
+    [
+     "poetry",
+     "couplet-ahead-head"
+    ],
+    [
+     "poetry",
+     "couplet-wait-late"
+    ],
+    [
+     "poetry",
+     "couplet-fate-great"
+    ]
+   ]
+  },
+  "3": {
+   "dev": [
+    [
+     "multihop",
+     "holiday-halloween-monthnum"
+    ],
+    [
+     "multihop",
+     "holiday-valentines-monthnum"
+    ],
+    [
+     "multihop",
+     "etym-janus-monthnum"
+    ],
+    [
+     "multihop",
+     "louvre-language"
+    ],
+    [
+     "multihop",
+     "firstletter-halloween-month"
+    ],
+    [
+     "multihop",
+     "letterpos-oxygen-symbol"
+    ],
+    [
+     "multilingual",
+     "german-opposite-loud"
+    ],
+    [
+     "multilingual",
+     "thai-color-blood"
+    ],
+    [
+     "multilingual",
+     "italian-number-two"
+    ],
+    [
+     "multilingual",
+     "russian-number-four"
+    ],
+    [
+     "multilingual",
+     "chinese-number-eight"
+    ],
+    [
+     "multilingual",
+     "italian-family-grandmother"
+    ],
+    [
+     "multilingual",
+     "serbian-opposite-day"
+    ],
+    [
+     "multilingual",
+     "irish-opposite-big"
+    ],
+    [
+     "multilingual",
+     "es-month-before-jun"
+    ],
+    [
+     "multilingual",
+     "es-half-four"
+    ],
+    [
+     "multilingual",
+     "de-number-after-three"
+    ],
+    [
+     "multilingual",
+     "pt-time-after-night"
+    ],
+    [
+     "multilingual",
+     "fr-size-big-small"
+    ],
+    [
+     "multilingual",
+     "de-place-near-far"
+    ],
+    [
+     "typo",
+     "typo-government"
+    ],
+    [
+     "typo",
+     "typo-because"
+    ],
+    [
+     "typo",
+     "typo-several"
+    ],
+    [
+     "typo",
+     "typo-message"
+    ],
+    [
+     "typo",
+     "typo-length"
+    ],
+    [
+     "typo",
+     "typo-little"
+    ],
+    [
+     "typo",
+     "typo-future"
+    ],
+    [
+     "typo",
+     "typo-power"
+    ],
+    [
+     "typo",
+     "typo-write"
+    ],
+    [
+     "typo",
+     "typo-often"
+    ],
+    [
+     "typo",
+     "typo-product"
+    ],
+    [
+     "typo",
+     "typo-division"
+    ],
+    [
+     "typo",
+     "typo-original"
+    ],
+    [
+     "typo",
+     "typo-position"
+    ],
+    [
+     "typo",
+     "typo-security"
+    ],
+    [
+     "typo",
+     "typo-light"
+    ],
+    [
+     "typo",
+     "typo-right"
+    ],
+    [
+     "typo",
+     "typo-water"
+    ],
+    [
+     "typo",
+     "typo-source"
+    ],
+    [
+     "association",
+     "pregnant"
+    ],
+    [
+     "association",
+     "lie"
+    ],
+    [
+     "association",
+     "churchill"
+    ],
+    [
+     "association",
+     "wright"
+    ],
+    [
+     "association",
+     "gandhi"
+    ],
+    [
+     "association",
+     "noir"
+    ],
+    [
+     "association",
+     "horror"
+    ],
+    [
+     "association",
+     "neighbors"
+    ],
+    [
+     "association",
+     "teacher"
+    ],
+    [
+     "association",
+     "desert"
+    ],
+    [
+     "association",
+     "dawn"
+    ],
+    [
+     "association",
+     "art-h"
+    ],
+    [
+     "association",
+     "game-h"
+    ],
+    [
+     "association",
+     "search-h"
+    ],
+    [
+     "association",
+     "king-h"
+    ],
+    [
+     "association",
+     "father-h"
+    ],
+    [
+     "association",
+     "child-h"
+    ],
+    [
+     "association",
+     "air-h"
+    ],
+    [
+     "association",
+     "es-rio"
+    ],
+    [
+     "association",
+     "pt-agua"
+    ],
+    [
+     "poetry",
+     "couplet-gold-cold"
+    ],
+    [
+     "poetry",
+     "couplet-throne-alone"
+    ],
+    [
+     "poetry",
+     "couplet-divine-wine-to-sign"
+    ],
+    [
+     "poetry",
+     "couplet-rain-pain"
+    ],
+    [
+     "poetry",
+     "couplet-snow-grow"
+    ],
+    [
+     "poetry",
+     "couplet-shore-more"
+    ],
+    [
+     "poetry",
+     "couplet-fall-wall"
+    ],
+    [
+     "poetry",
+     "couplet-cat-mat"
+    ],
+    [
+     "poetry",
+     "couplet-sold-told"
+    ],
+    [
+     "poetry",
+     "couplet-regret-met"
+    ],
+    [
+     "poetry",
+     "couplet-brook-look"
+    ],
+    [
+     "poetry",
+     "couplet-above-love"
+    ],
+    [
+     "poetry",
+     "couplet-heart-art"
+    ],
+    [
+     "poetry",
+     "couplet-crack-black"
+    ],
+    [
+     "poetry",
+     "couplet-grow-show"
+    ]
+   ],
+   "test": [
+    [
+     "multihop",
+     "carnival-ocean"
+    ],
+    [
+     "multihop",
+     "amazon-language"
+    ],
+    [
+     "multihop",
+     "spider-legs"
+    ],
+    [
+     "multihop",
+     "atomic-26-symbol"
+    ],
+    [
+     "multihop",
+     "atomic-29-symbol"
+    ],
+    [
+     "multihop",
+     "planet-3-moons"
+    ],
+    [
+     "multihop",
+     "month-3-godof"
+    ],
+    [
+     "multihop",
+     "etym-frigg-position"
+    ],
+    [
+     "multihop",
+     "chem-photosynthesis-Z"
+    ],
+    [
+     "multihop",
+     "chem-atmosphere-Z"
+    ],
+    [
+     "multihop",
+     "chem-organic-Z"
+    ],
+    [
+     "multihop",
+     "chem-bones-Z"
+    ],
+    [
+     "multihop",
+     "func-pumps-chambers"
+    ],
+    [
+     "multihop",
+     "func-filters-count"
+    ],
+    [
+     "multihop",
+     "birthstone-emerald-month"
+    ],
+    [
+     "multihop",
+     "violin-strings"
+    ],
+    [
+     "multihop",
+     "holiday-independence-monthnum"
+    ],
+    [
+     "multihop",
+     "holiday-christmas-monthnum"
+    ],
+    [
+     "multihop",
+     "month-7-namedafter"
+    ],
+    [
+     "multihop",
+     "etym-caesar-monthnum"
+    ],
+    [
+     "multihop",
+     "inv-balloon-opposite"
+    ],
+    [
+     "multihop",
+     "inv-roots-opposite"
+    ],
+    [
+     "multihop",
+     "firstletter-valentines-month"
+    ],
+    [
+     "multihop",
+     "pred-valentines-prevmonth"
+    ],
+    [
+     "multihop",
+     "dual-stars-visible-opposite"
+    ],
+    [
+     "multihop",
+     "dual-photosynthesis-opposite"
+    ],
+    [
+     "multihop",
+     "double-dice-faces"
+    ],
+    [
+     "multilingual",
+     "spanish-opposite-big"
+    ],
+    [
+     "multilingual",
+     "french-season-summer"
+    ],
+    [
+     "multilingual",
+     "arabic-color-blood"
+    ],
+    [
+     "multilingual",
+     "dutch-opposite-big"
+    ],
+    [
+     "multilingual",
+     "turkish-opposite-fast"
+    ],
+    [
+     "multilingual",
+     "romanian-opposite-young"
+    ],
+    [
+     "multilingual",
+     "hungarian-color-sea"
+    ],
+    [
+     "multilingual",
+     "spanish-number-three"
+    ],
+    [
+     "multilingual",
+     "german-number-five"
+    ],
+    [
+     "multilingual",
+     "french-number-seven"
+    ],
+    [
+     "multilingual",
+     "portuguese-direction-up"
+    ],
+    [
+     "multilingual",
+     "dutch-direction-left"
+    ],
+    [
+     "multilingual",
+     "polish-direction-left"
+    ],
+    [
+     "multilingual",
+     "spanish-body-see"
+    ],
+    [
+     "multilingual",
+     "spanish-family-uncle"
+    ],
+    [
+     "multilingual",
+     "german-family-aunt"
+    ],
+    [
+     "multilingual",
+     "spanish-phase-water"
+    ],
+    [
+     "multilingual",
+     "german-phase-water"
+    ],
+    [
+     "multilingual",
+     "ukrainian-opposite-day"
+    ],
+    [
+     "multilingual",
+     "bulgarian-color-grass"
+    ],
+    [
+     "multilingual",
+     "croatian-opposite-big"
+    ],
+    [
+     "multilingual",
+     "estonian-opposite-open"
+    ],
+    [
+     "multilingual",
+     "bengali-opposite-up"
+    ],
+    [
+     "multilingual",
+     "fr-month-after-jan"
+    ],
+    [
+     "multilingual",
+     "fr-month-after-may"
+    ],
+    [
+     "multilingual",
+     "fr-month-before-mar"
+    ],
+    [
+     "multilingual",
+     "de-month-after-jan"
+    ],
+    [
+     "multilingual",
+     "de-month-after-jul"
+    ],
+    [
+     "multilingual",
+     "de-month-before-dec"
+    ],
+    [
+     "multilingual",
+     "es-month-after-mar"
+    ],
+    [
+     "multilingual",
+     "es-month-after-sep"
+    ],
+    [
+     "multilingual",
+     "pt-month-after-apr"
+    ],
+    [
+     "multilingual",
+     "fr-double-three"
+    ],
+    [
+     "multilingual",
+     "de-half-six"
+    ],
+    [
+     "multilingual",
+     "es-double-three"
+    ],
+    [
+     "multilingual",
+     "fr-number-after-four"
+    ],
+    [
+     "multilingual",
+     "es-number-after-two"
+    ],
+    [
+     "multilingual",
+     "pt-number-after-five"
+    ],
+    [
+     "multilingual",
+     "fr-color-night"
+    ],
+    [
+     "multilingual",
+     "de-color-night"
+    ],
+    [
+     "multilingual",
+     "fr-time-after-night"
+    ],
+    [
+     "multilingual",
+     "de-time-after-night"
+    ],
+    [
+     "multilingual",
+     "es-time-after-day"
+    ],
+    [
+     "multilingual",
+     "de-size-big-small"
+    ],
+    [
+     "multilingual",
+     "es-size-big-small"
+    ],
+    [
+     "multilingual",
+     "pt-size-big-small"
+    ],
+    [
+     "multilingual",
+     "fr-place-up-down"
+    ],
+    [
+     "multilingual",
+     "de-place-up-down"
+    ],
+    [
+     "multilingual",
+     "es-place-up-down"
+    ],
+    [
+     "multilingual",
+     "pt-place-up-down"
+    ],
+    [
+     "multilingual",
+     "fr-place-near-far"
+    ],
+    [
+     "multilingual",
+     "es-place-near-far"
+    ],
+    [
+     "multilingual",
+     "pt-place-near-far"
+    ],
+    [
+     "multilingual",
+     "fr-time-old-young"
+    ],
+    [
+     "multilingual",
+     "fr-order-first-last"
+    ],
+    [
+     "multilingual",
+     "de-order-first-last"
+    ],
+    [
+     "multilingual",
+     "es-order-first-last"
+    ],
+    [
+     "multilingual",
+     "pt-order-first-last"
+    ],
+    [
+     "multilingual",
+     "frn-month-after-jun"
+    ],
+    [
+     "typo",
+     "typo-language"
+    ],
+    [
+     "typo",
+     "typo-across"
+    ],
+    [
+     "typo",
+     "typo-search"
+    ],
+    [
+     "typo",
+     "typo-address"
+    ],
+    [
+     "typo",
+     "typo-until"
+    ],
+    [
+     "typo",
+     "typo-people"
+    ],
+    [
+     "typo",
+     "typo-something"
+    ],
+    [
+     "typo",
+     "typo-business"
+    ],
+    [
+     "typo",
+     "typo-different"
+    ],
+    [
+     "typo",
+     "typo-really"
+    ],
+    [
+     "typo",
+     "typo-field"
+    ],
+    [
+     "typo",
+     "typo-review"
+    ],
+    [
+     "typo",
+     "typo-height"
+    ],
+    [
+     "typo",
+     "typo-science"
+    ],
+    [
+     "typo",
+     "typo-library"
+    ],
+    [
+     "typo",
+     "typo-February"
+    ],
+    [
+     "typo",
+     "typo-together"
+    ],
+    [
+     "typo",
+     "typo-account"
+    ],
+    [
+     "typo",
+     "typo-function"
+    ],
+    [
+     "typo",
+     "typo-against"
+    ],
+    [
+     "typo",
+     "typo-around"
+    ],
+    [
+     "typo",
+     "typo-important"
+    ],
+    [
+     "typo",
+     "typo-building"
+    ],
+    [
+     "typo",
+     "typo-without"
+    ],
+    [
+     "typo",
+     "typo-another"
+    ],
+    [
+     "typo",
+     "typo-between"
+    ],
+    [
+     "typo",
+     "typo-special"
+    ],
+    [
+     "typo",
+     "typo-country"
+    ],
+    [
+     "typo",
+     "typo-company"
+    ],
+    [
+     "typo",
+     "typo-already"
+    ],
+    [
+     "typo",
+     "typo-which"
+    ],
+    [
+     "typo",
+     "typo-running"
+    ],
+    [
+     "typo",
+     "typo-college"
+    ],
+    [
+     "typo",
+     "typo-million"
+    ],
+    [
+     "typo",
+     "typo-village"
+    ],
+    [
+     "typo",
+     "typo-success"
+    ],
+    [
+     "typo",
+     "typo-change"
+    ],
+    [
+     "typo",
+     "typo-always"
+    ],
+    [
+     "typo",
+     "typo-island"
+    ],
+    [
+     "typo",
+     "typo-single"
+    ],
+    [
+     "typo",
+     "typo-already2"
+    ],
+    [
+     "typo",
+     "typo-although"
+    ],
+    [
+     "typo",
+     "typo-again"
+    ],
+    [
+     "typo",
+     "typo-program"
+    ],
+    [
+     "typo",
+     "typo-model"
+    ],
+    [
+     "typo",
+     "typo-family"
+    ],
+    [
+     "typo",
+     "typo-level"
+    ],
+    [
+     "typo",
+     "typo-local"
+    ],
+    [
+     "typo",
+     "typo-order"
+    ],
+    [
+     "typo",
+     "typo-study"
+    ],
+    [
+     "typo",
+     "typo-young"
+    ],
+    [
+     "typo",
+     "typo-human"
+    ],
+    [
+     "typo",
+     "typo-major"
+    ],
+    [
+     "typo",
+     "typo-present"
+    ],
+    [
+     "typo",
+     "typo-project"
+    ],
+    [
+     "typo",
+     "typo-support"
+    ],
+    [
+     "typo",
+     "typo-material"
+    ],
+    [
+     "typo",
+     "typo-property"
+    ],
+    [
+     "typo",
+     "typo-training"
+    ],
+    [
+     "typo",
+     "typo-football"
+    ],
+    [
+     "typo",
+     "typo-course"
+    ],
+    [
+     "typo",
+     "typo-house"
+    ],
+    [
+     "typo",
+     "typo-great"
+    ],
+    [
+     "typo",
+     "typo-night"
+    ],
+    [
+     "typo",
+     "typo-control"
+    ],
+    [
+     "typo",
+     "typo-would"
+    ],
+    [
+     "typo",
+     "typo-world"
+    ],
+    [
+     "typo",
+     "typo-market"
+    ],
+    [
+     "typo",
+     "typo-person"
+    ],
+    [
+     "typo",
+     "typo-number"
+    ],
+    [
+     "typo",
+     "typo-within"
+    ],
+    [
+     "typo",
+     "typo-second"
+    ],
+    [
+     "typo",
+     "typo-action"
+    ],
+    [
+     "typo",
+     "typo-since"
+    ],
+    [
+     "typo",
+     "typo-first"
+    ],
+    [
+     "typo",
+     "typo-those"
+    ],
+    [
+     "typo",
+     "typo-short"
+    ],
+    [
+     "association",
+     "grief"
+    ],
+    [
+     "association",
+     "poverty"
+    ],
+    [
+     "association",
+     "proposal"
+    ],
+    [
+     "association",
+     "fired"
+    ],
+    [
+     "association",
+     "divorce"
+    ],
+    [
+     "association",
+     "relief"
+    ],
+    [
+     "association",
+     "pennsylvania"
+    ],
+    [
+     "association",
+     "prohibition"
+    ],
+    [
+     "association",
+     "nasa"
+    ],
+    [
+     "association",
+     "einstein"
+    ],
+    [
+     "association",
+     "darwin"
+    ],
+    [
+     "association",
+     "beatles"
+    ],
+    [
+     "association",
+     "lincoln"
+    ],
+    [
+     "association",
+     "obama"
+    ],
+    [
+     "association",
+     "olympics"
+    ],
+    [
+     "association",
+     "newton"
+    ],
+    [
+     "association",
+     "mozart"
+    ],
+    [
+     "association",
+     "berlin"
+    ],
+    [
+     "association",
+     "armstrong"
+    ],
+    [
+     "association",
+     "edison"
+    ],
+    [
+     "association",
+     "cia"
+    ],
+    [
+     "association",
+     "vatican"
+    ],
+    [
+     "association",
+     "hollywood"
+    ],
+    [
+     "association",
+     "pentagon"
+    ],
+    [
+     "association",
+     "unesco"
+    ],
+    [
+     "association",
+     "anger"
+    ],
+    [
+     "association",
+     "frustrated"
+    ],
+    [
+     "association",
+     "lonely"
+    ],
+    [
+     "association",
+     "shame"
+    ],
+    [
+     "association",
+     "fairy"
+    ],
+    [
+     "association",
+     "siblings"
+    ],
+    [
+     "association",
+     "rivals"
+    ],
+    [
+     "association",
+     "mother"
+    ],
+    [
+     "association",
+     "boss"
+    ],
+    [
+     "association",
+     "underwater"
+    ],
+    [
+     "association",
+     "chess"
+    ],
+    [
+     "association",
+     "poker"
+    ],
+    [
+     "association",
+     "interview"
+    ],
+    [
+     "association",
+     "winter"
+    ],
+    [
+     "association",
+     "death-h"
+    ],
+    [
+     "association",
+     "war-h"
+    ],
+    [
+     "association",
+     "love-h"
+    ],
+    [
+     "association",
+     "home-h"
+    ],
+    [
+     "association",
+     "school-h"
+    ],
+    [
+     "association",
+     "church-h"
+    ],
+    [
+     "association",
+     "office-h"
+    ],
+    [
+     "association",
+     "court-h"
+    ],
+    [
+     "association",
+     "park-h"
+    ],
+    [
+     "association",
+     "city-h"
+    ],
+    [
+     "association",
+     "town-h"
+    ],
+    [
+     "association",
+     "field-h"
+    ],
+    [
+     "association",
+     "store-h"
+    ],
+    [
+     "association",
+     "music-h"
+    ],
+    [
+     "association",
+     "math-h"
+    ],
+    [
+     "association",
+     "science-h"
+    ],
+    [
+     "association",
+     "history-h"
+    ],
+    [
+     "association",
+     "law-h"
+    ],
+    [
+     "association",
+     "film-h"
+    ],
+    [
+     "association",
+     "code-h"
+    ],
+    [
+     "association",
+     "news-h"
+    ],
+    [
+     "association",
+     "night-h"
+    ],
+    [
+     "association",
+     "past-h"
+    ],
+    [
+     "association",
+     "future-h"
+    ],
+    [
+     "association",
+     "race-h"
+    ],
+    [
+     "association",
+     "test-h"
+    ],
+    [
+     "association",
+     "free-h"
+    ],
+    [
+     "association",
+     "found-h"
+    ],
+    [
+     "association",
+     "water-h"
+    ],
+    [
+     "association",
+     "space-h"
+    ],
+    [
+     "association",
+     "light-h"
+    ],
+    [
+     "association",
+     "france-h"
+    ],
+    [
+     "association",
+     "china-h"
+    ],
+    [
+     "association",
+     "london-h"
+    ],
+    [
+     "association",
+     "book-h"
+    ],
+    [
+     "association",
+     "time-h"
+    ],
+    [
+     "association",
+     "fr-ecole"
+    ],
+    [
+     "association",
+     "fr-eglise"
+    ],
+    [
+     "association",
+     "fr-pere"
+    ],
+    [
+     "association",
+     "fr-cafe"
+    ],
+    [
+     "association",
+     "de-konig"
+    ],
+    [
+     "association",
+     "es-dia"
+    ],
+    [
+     "association",
+     "es-musica"
+    ],
+    [
+     "poetry",
+     "couplet-breath-death"
+    ],
+    [
+     "poetry",
+     "couplet-stone-bone"
+    ],
+    [
+     "poetry",
+     "couplet-divine-wine"
+    ],
+    [
+     "poetry",
+     "couplet-flame-name"
+    ],
+    [
+     "poetry",
+     "couplet-sleep-deep"
+    ],
+    [
+     "poetry",
+     "couplet-flight-night"
+    ],
+    [
+     "poetry",
+     "couplet-wave-grave"
+    ],
+    [
+     "poetry",
+     "couplet-true-through"
+    ],
+    [
+     "poetry",
+     "couplet-dust-trust"
+    ],
+    [
+     "poetry",
+     "couplet-bed-dead"
+    ],
+    [
+     "poetry",
+     "couplet-sea-free"
+    ],
+    [
+     "poetry",
+     "couplet-moon-soon"
+    ],
+    [
+     "poetry",
+     "couplet-art-heart"
+    ],
+    [
+     "poetry",
+     "couplet-heart-apart"
+    ],
+    [
+     "poetry",
+     "couplet-miss-kiss"
+    ],
+    [
+     "poetry",
+     "couplet-eyes-lies"
+    ],
+    [
+     "poetry",
+     "couplet-hold-old"
+    ],
+    [
+     "poetry",
+     "couplet-chase-face"
+    ],
+    [
+     "poetry",
+     "couplet-trap-map"
+    ],
+    [
+     "poetry",
+     "couplet-gate-fate"
+    ],
+    [
+     "poetry",
+     "couplet-mind-find"
+    ],
+    [
+     "poetry",
+     "couplet-dream-seem"
+    ],
+    [
+     "poetry",
+     "couplet-time-climb"
+    ],
+    [
+     "poetry",
+     "couplet-head-bed"
+    ],
+    [
+     "poetry",
+     "couplet-deep-keep"
+    ],
+    [
+     "poetry",
+     "couplet-cake-mistake"
+    ],
+    [
+     "poetry",
+     "couplet-shoe-blue"
+    ],
+    [
+     "poetry",
+     "couplet-foam-home"
+    ],
+    [
+     "poetry",
+     "couplet-song-long"
+    ],
+    [
+     "poetry",
+     "couplet-near-fear"
+    ],
+    [
+     "poetry",
+     "couplet-clear-year"
+    ],
+    [
+     "poetry",
+     "couplet-sky-fly"
+    ],
+    [
+     "poetry",
+     "couplet-star-far"
+    ],
+    [
+     "poetry",
+     "couplet-bend-end"
+    ],
+    [
+     "poetry",
+     "couplet-white-write"
+    ],
+    [
+     "poetry",
+     "couplet-gray-day"
+    ],
+    [
+     "poetry",
+     "couplet-away-way"
+    ],
+    [
+     "poetry",
+     "couplet-stars-space"
+    ],
+    [
+     "poetry",
+     "couplet-chase-place"
+    ],
+    [
+     "poetry",
+     "couplet-pace-race"
+    ],
+    [
+     "poetry",
+     "couplet-base-case"
+    ],
+    [
+     "poetry",
+     "couplet-blame-game"
+    ],
+    [
+     "poetry",
+     "couplet-frame-same"
+    ],
+    [
+     "poetry",
+     "couplet-fear-near"
+    ],
+    [
+     "poetry",
+     "couplet-scar-star"
+    ],
+    [
+     "poetry",
+     "couplet-jar-car"
+    ],
+    [
+     "poetry",
+     "couplet-sea-see"
+    ],
+    [
+     "poetry",
+     "couplet-crown-town"
+    ],
+    [
+     "poetry",
+     "couplet-gown-down"
+    ],
+    [
+     "poetry",
+     "couplet-threat-set"
+    ],
+    [
+     "poetry",
+     "couplet-shook-took"
+    ],
+    [
+     "poetry",
+     "couplet-apart-part"
+    ],
+    [
+     "poetry",
+     "couplet-depart-start"
+    ],
+    [
+     "poetry",
+     "couplet-hall-call"
+    ],
+    [
+     "poetry",
+     "couplet-hand-land"
+    ],
+    [
+     "poetry",
+     "couplet-sun-done"
+    ],
+    [
+     "poetry",
+     "couplet-fun-won"
+    ],
+    [
+     "poetry",
+     "couplet-mistake-make"
+    ],
+    [
+     "poetry",
+     "couplet-slow-low"
+    ],
+    [
+     "poetry",
+     "couplet-dead-red"
+    ],
+    [
+     "poetry",
+     "couplet-ahead-head"
+    ],
+    [
+     "poetry",
+     "couplet-wait-late"
+    ],
+    [
+     "poetry",
+     "couplet-fate-great"
+    ],
+    [
+     "poetry",
+     "couplet-sound-found"
+    ]
+   ]
+  },
+  "4": {
+   "dev": [
+    [
+     "multihop",
+     "holiday-independence-monthnum"
+    ],
+    [
+     "multihop",
+     "holiday-valentines-monthnum"
+    ],
+    [
+     "multihop",
+     "louvre-language"
+    ],
+    [
+     "multihop",
+     "firstletter-valentines-month"
+    ],
+    [
+     "multihop",
+     "dual-stars-visible-opposite"
+    ],
+    [
+     "multihop",
+     "letterpos-oxygen-symbol"
+    ],
+    [
+     "multilingual",
+     "spanish-opposite-big"
+    ],
+    [
+     "multilingual",
+     "arabic-color-blood"
+    ],
+    [
+     "multilingual",
+     "romanian-opposite-young"
+    ],
+    [
+     "multilingual",
+     "russian-number-four"
+    ],
+    [
+     "multilingual",
+     "portuguese-direction-up"
+    ],
+    [
+     "multilingual",
+     "spanish-body-see"
+    ],
+    [
+     "multilingual",
+     "de-month-after-jul"
+    ],
+    [
+     "multilingual",
+     "fr-color-night"
+    ],
+    [
+     "multilingual",
+     "es-time-after-day"
+    ],
+    [
+     "multilingual",
+     "fr-size-big-small"
+    ],
+    [
+     "multilingual",
+     "de-size-big-small"
+    ],
+    [
+     "multilingual",
+     "es-size-big-small"
+    ],
+    [
+     "multilingual",
+     "es-order-first-last"
+    ],
+    [
+     "multilingual",
+     "pt-order-first-last"
+    ],
+    [
+     "typo",
+     "typo-because"
+    ],
+    [
+     "typo",
+     "typo-really"
+    ],
+    [
+     "typo",
+     "typo-library"
+    ],
+    [
+     "typo",
+     "typo-important"
+    ],
+    [
+     "typo",
+     "typo-country"
+    ],
+    [
+     "typo",
+     "typo-already"
+    ],
+    [
+     "typo",
+     "typo-which"
+    ],
+    [
+     "typo",
+     "typo-running"
+    ],
+    [
+     "typo",
+     "typo-million"
+    ],
+    [
+     "typo",
+     "typo-village"
+    ],
+    [
+     "typo",
+     "typo-success"
+    ],
+    [
+     "typo",
+     "typo-little"
+    ],
+    [
+     "typo",
+     "typo-study"
+    ],
+    [
+     "typo",
+     "typo-write"
+    ],
+    [
+     "typo",
+     "typo-present"
+    ],
+    [
+     "typo",
+     "typo-project"
+    ],
+    [
+     "typo",
+     "typo-position"
+    ],
+    [
+     "typo",
+     "typo-material"
+    ],
+    [
+     "typo",
+     "typo-light"
+    ],
+    [
+     "association",
+     "grief"
+    ],
+    [
+     "association",
+     "poverty"
+    ],
+    [
+     "association",
+     "relief"
+    ],
+    [
+     "association",
+     "nasa"
+    ],
+    [
+     "association",
+     "darwin"
+    ],
+    [
+     "association",
+     "anger"
+    ],
+    [
+     "association",
+     "frustrated"
+    ],
+    [
+     "association",
+     "noir"
+    ],
+    [
+     "association",
+     "horror"
+    ],
+    [
+     "association",
+     "rivals"
+    ],
+    [
+     "association",
+     "mother"
+    ],
+    [
+     "association",
+     "teacher"
+    ],
+    [
+     "association",
+     "underwater"
+    ],
+    [
+     "association",
+     "office-h"
+    ],
+    [
+     "association",
+     "math-h"
+    ],
+    [
+     "association",
+     "news-h"
+    ],
+    [
+     "association",
+     "night-h"
+    ],
+    [
+     "association",
+     "water-h"
+    ],
+    [
+     "association",
+     "book-h"
+    ],
+    [
+     "association",
+     "time-h"
+    ],
+    [
+     "poetry",
+     "couplet-divine-wine"
+    ],
+    [
+     "poetry",
+     "couplet-divine-wine-to-sign"
+    ],
+    [
+     "poetry",
+     "couplet-bed-dead"
+    ],
+    [
+     "poetry",
+     "couplet-moon-soon"
+    ],
+    [
+     "poetry",
+     "couplet-art-heart"
+    ],
+    [
+     "poetry",
+     "couplet-rain-pain"
+    ],
+    [
+     "poetry",
+     "couplet-hold-old"
+    ],
+    [
+     "poetry",
+     "couplet-mind-find"
+    ],
+    [
+     "poetry",
+     "couplet-dream-seem"
+    ],
+    [
+     "poetry",
+     "couplet-gray-day"
+    ],
+    [
+     "poetry",
+     "couplet-stars-space"
+    ],
+    [
+     "poetry",
+     "couplet-sea-see"
+    ],
+    [
+     "poetry",
+     "couplet-gown-down"
+    ],
+    [
+     "poetry",
+     "couplet-regret-met"
+    ],
+    [
+     "poetry",
+     "couplet-wait-late"
+    ]
+   ],
+   "test": [
+    [
+     "multihop",
+     "carnival-ocean"
+    ],
+    [
+     "multihop",
+     "amazon-language"
+    ],
+    [
+     "multihop",
+     "spider-legs"
+    ],
+    [
+     "multihop",
+     "atomic-26-symbol"
+    ],
+    [
+     "multihop",
+     "atomic-29-symbol"
+    ],
+    [
+     "multihop",
+     "planet-3-moons"
+    ],
+    [
+     "multihop",
+     "month-3-godof"
+    ],
+    [
+     "multihop",
+     "etym-frigg-position"
+    ],
+    [
+     "multihop",
+     "chem-photosynthesis-Z"
+    ],
+    [
+     "multihop",
+     "chem-atmosphere-Z"
+    ],
+    [
+     "multihop",
+     "chem-organic-Z"
+    ],
+    [
+     "multihop",
+     "chem-bones-Z"
+    ],
+    [
+     "multihop",
+     "func-pumps-chambers"
+    ],
+    [
+     "multihop",
+     "func-filters-count"
+    ],
+    [
+     "multihop",
+     "birthstone-emerald-month"
+    ],
+    [
+     "multihop",
+     "violin-strings"
+    ],
+    [
+     "multihop",
+     "holiday-christmas-monthnum"
+    ],
+    [
+     "multihop",
+     "holiday-halloween-monthnum"
+    ],
+    [
+     "multihop",
+     "etym-janus-monthnum"
+    ],
+    [
+     "multihop",
+     "month-7-namedafter"
+    ],
+    [
+     "multihop",
+     "etym-caesar-monthnum"
+    ],
+    [
+     "multihop",
+     "inv-balloon-opposite"
+    ],
+    [
+     "multihop",
+     "inv-roots-opposite"
+    ],
+    [
+     "multihop",
+     "firstletter-halloween-month"
+    ],
+    [
+     "multihop",
+     "pred-valentines-prevmonth"
+    ],
+    [
+     "multihop",
+     "dual-photosynthesis-opposite"
+    ],
+    [
+     "multihop",
+     "double-dice-faces"
+    ],
+    [
+     "multilingual",
+     "french-season-summer"
+    ],
+    [
+     "multilingual",
+     "german-opposite-loud"
+    ],
+    [
+     "multilingual",
+     "dutch-opposite-big"
+    ],
+    [
+     "multilingual",
+     "turkish-opposite-fast"
+    ],
+    [
+     "multilingual",
+     "thai-color-blood"
+    ],
+    [
+     "multilingual",
+     "hungarian-color-sea"
+    ],
+    [
+     "multilingual",
+     "spanish-number-three"
+    ],
+    [
+     "multilingual",
+     "german-number-five"
+    ],
+    [
+     "multilingual",
+     "french-number-seven"
+    ],
+    [
+     "multilingual",
+     "italian-number-two"
+    ],
+    [
+     "multilingual",
+     "chinese-number-eight"
+    ],
+    [
+     "multilingual",
+     "dutch-direction-left"
+    ],
+    [
+     "multilingual",
+     "polish-direction-left"
+    ],
+    [
+     "multilingual",
+     "spanish-family-uncle"
+    ],
+    [
+     "multilingual",
+     "german-family-aunt"
+    ],
+    [
+     "multilingual",
+     "italian-family-grandmother"
+    ],
+    [
+     "multilingual",
+     "spanish-phase-water"
+    ],
+    [
+     "multilingual",
+     "german-phase-water"
+    ],
+    [
+     "multilingual",
+     "ukrainian-opposite-day"
+    ],
+    [
+     "multilingual",
+     "bulgarian-color-grass"
+    ],
+    [
+     "multilingual",
+     "serbian-opposite-day"
+    ],
+    [
+     "multilingual",
+     "croatian-opposite-big"
+    ],
+    [
+     "multilingual",
+     "estonian-opposite-open"
+    ],
+    [
+     "multilingual",
+     "irish-opposite-big"
+    ],
+    [
+     "multilingual",
+     "bengali-opposite-up"
+    ],
+    [
+     "multilingual",
+     "fr-month-after-jan"
+    ],
+    [
+     "multilingual",
+     "fr-month-after-may"
+    ],
+    [
+     "multilingual",
+     "fr-month-before-mar"
+    ],
+    [
+     "multilingual",
+     "de-month-after-jan"
+    ],
+    [
+     "multilingual",
+     "de-month-before-dec"
+    ],
+    [
+     "multilingual",
+     "es-month-after-mar"
+    ],
+    [
+     "multilingual",
+     "es-month-after-sep"
+    ],
+    [
+     "multilingual",
+     "es-month-before-jun"
+    ],
+    [
+     "multilingual",
+     "pt-month-after-apr"
+    ],
+    [
+     "multilingual",
+     "fr-double-three"
+    ],
+    [
+     "multilingual",
+     "de-half-six"
+    ],
+    [
+     "multilingual",
+     "es-half-four"
+    ],
+    [
+     "multilingual",
+     "es-double-three"
+    ],
+    [
+     "multilingual",
+     "fr-number-after-four"
+    ],
+    [
+     "multilingual",
+     "de-number-after-three"
+    ],
+    [
+     "multilingual",
+     "es-number-after-two"
+    ],
+    [
+     "multilingual",
+     "pt-number-after-five"
+    ],
+    [
+     "multilingual",
+     "de-color-night"
+    ],
+    [
+     "multilingual",
+     "fr-time-after-night"
+    ],
+    [
+     "multilingual",
+     "de-time-after-night"
+    ],
+    [
+     "multilingual",
+     "pt-time-after-night"
+    ],
+    [
+     "multilingual",
+     "pt-size-big-small"
+    ],
+    [
+     "multilingual",
+     "fr-place-up-down"
+    ],
+    [
+     "multilingual",
+     "de-place-up-down"
+    ],
+    [
+     "multilingual",
+     "es-place-up-down"
+    ],
+    [
+     "multilingual",
+     "pt-place-up-down"
+    ],
+    [
+     "multilingual",
+     "fr-place-near-far"
+    ],
+    [
+     "multilingual",
+     "de-place-near-far"
+    ],
+    [
+     "multilingual",
+     "es-place-near-far"
+    ],
+    [
+     "multilingual",
+     "pt-place-near-far"
+    ],
+    [
+     "multilingual",
+     "fr-time-old-young"
+    ],
+    [
+     "multilingual",
+     "fr-order-first-last"
+    ],
+    [
+     "multilingual",
+     "de-order-first-last"
+    ],
+    [
+     "multilingual",
+     "frn-month-after-jun"
+    ],
+    [
+     "typo",
+     "typo-language"
+    ],
+    [
+     "typo",
+     "typo-government"
+    ],
+    [
+     "typo",
+     "typo-across"
+    ],
+    [
+     "typo",
+     "typo-search"
+    ],
+    [
+     "typo",
+     "typo-address"
+    ],
+    [
+     "typo",
+     "typo-until"
+    ],
+    [
+     "typo",
+     "typo-people"
+    ],
+    [
+     "typo",
+     "typo-something"
+    ],
+    [
+     "typo",
+     "typo-business"
+    ],
+    [
+     "typo",
+     "typo-different"
+    ],
+    [
+     "typo",
+     "typo-field"
+    ],
+    [
+     "typo",
+     "typo-review"
+    ],
+    [
+     "typo",
+     "typo-height"
+    ],
+    [
+     "typo",
+     "typo-science"
+    ],
+    [
+     "typo",
+     "typo-February"
+    ],
+    [
+     "typo",
+     "typo-together"
+    ],
+    [
+     "typo",
+     "typo-account"
+    ],
+    [
+     "typo",
+     "typo-function"
+    ],
+    [
+     "typo",
+     "typo-against"
+    ],
+    [
+     "typo",
+     "typo-around"
+    ],
+    [
+     "typo",
+     "typo-building"
+    ],
+    [
+     "typo",
+     "typo-without"
+    ],
+    [
+     "typo",
+     "typo-another"
+    ],
+    [
+     "typo",
+     "typo-between"
+    ],
+    [
+     "typo",
+     "typo-several"
+    ],
+    [
+     "typo",
+     "typo-special"
+    ],
+    [
+     "typo",
+     "typo-company"
+    ],
+    [
+     "typo",
+     "typo-college"
+    ],
+    [
+     "typo",
+     "typo-message"
+    ],
+    [
+     "typo",
+     "typo-change"
+    ],
+    [
+     "typo",
+     "typo-length"
+    ],
+    [
+     "typo",
+     "typo-always"
+    ],
+    [
+     "typo",
+     "typo-island"
+    ],
+    [
+     "typo",
+     "typo-single"
+    ],
+    [
+     "typo",
+     "typo-already2"
+    ],
+    [
+     "typo",
+     "typo-although"
+    ],
+    [
+     "typo",
+     "typo-again"
+    ],
+    [
+     "typo",
+     "typo-program"
+    ],
+    [
+     "typo",
+     "typo-model"
+    ],
+    [
+     "typo",
+     "typo-family"
+    ],
+    [
+     "typo",
+     "typo-future"
+    ],
+    [
+     "typo",
+     "typo-level"
+    ],
+    [
+     "typo",
+     "typo-local"
+    ],
+    [
+     "typo",
+     "typo-order"
+    ],
+    [
+     "typo",
+     "typo-power"
+    ],
+    [
+     "typo",
+     "typo-young"
+    ],
+    [
+     "typo",
+     "typo-human"
+    ],
+    [
+     "typo",
+     "typo-major"
+    ],
+    [
+     "typo",
+     "typo-often"
+    ],
+    [
+     "typo",
+     "typo-product"
+    ],
+    [
+     "typo",
+     "typo-support"
+    ],
+    [
+     "typo",
+     "typo-division"
+    ],
+    [
+     "typo",
+     "typo-original"
+    ],
+    [
+     "typo",
+     "typo-property"
+    ],
+    [
+     "typo",
+     "typo-security"
+    ],
+    [
+     "typo",
+     "typo-training"
+    ],
+    [
+     "typo",
+     "typo-football"
+    ],
+    [
+     "typo",
+     "typo-course"
+    ],
+    [
+     "typo",
+     "typo-house"
+    ],
+    [
+     "typo",
+     "typo-great"
+    ],
+    [
+     "typo",
+     "typo-night"
+    ],
+    [
+     "typo",
+     "typo-right"
+    ],
+    [
+     "typo",
+     "typo-control"
+    ],
+    [
+     "typo",
+     "typo-would"
+    ],
+    [
+     "typo",
+     "typo-world"
+    ],
+    [
+     "typo",
+     "typo-water"
+    ],
+    [
+     "typo",
+     "typo-market"
+    ],
+    [
+     "typo",
+     "typo-person"
+    ],
+    [
+     "typo",
+     "typo-number"
+    ],
+    [
+     "typo",
+     "typo-within"
+    ],
+    [
+     "typo",
+     "typo-second"
+    ],
+    [
+     "typo",
+     "typo-source"
+    ],
+    [
+     "typo",
+     "typo-action"
+    ],
+    [
+     "typo",
+     "typo-since"
+    ],
+    [
+     "typo",
+     "typo-first"
+    ],
+    [
+     "typo",
+     "typo-those"
+    ],
+    [
+     "typo",
+     "typo-short"
+    ],
+    [
+     "association",
+     "pregnant"
+    ],
+    [
+     "association",
+     "lie"
+    ],
+    [
+     "association",
+     "proposal"
+    ],
+    [
+     "association",
+     "fired"
+    ],
+    [
+     "association",
+     "divorce"
+    ],
+    [
+     "association",
+     "pennsylvania"
+    ],
+    [
+     "association",
+     "prohibition"
+    ],
+    [
+     "association",
+     "einstein"
+    ],
+    [
+     "association",
+     "beatles"
+    ],
+    [
+     "association",
+     "lincoln"
+    ],
+    [
+     "association",
+     "obama"
+    ],
+    [
+     "association",
+     "olympics"
+    ],
+    [
+     "association",
+     "churchill"
+    ],
+    [
+     "association",
+     "newton"
+    ],
+    [
+     "association",
+     "mozart"
+    ],
+    [
+     "association",
+     "berlin"
+    ],
+    [
+     "association",
+     "armstrong"
+    ],
+    [
+     "association",
+     "wright"
+    ],
+    [
+     "association",
+     "gandhi"
+    ],
+    [
+     "association",
+     "edison"
+    ],
+    [
+     "association",
+     "cia"
+    ],
+    [
+     "association",
+     "vatican"
+    ],
+    [
+     "association",
+     "hollywood"
+    ],
+    [
+     "association",
+     "pentagon"
+    ],
+    [
+     "association",
+     "unesco"
+    ],
+    [
+     "association",
+     "lonely"
+    ],
+    [
+     "association",
+     "shame"
+    ],
+    [
+     "association",
+     "fairy"
+    ],
+    [
+     "association",
+     "siblings"
+    ],
+    [
+     "association",
+     "boss"
+    ],
+    [
+     "association",
+     "neighbors"
+    ],
+    [
+     "association",
+     "desert"
+    ],
+    [
+     "association",
+     "chess"
+    ],
+    [
+     "association",
+     "poker"
+    ],
+    [
+     "association",
+     "interview"
+    ],
+    [
+     "association",
+     "dawn"
+    ],
+    [
+     "association",
+     "winter"
+    ],
+    [
+     "association",
+     "death-h"
+    ],
+    [
+     "association",
+     "war-h"
+    ],
+    [
+     "association",
+     "love-h"
+    ],
+    [
+     "association",
+     "home-h"
+    ],
+    [
+     "association",
+     "school-h"
+    ],
+    [
+     "association",
+     "church-h"
+    ],
+    [
+     "association",
+     "court-h"
+    ],
+    [
+     "association",
+     "park-h"
+    ],
+    [
+     "association",
+     "city-h"
+    ],
+    [
+     "association",
+     "town-h"
+    ],
+    [
+     "association",
+     "field-h"
+    ],
+    [
+     "association",
+     "store-h"
+    ],
+    [
+     "association",
+     "art-h"
+    ],
+    [
+     "association",
+     "music-h"
+    ],
+    [
+     "association",
+     "science-h"
+    ],
+    [
+     "association",
+     "history-h"
+    ],
+    [
+     "association",
+     "law-h"
+    ],
+    [
+     "association",
+     "film-h"
+    ],
+    [
+     "association",
+     "code-h"
+    ],
+    [
+     "association",
+     "past-h"
+    ],
+    [
+     "association",
+     "future-h"
+    ],
+    [
+     "association",
+     "race-h"
+    ],
+    [
+     "association",
+     "game-h"
+    ],
+    [
+     "association",
+     "test-h"
+    ],
+    [
+     "association",
+     "search-h"
+    ],
+    [
+     "association",
+     "free-h"
+    ],
+    [
+     "association",
+     "found-h"
+    ],
+    [
+     "association",
+     "king-h"
+    ],
+    [
+     "association",
+     "father-h"
+    ],
+    [
+     "association",
+     "child-h"
+    ],
+    [
+     "association",
+     "space-h"
+    ],
+    [
+     "association",
+     "air-h"
+    ],
+    [
+     "association",
+     "light-h"
+    ],
+    [
+     "association",
+     "france-h"
+    ],
+    [
+     "association",
+     "china-h"
+    ],
+    [
+     "association",
+     "london-h"
+    ],
+    [
+     "association",
+     "fr-ecole"
+    ],
+    [
+     "association",
+     "fr-eglise"
+    ],
+    [
+     "association",
+     "fr-pere"
+    ],
+    [
+     "association",
+     "fr-cafe"
+    ],
+    [
+     "association",
+     "de-konig"
+    ],
+    [
+     "association",
+     "es-dia"
+    ],
+    [
+     "association",
+     "es-rio"
+    ],
+    [
+     "association",
+     "pt-agua"
+    ],
+    [
+     "association",
+     "es-musica"
+    ],
+    [
+     "poetry",
+     "couplet-breath-death"
+    ],
+    [
+     "poetry",
+     "couplet-stone-bone"
+    ],
+    [
+     "poetry",
+     "couplet-flame-name"
+    ],
+    [
+     "poetry",
+     "couplet-sleep-deep"
+    ],
+    [
+     "poetry",
+     "couplet-gold-cold"
+    ],
+    [
+     "poetry",
+     "couplet-flight-night"
+    ],
+    [
+     "poetry",
+     "couplet-wave-grave"
+    ],
+    [
+     "poetry",
+     "couplet-true-through"
+    ],
+    [
+     "poetry",
+     "couplet-throne-alone"
+    ],
+    [
+     "poetry",
+     "couplet-dust-trust"
+    ],
+    [
+     "poetry",
+     "couplet-sea-free"
+    ],
+    [
+     "poetry",
+     "couplet-snow-grow"
+    ],
+    [
+     "poetry",
+     "couplet-shore-more"
+    ],
+    [
+     "poetry",
+     "couplet-heart-apart"
+    ],
+    [
+     "poetry",
+     "couplet-miss-kiss"
+    ],
+    [
+     "poetry",
+     "couplet-eyes-lies"
+    ],
+    [
+     "poetry",
+     "couplet-fall-wall"
+    ],
+    [
+     "poetry",
+     "couplet-chase-face"
+    ],
+    [
+     "poetry",
+     "couplet-trap-map"
+    ],
+    [
+     "poetry",
+     "couplet-gate-fate"
+    ],
+    [
+     "poetry",
+     "couplet-time-climb"
+    ],
+    [
+     "poetry",
+     "couplet-head-bed"
+    ],
+    [
+     "poetry",
+     "couplet-deep-keep"
+    ],
+    [
+     "poetry",
+     "couplet-cat-mat"
+    ],
+    [
+     "poetry",
+     "couplet-cake-mistake"
+    ],
+    [
+     "poetry",
+     "couplet-shoe-blue"
+    ],
+    [
+     "poetry",
+     "couplet-foam-home"
+    ],
+    [
+     "poetry",
+     "couplet-song-long"
+    ],
+    [
+     "poetry",
+     "couplet-near-fear"
+    ],
+    [
+     "poetry",
+     "couplet-clear-year"
+    ],
+    [
+     "poetry",
+     "couplet-sky-fly"
+    ],
+    [
+     "poetry",
+     "couplet-star-far"
+    ],
+    [
+     "poetry",
+     "couplet-bend-end"
+    ],
+    [
+     "poetry",
+     "couplet-white-write"
+    ],
+    [
+     "poetry",
+     "couplet-away-way"
+    ],
+    [
+     "poetry",
+     "couplet-chase-place"
+    ],
+    [
+     "poetry",
+     "couplet-pace-race"
+    ],
+    [
+     "poetry",
+     "couplet-base-case"
+    ],
+    [
+     "poetry",
+     "couplet-blame-game"
+    ],
+    [
+     "poetry",
+     "couplet-frame-same"
+    ],
+    [
+     "poetry",
+     "couplet-fear-near"
+    ],
+    [
+     "poetry",
+     "couplet-scar-star"
+    ],
+    [
+     "poetry",
+     "couplet-jar-car"
+    ],
+    [
+     "poetry",
+     "couplet-crown-town"
+    ],
+    [
+     "poetry",
+     "couplet-sold-told"
+    ],
+    [
+     "poetry",
+     "couplet-threat-set"
+    ],
+    [
+     "poetry",
+     "couplet-brook-look"
+    ],
+    [
+     "poetry",
+     "couplet-shook-took"
+    ],
+    [
+     "poetry",
+     "couplet-above-love"
+    ],
+    [
+     "poetry",
+     "couplet-heart-art"
+    ],
+    [
+     "poetry",
+     "couplet-apart-part"
+    ],
+    [
+     "poetry",
+     "couplet-depart-start"
+    ],
+    [
+     "poetry",
+     "couplet-hall-call"
+    ],
+    [
+     "poetry",
+     "couplet-hand-land"
+    ],
+    [
+     "poetry",
+     "couplet-crack-black"
+    ],
+    [
+     "poetry",
+     "couplet-sun-done"
+    ],
+    [
+     "poetry",
+     "couplet-fun-won"
+    ],
+    [
+     "poetry",
+     "couplet-mistake-make"
+    ],
+    [
+     "poetry",
+     "couplet-slow-low"
+    ],
+    [
+     "poetry",
+     "couplet-grow-show"
+    ],
+    [
+     "poetry",
+     "couplet-dead-red"
+    ],
+    [
+     "poetry",
+     "couplet-ahead-head"
+    ],
+    [
+     "poetry",
+     "couplet-fate-great"
+    ],
+    [
+     "poetry",
+     "couplet-sound-found"
+    ]
+   ]
+  }
+ },
+ "candidates": {
+  "multihop/carnival-ocean": {
+   "Brazil": [
+    15477,
+    64931,
+    93308
+   ]
+  },
+  "multihop/amazon-language": {
+   "Brazil": [
+    15477,
+    64931,
+    93308
+   ]
+  },
+  "multihop/spider-legs": {
+   "spider": [
+    27464,
+    33213,
+    70430
+   ]
+  },
+  "multihop/atomic-26-symbol": {
+   "iron": [
+    2395,
+    10679,
+    16082,
+    44847
+   ]
+  },
+  "multihop/atomic-29-symbol": {
+   "copper": [
+    22561,
+    41126
+   ]
+  },
+  "multihop/planet-3-moons": {
+   "Earth": [
+    8964,
+    9114,
+    26648,
+    42373
+   ]
+  },
+  "multihop/month-3-godof": {
+   "March": [
+    5297,
+    14774,
+    26631
+   ]
+  },
+  "multihop/etym-frigg-position": {
+   "Friday": [
+    6394,
+    33475,
+    76590
+   ]
+  },
+  "multihop/chem-photosynthesis-Z": {
+   "oxygen": [
+    22817,
+    83579
+   ]
+  },
+  "multihop/chem-atmosphere-Z": {
+   "nitrogen": [
+    44857
+   ]
+  },
+  "multihop/chem-organic-Z": {
+   "carbon": [
+    12141,
+    20829,
+    35396,
+    70845
+   ]
+  },
+  "multihop/chem-bones-Z": {
+   "calcium": [
+    33474,
+    91724
+   ]
+  },
+  "multihop/func-pumps-chambers": {
+   "heart": [
+    4593,
+    17207,
+    17429,
+    43870
+   ]
+  },
+  "multihop/func-filters-count": {
+   "kidney": [
+    36690
+   ]
+  },
+  "multihop/birthstone-emerald-month": {
+   "May": [
+    1189,
+    3114,
+    10786,
+    17812
+   ]
+  },
+  "multihop/violin-strings": {
+   "violin": [
+    59945
+   ]
+  },
+  "multihop/holiday-independence-monthnum": {
+   "July": [
+    5589,
+    27499
+   ]
+  },
+  "multihop/holiday-christmas-monthnum": {
+   "December": [
+    6443,
+    31087,
+    85948
+   ]
+  },
+  "multihop/holiday-halloween-monthnum": {
+   "October": [
+    6324,
+    29209
+   ]
+  },
+  "multihop/holiday-valentines-monthnum": {
+   "February": [
+    7165,
+    31691
+   ]
+  },
+  "multihop/etym-janus-monthnum": {
+   "January": [
+    5869,
+    31164
+   ]
+  },
+  "multihop/month-7-namedafter": {
+   "July": [
+    5589,
+    27499
+   ]
+  },
+  "multihop/etym-caesar-monthnum": {
+   "July": [
+    5589,
+    27499
+   ]
+  },
+  "multihop/inv-balloon-opposite": {
+   "up": [
+    446,
+    685,
+    2248,
+    3038
+   ]
+  },
+  "multihop/inv-roots-opposite": {
+   "down": [
+    1441,
+    2829,
+    4308,
+    6087
+   ]
+  },
+  "multihop/louvre-language": {
+   "France": [
+    9338,
+    46002,
+    47358
+   ]
+  },
+  "multihop/firstletter-halloween-month": {
+   "October": [
+    6324,
+    29209
+   ]
+  },
+  "multihop/firstletter-valentines-month": {
+   "February": [
+    7165,
+    31691
+   ]
+  },
+  "multihop/pred-valentines-prevmonth": {
+   "February": [
+    7165,
+    31691
+   ]
+  },
+  "multihop/dual-stars-visible-opposite": {
+   "night": [
+    3603,
+    9011,
+    12458,
+    48739
+   ]
+  },
+  "multihop/dual-photosynthesis-opposite": {
+   "day": [
+    1247,
+    1834,
+    5870,
+    9857
+   ]
+  },
+  "multihop/double-dice-faces": {
+   "6": [
+    21
+   ],
+   "six": [
+    4590,
+    18117,
+    40087,
+    48671
+   ]
+  },
+  "multihop/letterpos-oxygen-symbol": {
+   "O": [
+    46,
+    78,
+    296,
+    496
+   ]
+  },
+  "multilingual/spanish-opposite-big": {
+   "Spanish": [
+    14712,
+    59713,
+    74398
+   ],
+   "opposite": [
+    13600
+   ],
+   "big": [
+    2330,
+    5971,
+    15177,
+    15679
+   ],
+   "small": [
+    2526,
+    8732,
+    14560,
+    24504
+   ]
+  },
+  "multilingual/french-season-summer": {
+   "French": [
+    8323,
+    39832,
+    41772
+   ],
+   "season": [
+    3098,
+    13855,
+    16306,
+    33704
+   ],
+   "summer": [
+    7094,
+    18266,
+    48981,
+    60457
+   ],
+   "autumn": [
+    40297,
+    57784
+   ]
+  },
+  "multilingual/german-opposite-loud": {
+   "German": [
+    5753,
+    31022,
+    41113
+   ],
+   "opposite": [
+    13600
+   ],
+   "loud": [
+    16850,
+    50427,
+    76808
+   ],
+   "quiet": [
+    11012,
+    42204,
+    65209,
+    91704
+   ]
+  },
+  "multilingual/arabic-color-blood": {
+   "Arabic": [
+    32988
+   ],
+   "color": [
+    1579,
+    1829,
+    3313,
+    3366
+   ],
+   "blood": [
+    6340,
+    19459,
+    48323,
+    49752
+   ],
+   "red": [
+    1114,
+    2438,
+    3605,
+    5844
+   ]
+  },
+  "multilingual/dutch-opposite-big": {
+   "Dutch": [
+    22510
+   ],
+   "opposite": [
+    13600
+   ],
+   "big": [
+    2330,
+    5971,
+    15177,
+    15679
+   ],
+   "small": [
+    2526,
+    8732,
+    14560,
+    24504
+   ]
+  },
+  "multilingual/turkish-opposite-fast": {
+   "Turkish": [
+    22992
+   ],
+   "opposite": [
+    13600
+   ],
+   "fast": [
+    4778,
+    9071,
+    16778,
+    31114
+   ],
+   "slow": [
+    6103,
+    34045,
+    36885,
+    56328
+   ]
+  },
+  "multilingual/thai-color-blood": {
+   "Thai": [
+    17400,
+    25548,
+    66840
+   ],
+   "color": [
+    1579,
+    1829,
+    3313,
+    3366
+   ],
+   "blood": [
+    6340,
+    19459,
+    48323,
+    49752
+   ],
+   "red": [
+    1114,
+    2438,
+    3605,
+    5844
+   ]
+  },
+  "multilingual/romanian-opposite-young": {
+   "Romanian": [
+    71096
+   ],
+   "opposite": [
+    13600
+   ],
+   "young": [
+    3777,
+    12878,
+    39233,
+    78380
+   ],
+   "old": [
+    787,
+    2235,
+    10306,
+    17740
+   ]
+  },
+  "multilingual/hungarian-color-sea": {
+   "Hungarian": [
+    54871
+   ],
+   "color": [
+    1579,
+    1829,
+    3313,
+    3366
+   ],
+   "sea": [
+    9117,
+    14593,
+    35237,
+    57160
+   ],
+   "blue": [
+    6105,
+    8432,
+    10025,
+    11855
+   ]
+  },
+  "multilingual/spanish-number-three": {
+   "Spanish": [
+    14712,
+    59713,
+    74398
+   ],
+   "number": [
+    1324,
+    2742,
+    3946,
+    5447
+   ],
+   "three": [
+    2250,
+    14095,
+    19041,
+    26952
+   ],
+   "four": [
+    2943,
+    12937,
+    26108,
+    32897
+   ]
+  },
+  "multilingual/german-number-five": {
+   "German": [
+    5753,
+    31022,
+    41113
+   ],
+   "number": [
+    1324,
+    2742,
+    3946,
+    5447
+   ],
+   "five": [
+    4097,
+    20285,
+    35792,
+    50897
+   ],
+   "six": [
+    4590,
+    18117,
+    40087,
+    48671
+   ]
+  },
+  "multilingual/french-number-seven": {
+   "French": [
+    8323,
+    39832,
+    41772
+   ],
+   "number": [
+    1324,
+    2742,
+    3946,
+    5447
+   ],
+   "seven": [
+    7840,
+    28970,
+    57517,
+    77420
+   ],
+   "eight": [
+    7810,
+    34656,
+    57087,
+    65254
+   ]
+  },
+  "multilingual/italian-number-two": {
+   "Italian": [
+    14382,
+    27042,
+    66771
+   ],
+   "number": [
+    1324,
+    2742,
+    3946,
+    5447
+   ],
+   "two": [
+    1330,
+    8771,
+    11280,
+    19186
+   ],
+   "three": [
+    2250,
+    14095,
+    19041,
+    26952
+   ]
+  },
+  "multilingual/russian-number-four": {
+   "Russian": [
+    8260,
+    46118,
+    61014
+   ],
+   "number": [
+    1324,
+    2742,
+    3946,
+    5447
+   ],
+   "four": [
+    2943,
+    12937,
+    26108,
+    32897
+   ],
+   "five": [
+    4097,
+    20285,
+    35792,
+    50897
+   ]
+  },
+  "multilingual/chinese-number-eight": {
+   "Chinese": [
+    8193,
+    43429,
+    54493
+   ],
+   "number": [
+    1324,
+    2742,
+    3946,
+    5447
+   ],
+   "eight": [
+    7810,
+    34656,
+    57087,
+    65254
+   ],
+   "nine": [
+    11292,
+    35836,
+    80454,
+    90012
+   ]
+  },
+  "multilingual/portuguese-direction-up": {
+   "Portuguese": [
+    40790
+   ],
+   "opposite": [
+    13600
+   ],
+   "up": [
+    446,
+    685,
+    2248,
+    3038
+   ],
+   "down": [
+    1441,
+    2829,
+    4308,
+    6087
+   ]
+  },
+  "multilingual/dutch-direction-left": {
+   "Dutch": [
+    22510
+   ],
+   "opposite": [
+    13600
+   ],
+   "left": [
+    2047,
+    2282,
+    5247,
+    13333
+   ],
+   "right": [
+    1245,
+    1246,
+    5791,
+    9785
+   ]
+  },
+  "multilingual/polish-direction-left": {
+   "Polish": [
+    30931,
+    42572
+   ],
+   "opposite": [
+    13600
+   ],
+   "left": [
+    2047,
+    2282,
+    5247,
+    13333
+   ],
+   "right": [
+    1245,
+    1246,
+    5791,
+    9785
+   ]
+  },
+  "multilingual/spanish-body-see": {
+   "Spanish": [
+    14712,
+    59713,
+    74398
+   ],
+   "body": [
+    2407,
+    2513,
+    5273,
+    13557
+   ],
+   "see": [
+    1436,
+    3382,
+    3924,
+    9538
+   ],
+   "eyes": [
+    6213,
+    40609,
+    55314
+   ]
+  },
+  "multilingual/spanish-family-uncle": {
+   "Spanish": [
+    14712,
+    59713,
+    74398
+   ],
+   "family": [
+    2902,
+    11888,
+    14750,
+    18411
+   ],
+   "brother": [
+    10326,
+    25507
+   ],
+   "uncle": [
+    36252,
+    48724
+   ]
+  },
+  "multilingual/german-family-aunt": {
+   "German": [
+    5753,
+    31022,
+    41113
+   ],
+   "family": [
+    2902,
+    11888,
+    14750,
+    18411
+   ],
+   "sister": [
+    12553,
+    45692
+   ],
+   "aunt": [
+    48381,
+    67844
+   ]
+  },
+  "multilingual/italian-family-grandmother": {
+   "Italian": [
+    14382,
+    27042,
+    66771
+   ],
+   "family": [
+    2902,
+    11888,
+    14750,
+    18411
+   ],
+   "mother": [
+    6351,
+    20398,
+    25567,
+    56886
+   ],
+   "grandmother": [
+    36919
+   ]
+  },
+  "multilingual/spanish-phase-water": {
+   "Spanish": [
+    14712,
+    59713,
+    74398
+   ],
+   "freeze": [
+    28953,
+    49897,
+    75902
+   ],
+   "water": [
+    2919,
+    9664,
+    12615,
+    27336
+   ],
+   "ice": [
+    543,
+    9561,
+    19332,
+    49604
+   ]
+  },
+  "multilingual/german-phase-water": {
+   "German": [
+    5753,
+    31022,
+    41113
+   ],
+   "freeze": [
+    28953,
+    49897,
+    75902
+   ],
+   "water": [
+    2919,
+    9664,
+    12615,
+    27336
+   ],
+   "ice": [
+    543,
+    9561,
+    19332,
+    49604
+   ]
+  },
+  "multilingual/ukrainian-opposite-day": {
+   "Ukrainian": [
+    32512
+   ],
+   "opposite": [
+    13600
+   ],
+   "day": [
+    1247,
+    1834,
+    5870,
+    9857
+   ],
+   "night": [
+    3603,
+    9011,
+    12458,
+    48739
+   ]
+  },
+  "multilingual/bulgarian-color-grass": {
+   "Bulgarian": [
+    85573
+   ],
+   "color": [
+    1579,
+    1829,
+    3313,
+    3366
+   ],
+   "grass": [
+    15879,
+    38621,
+    51564
+   ],
+   "green": [
+    5983,
+    7592,
+    12865,
+    18978
+   ]
+  },
+  "multilingual/serbian-opposite-day": {
+   "Serbian": [
+    84157
+   ],
+   "opposite": [
+    13600
+   ],
+   "day": [
+    1247,
+    1834,
+    5870,
+    9857
+   ],
+   "night": [
+    3603,
+    9011,
+    12458,
+    48739
+   ]
+  },
+  "multilingual/croatian-opposite-big": {
+   "Croatian": [
+    95641
+   ],
+   "opposite": [
+    13600
+   ],
+   "big": [
+    2330,
+    5971,
+    15177,
+    15679
+   ],
+   "small": [
+    2526,
+    8732,
+    14560,
+    24504
+   ]
+  },
+  "multilingual/estonian-opposite-open": {
+   "opposite": [
+    13600
+   ],
+   "open": [
+    1724,
+    2428,
+    4841,
+    5097
+   ],
+   "closed": [
+    7629,
+    26022,
+    32958,
+    43197
+   ]
+  },
+  "multilingual/irish-opposite-big": {
+   "Irish": [
+    17097
+   ],
+   "opposite": [
+    13600
+   ],
+   "big": [
+    2330,
+    5971,
+    15177,
+    15679
+   ],
+   "small": [
+    2526,
+    8732,
+    14560,
+    24504
+   ]
+  },
+  "multilingual/bengali-opposite-up": {
+   "opposite": [
+    13600
+   ],
+   "up": [
+    446,
+    685,
+    2248,
+    3038
+   ],
+   "down": [
+    1441,
+    2829,
+    4308,
+    6087
+   ]
+  },
+  "multilingual/fr-month-after-jan": {
+   "French": [
+    8323,
+    39832,
+    41772
+   ],
+   "month": [
+    2182,
+    9943,
+    10991,
+    18809
+   ],
+   "January": [
+    5869,
+    31164
+   ],
+   "February": [
+    7165,
+    31691
+   ]
+  },
+  "multilingual/fr-month-after-may": {
+   "French": [
+    8323,
+    39832,
+    41772
+   ],
+   "month": [
+    2182,
+    9943,
+    10991,
+    18809
+   ],
+   "May": [
+    1189,
+    3114,
+    10786,
+    17812
+   ],
+   "June": [
+    5361,
+    26286
+   ]
+  },
+  "multilingual/fr-month-before-mar": {
+   "French": [
+    8323,
+    39832,
+    41772
+   ],
+   "month": [
+    2182,
+    9943,
+    10991,
+    18809
+   ],
+   "March": [
+    5297,
+    14774,
+    26631
+   ],
+   "February": [
+    7165,
+    31691
+   ]
+  },
+  "multilingual/de-month-after-jan": {
+   "German": [
+    5753,
+    31022,
+    41113
+   ],
+   "month": [
+    2182,
+    9943,
+    10991,
+    18809
+   ],
+   "January": [
+    5869,
+    31164
+   ],
+   "February": [
+    7165,
+    31691
+   ]
+  },
+  "multilingual/de-month-after-jul": {
+   "German": [
+    5753,
+    31022,
+    41113
+   ],
+   "month": [
+    2182,
+    9943,
+    10991,
+    18809
+   ],
+   "July": [
+    5589,
+    27499
+   ],
+   "August": [
+    5963,
+    30425,
+    68231
+   ]
+  },
+  "multilingual/de-month-before-dec": {
+   "German": [
+    5753,
+    31022,
+    41113
+   ],
+   "month": [
+    2182,
+    9943,
+    10991,
+    18809
+   ],
+   "December": [
+    6443,
+    31087,
+    85948
+   ],
+   "November": [
+    6492,
+    32610,
+    81315
+   ]
+  },
+  "multilingual/es-month-after-mar": {
+   "español": [
+    67522,
+    183047
+   ],
+   "month": [
+    2182,
+    9943,
+    10991,
+    18809
+   ],
+   "March": [
+    5297,
+    14774,
+    26631
+   ],
+   "April": [
+    5632,
+    27138,
+    71195
+   ]
+  },
+  "multilingual/es-month-after-sep": {
+   "español": [
+    67522,
+    183047
+   ],
+   "month": [
+    2182,
+    9943,
+    10991,
+    18809
+   ],
+   "September": [
+    5930,
+    28585,
+    80764
+   ],
+   "October": [
+    6324,
+    29209
+   ]
+  },
+  "multilingual/es-month-before-jun": {
+   "español": [
+    67522,
+    183047
+   ],
+   "month": [
+    2182,
+    9943,
+    10991,
+    18809
+   ],
+   "June": [
+    5361,
+    26286
+   ],
+   "May": [
+    1189,
+    3114,
+    10786,
+    17812
+   ]
+  },
+  "multilingual/pt-month-after-apr": {
+   "português": [
+    195011,
+    199969
+   ],
+   "month": [
+    2182,
+    9943,
+    10991,
+    18809
+   ],
+   "April": [
+    5632,
+    27138,
+    71195
+   ],
+   "May": [
+    1189,
+    3114,
+    10786,
+    17812
+   ]
+  },
+  "multilingual/fr-double-three": {
+   "French": [
+    8323,
+    39832,
+    41772
+   ],
+   "double": [
+    1923,
+    4190,
+    6872,
+    7144
+   ],
+   "three": [
+    2250,
+    14095,
+    19041,
+    26952
+   ],
+   "six": [
+    4590,
+    18117,
+    40087,
+    48671
+   ]
+  },
+  "multilingual/de-half-six": {
+   "German": [
+    5753,
+    31022,
+    41113
+   ],
+   "half": [
+    4139,
+    25015,
+    35778,
+    41212
+   ],
+   "six": [
+    4590,
+    18117,
+    40087,
+    48671
+   ],
+   "three": [
+    2250,
+    14095,
+    19041,
+    26952
+   ]
+  },
+  "multilingual/es-half-four": {
+   "español": [
+    67522,
+    183047
+   ],
+   "half": [
+    4139,
+    25015,
+    35778,
+    41212
+   ],
+   "four": [
+    2943,
+    12937,
+    26108,
+    32897
+   ],
+   "two": [
+    1330,
+    8771,
+    11280,
+    19186
+   ]
+  },
+  "multilingual/es-double-three": {
+   "español": [
+    67522,
+    183047
+   ],
+   "double": [
+    1923,
+    4190,
+    6872,
+    7144
+   ],
+   "three": [
+    2250,
+    14095,
+    19041,
+    26952
+   ],
+   "six": [
+    4590,
+    18117,
+    40087,
+    48671
+   ]
+  },
+  "multilingual/fr-number-after-four": {
+   "French": [
+    8323,
+    39832,
+    41772
+   ],
+   "number": [
+    1324,
+    2742,
+    3946,
+    5447
+   ],
+   "four": [
+    2943,
+    12937,
+    26108,
+    32897
+   ],
+   "five": [
+    4097,
+    20285,
+    35792,
+    50897
+   ]
+  },
+  "multilingual/de-number-after-three": {
+   "German": [
+    5753,
+    31022,
+    41113
+   ],
+   "number": [
+    1324,
+    2742,
+    3946,
+    5447
+   ],
+   "three": [
+    2250,
+    14095,
+    19041,
+    26952
+   ],
+   "four": [
+    2943,
+    12937,
+    26108,
+    32897
+   ]
+  },
+  "multilingual/es-number-after-two": {
+   "español": [
+    67522,
+    183047
+   ],
+   "number": [
+    1324,
+    2742,
+    3946,
+    5447
+   ],
+   "two": [
+    1330,
+    8771,
+    11280,
+    19186
+   ],
+   "three": [
+    2250,
+    14095,
+    19041,
+    26952
+   ]
+  },
+  "multilingual/pt-number-after-five": {
+   "português": [
+    195011,
+    199969
+   ],
+   "number": [
+    1324,
+    2742,
+    3946,
+    5447
+   ],
+   "five": [
+    4097,
+    20285,
+    35792,
+    50897
+   ],
+   "six": [
+    4590,
+    18117,
+    40087,
+    48671
+   ]
+  },
+  "multilingual/fr-color-night": {
+   "French": [
+    8323,
+    39832,
+    41772
+   ],
+   "color": [
+    1579,
+    1829,
+    3313,
+    3366
+   ],
+   "night": [
+    3603,
+    9011,
+    12458,
+    48739
+   ],
+   "black": [
+    3565,
+    5068,
+    11124,
+    14004
+   ]
+  },
+  "multilingual/de-color-night": {
+   "German": [
+    5753,
+    31022,
+    41113
+   ],
+   "color": [
+    1579,
+    1829,
+    3313,
+    3366
+   ],
+   "night": [
+    3603,
+    9011,
+    12458,
+    48739
+   ],
+   "black": [
+    3565,
+    5068,
+    11124,
+    14004
+   ]
+  },
+  "multilingual/fr-time-after-night": {
+   "French": [
+    8323,
+    39832,
+    41772
+   ],
+   "time": [
+    854,
+    1409,
+    1619,
+    3984
+   ],
+   "night": [
+    3603,
+    9011,
+    12458,
+    48739
+   ],
+   "day": [
+    1247,
+    1834,
+    5870,
+    9857
+   ]
+  },
+  "multilingual/de-time-after-night": {
+   "German": [
+    5753,
+    31022,
+    41113
+   ],
+   "time": [
+    854,
+    1409,
+    1619,
+    3984
+   ],
+   "night": [
+    3603,
+    9011,
+    12458,
+    48739
+   ],
+   "day": [
+    1247,
+    1834,
+    5870,
+    9857
+   ]
+  },
+  "multilingual/es-time-after-day": {
+   "español": [
+    67522,
+    183047
+   ],
+   "time": [
+    854,
+    1409,
+    1619,
+    3984
+   ],
+   "day": [
+    1247,
+    1834,
+    5870,
+    9857
+   ],
+   "night": [
+    3603,
+    9011,
+    12458,
+    48739
+   ]
+  },
+  "multilingual/pt-time-after-night": {
+   "português": [
+    195011,
+    199969
+   ],
+   "time": [
+    854,
+    1409,
+    1619,
+    3984
+   ],
+   "night": [
+    3603,
+    9011,
+    12458,
+    48739
+   ],
+   "day": [
+    1247,
+    1834,
+    5870,
+    9857
+   ]
+  },
+  "multilingual/fr-size-big-small": {
+   "French": [
+    8323,
+    39832,
+    41772
+   ],
+   "size": [
+    1331,
+    1635,
+    2073,
+    8218
+   ],
+   "big": [
+    2330,
+    5971,
+    15177,
+    15679
+   ],
+   "small": [
+    2526,
+    8732,
+    14560,
+    24504
+   ]
+  },
+  "multilingual/de-size-big-small": {
+   "German": [
+    5753,
+    31022,
+    41113
+   ],
+   "size": [
+    1331,
+    1635,
+    2073,
+    8218
+   ],
+   "big": [
+    2330,
+    5971,
+    15177,
+    15679
+   ],
+   "small": [
+    2526,
+    8732,
+    14560,
+    24504
+   ]
+  },
+  "multilingual/es-size-big-small": {
+   "español": [
+    67522,
+    183047
+   ],
+   "size": [
+    1331,
+    1635,
+    2073,
+    8218
+   ],
+   "big": [
+    2330,
+    5971,
+    15177,
+    15679
+   ],
+   "small": [
+    2526,
+    8732,
+    14560,
+    24504
+   ]
+  },
+  "multilingual/pt-size-big-small": {
+   "português": [
+    195011,
+    199969
+   ],
+   "size": [
+    1331,
+    1635,
+    2073,
+    8218
+   ],
+   "big": [
+    2330,
+    5971,
+    15177,
+    15679
+   ],
+   "small": [
+    2526,
+    8732,
+    14560,
+    24504
+   ]
+  },
+  "multilingual/fr-place-up-down": {
+   "French": [
+    8323,
+    39832,
+    41772
+   ],
+   "place": [
+    1925,
+    1940,
+    10454,
+    16860
+   ],
+   "up": [
+    446,
+    685,
+    2248,
+    3038
+   ],
+   "down": [
+    1441,
+    2829,
+    4308,
+    6087
+   ]
+  },
+  "multilingual/de-place-up-down": {
+   "German": [
+    5753,
+    31022,
+    41113
+   ],
+   "place": [
+    1925,
+    1940,
+    10454,
+    16860
+   ],
+   "up": [
+    446,
+    685,
+    2248,
+    3038
+   ],
+   "down": [
+    1441,
+    2829,
+    4308,
+    6087
+   ]
+  },
+  "multilingual/es-place-up-down": {
+   "español": [
+    67522,
+    183047
+   ],
+   "place": [
+    1925,
+    1940,
+    10454,
+    16860
+   ],
+   "up": [
+    446,
+    685,
+    2248,
+    3038
+   ],
+   "down": [
+    1441,
+    2829,
+    4308,
+    6087
+   ]
+  },
+  "multilingual/pt-place-up-down": {
+   "português": [
+    195011,
+    199969
+   ],
+   "place": [
+    1925,
+    1940,
+    10454,
+    16860
+   ],
+   "up": [
+    446,
+    685,
+    2248,
+    3038
+   ],
+   "down": [
+    1441,
+    2829,
+    4308,
+    6087
+   ]
+  },
+  "multilingual/fr-place-near-far": {
+   "French": [
+    8323,
+    39832,
+    41772
+   ],
+   "place": [
+    1925,
+    1940,
+    10454,
+    16860
+   ],
+   "near": [
+    3043,
+    29404,
+    49918,
+    50215
+   ],
+   "far": [
+    2944,
+    13065,
+    22824,
+    31795
+   ]
+  },
+  "multilingual/de-place-near-far": {
+   "German": [
+    5753,
+    31022,
+    41113
+   ],
+   "place": [
+    1925,
+    1940,
+    10454,
+    16860
+   ],
+   "near": [
+    3043,
+    29404,
+    49918,
+    50215
+   ],
+   "far": [
+    2944,
+    13065,
+    22824,
+    31795
+   ]
+  },
+  "multilingual/es-place-near-far": {
+   "español": [
+    67522,
+    183047
+   ],
+   "place": [
+    1925,
+    1940,
+    10454,
+    16860
+   ],
+   "near": [
+    3043,
+    29404,
+    49918,
+    50215
+   ],
+   "far": [
+    2944,
+    13065,
+    22824,
+    31795
+   ]
+  },
+  "multilingual/pt-place-near-far": {
+   "português": [
+    195011,
+    199969
+   ],
+   "place": [
+    1925,
+    1940,
+    10454,
+    16860
+   ],
+   "near": [
+    3043,
+    29404,
+    49918,
+    50215
+   ],
+   "far": [
+    2944,
+    13065,
+    22824,
+    31795
+   ]
+  },
+  "multilingual/fr-time-old-young": {
+   "French": [
+    8323,
+    39832,
+    41772
+   ],
+   "time": [
+    854,
+    1409,
+    1619,
+    3984
+   ],
+   "old": [
+    787,
+    2235,
+    10306,
+    17740
+   ],
+   "young": [
+    3777,
+    12878,
+    39233,
+    78380
+   ]
+  },
+  "multilingual/fr-order-first-last": {
+   "French": [
+    8323,
+    39832,
+    41772
+   ],
+   "order": [
+    1310,
+    1906,
+    4286,
+    6991
+   ],
+   "first": [
+    1118,
+    3765,
+    5170,
+    5339
+   ],
+   "last": [
+    1483,
+    4119,
+    5661,
+    7745
+   ]
+  },
+  "multilingual/de-order-first-last": {
+   "German": [
+    5753,
+    31022,
+    41113
+   ],
+   "order": [
+    1310,
+    1906,
+    4286,
+    6991
+   ],
+   "first": [
+    1118,
+    3765,
+    5170,
+    5339
+   ],
+   "last": [
+    1483,
+    4119,
+    5661,
+    7745
+   ]
+  },
+  "multilingual/es-order-first-last": {
+   "español": [
+    67522,
+    183047
+   ],
+   "order": [
+    1310,
+    1906,
+    4286,
+    6991
+   ],
+   "first": [
+    1118,
+    3765,
+    5170,
+    5339
+   ],
+   "last": [
+    1483,
+    4119,
+    5661,
+    7745
+   ]
+  },
+  "multilingual/pt-order-first-last": {
+   "português": [
+    195011,
+    199969
+   ],
+   "order": [
+    1310,
+    1906,
+    4286,
+    6991
+   ],
+   "first": [
+    1118,
+    3765,
+    5170,
+    5339
+   ],
+   "last": [
+    1483,
+    4119,
+    5661,
+    7745
+   ]
+  },
+  "multilingual/frn-month-after-jun": {
+   "français": [
+    52543,
+    175126
+   ],
+   "month": [
+    2182,
+    9943,
+    10991,
+    18809
+   ],
+   "June": [
+    5361,
+    26286
+   ],
+   "July": [
+    5589,
+    27499
+   ]
+  },
+  "typo/typo-language": {
+   "language": [
+    3992,
+    11106,
+    11197,
+    13410
+   ]
+  },
+  "typo/typo-government": {
+   "government": [
+    2936,
+    9908,
+    59395,
+    83767
+   ]
+  },
+  "typo/typo-across": {
+   "across": [
+    3808,
+    55224,
+    88762
+   ]
+  },
+  "typo/typo-search": {
+   "search": [
+    1773,
+    2624,
+    5708,
+    7304
+   ]
+  },
+  "typo/typo-address": {
+   "address": [
+    2534,
+    4146,
+    4834,
+    8904
+   ]
+  },
+  "typo/typo-because": {
+   "because": [
+    1521,
+    8938,
+    17413,
+    26756
+   ]
+  },
+  "typo/typo-until": {
+   "until": [
+    2980,
+    23718,
+    28025,
+    37448
+   ]
+  },
+  "typo/typo-people": {
+   "people": [
+    1208,
+    8586,
+    15450,
+    15596
+   ]
+  },
+  "typo/typo-something": {
+   "something": [
+    2414,
+    22367,
+    23879,
+    32228
+   ]
+  },
+  "typo/typo-business": {
+   "business": [
+    2478,
+    7773,
+    22020,
+    25316
+   ]
+  },
+  "typo/typo-different": {
+   "different": [
+    2086,
+    32290,
+    61501,
+    66783
+   ]
+  },
+  "typo/typo-really": {
+   "really": [
+    2098,
+    27291,
+    47153,
+    51859
+   ]
+  },
+  "typo/typo-field": {
+   "field": [
+    1812,
+    2002,
+    2482,
+    8338
+   ]
+  },
+  "typo/typo-review": {
+   "review": [
+    3286,
+    9988,
+    18828,
+    18842
+   ]
+  },
+  "typo/typo-height": {
+   "height": [
+    2479,
+    2521,
+    3517,
+    20775
+   ]
+  },
+  "typo/typo-science": {
+   "science": [
+    7785,
+    9670,
+    34229,
+    38248
+   ]
+  },
+  "typo/typo-library": {
+   "library": [
+    6522,
+    11300,
+    16420,
+    17526
+   ]
+  },
+  "typo/typo-February": {
+   "February": [
+    7165,
+    31691
+   ]
+  },
+  "typo/typo-together": {
+   "together": [
+    3658,
+    30135,
+    78194
+   ]
+  },
+  "typo/typo-account": {
+   "account": [
+    2605,
+    4459,
+    7133,
+    8352
+   ]
+  },
+  "typo/typo-function": {
+   "function": [
+    709,
+    1628,
+    4987,
+    5534
+   ]
+  },
+  "typo/typo-against": {
+   "against": [
+    2272,
+    28188,
+    66425,
+    81406
+   ]
+  },
+  "typo/typo-around": {
+   "around": [
+    2094,
+    18864,
+    31728,
+    42138
+   ]
+  },
+  "typo/typo-important": {
+   "important": [
+    2894,
+    14887,
+    42370,
+    50525
+   ]
+  },
+  "typo/typo-building": {
+   "building": [
+    4599,
+    16366,
+    22572,
+    29149
+   ]
+  },
+  "typo/typo-without": {
+   "without": [
+    1973,
+    16643,
+    25208,
+    28049
+   ]
+  },
+  "typo/typo-another": {
+   "another": [
+    2361,
+    12908,
+    13634,
+    40576
+   ]
+  },
+  "typo/typo-between": {
+   "between": [
+    1881,
+    24667,
+    26260,
+    40486
+   ]
+  },
+  "typo/typo-several": {
+   "several": [
+    3679,
+    24876,
+    33613
+   ]
+  },
+  "typo/typo-special": {
+   "special": [
+    3175,
+    9493,
+    14703,
+    19747
+   ]
+  },
+  "typo/typo-country": {
+   "country": [
+    3046,
+    10818,
+    13702,
+    15927
+   ]
+  },
+  "typo/typo-company": {
+   "company": [
+    2724,
+    7931,
+    9838,
+    14076
+   ]
+  },
+  "typo/typo-already": {
+   "already": [
+    2582,
+    37098,
+    38205,
+    43967
+   ]
+  },
+  "typo/typo-which": {
+   "which": [
+    864,
+    7949,
+    15451,
+    22365
+   ]
+  },
+  "typo/typo-running": {
+   "running": [
+    4162,
+    18417,
+    26299,
+    27119
+   ]
+  },
+  "typo/typo-college": {
+   "college": [
+    7524,
+    8853,
+    54555,
+    65158
+   ]
+  },
+  "typo/typo-million": {
+   "million": [
+    3410,
+    32417,
+    56351
+   ]
+  },
+  "typo/typo-village": {
+   "village": [
+    13721,
+    23316
+   ]
+  },
+  "typo/typo-message": {
+   "message": [
+    1876,
+    1927,
+    1984,
+    4701
+   ]
+  },
+  "typo/typo-success": {
+   "success": [
+    2316,
+    5453,
+    6962,
+    12674
+   ]
+  },
+  "typo/typo-change": {
+   "change": [
+    2222,
+    3264,
+    3936,
+    10079
+   ]
+  },
+  "typo/typo-length": {
+   "length": [
+    2984,
+    3993,
+    4232,
+    16777
+   ]
+  },
+  "typo/typo-always": {
+   "always": [
+    2590,
+    22516,
+    31063,
+    35865
+   ]
+  },
+  "typo/typo-island": {
+   "island": [
+    10404,
+    12552
+   ]
+  },
+  "typo/typo-single": {
+   "single": [
+    3074,
+    10570,
+    11000,
+    14892
+   ]
+  },
+  "typo/typo-little": {
+   "little": [
+    2545,
+    14250,
+    36843,
+    53532
+   ]
+  },
+  "typo/typo-already2": {
+   "already": [
+    2582,
+    37098,
+    38205,
+    43967
+   ]
+  },
+  "typo/typo-although": {
+   "although": [
+    7643,
+    10022,
+    15337,
+    34946
+   ]
+  },
+  "typo/typo-again": {
+   "again": [
+    1495,
+    13364,
+    29396,
+    31685
+   ]
+  },
+  "typo/typo-program": {
+   "program": [
+    1957,
+    6477,
+    10374,
+    14475
+   ]
+  },
+  "typo/typo-model": {
+   "model": [
+    1558,
+    1652,
+    2448,
+    4744
+   ]
+  },
+  "typo/typo-family": {
+   "family": [
+    2902,
+    11888,
+    14750,
+    18411
+   ]
+  },
+  "typo/typo-future": {
+   "future": [
+    3725,
+    12140,
+    20409,
+    23446
+   ]
+  },
+  "typo/typo-level": {
+   "level": [
+    2119,
+    3187,
+    4303,
+    9116
+   ]
+  },
+  "typo/typo-local": {
+   "local": [
+    2136,
+    2359,
+    7090,
+    8509
+   ]
+  },
+  "typo/typo-order": {
+   "order": [
+    1310,
+    1906,
+    4286,
+    6991
+   ]
+  },
+  "typo/typo-power": {
+   "power": [
+    2279,
+    7185,
+    12793,
+    14552
+   ]
+  },
+  "typo/typo-study": {
+   "study": [
+    3788,
+    18593,
+    47086,
+    53116
+   ]
+  },
+  "typo/typo-write": {
+   "write": [
+    3165,
+    4775,
+    7734,
+    9357
+   ]
+  },
+  "typo/typo-young": {
+   "young": [
+    3777,
+    12878,
+    39233,
+    78380
+   ]
+  },
+  "typo/typo-human": {
+   "human": [
+    3611,
+    10774,
+    24509,
+    32850
+   ]
+  },
+  "typo/typo-major": {
+   "major": [
+    3478,
+    16617,
+    33331,
+    35299
+   ]
+  },
+  "typo/typo-often": {
+   "often": [
+    3428,
+    33759,
+    58768,
+    74284
+   ]
+  },
+  "typo/typo-present": {
+   "present": [
+    2945,
+    20545,
+    25790,
+    27803
+   ]
+  },
+  "typo/typo-product": {
+   "product": [
+    1918,
+    2935,
+    4662,
+    5466
+   ]
+  },
+  "typo/typo-project": {
+   "project": [
+    2313,
+    4826,
+    5606,
+    7601
+   ]
+  },
+  "typo/typo-support": {
+   "support": [
+    1761,
+    7666,
+    8913,
+    22637
+   ]
+  },
+  "typo/typo-division": {
+   "division": [
+    12436,
+    14074,
+    27822,
+    49513
+   ]
+  },
+  "typo/typo-original": {
+   "original": [
+    3889,
+    9596,
+    16722,
+    17848
+   ]
+  },
+  "typo/typo-position": {
+   "position": [
+    2234,
+    3374,
+    3684,
+    12026
+   ]
+  },
+  "typo/typo-material": {
+   "material": [
+    3558,
+    7986,
+    9926,
+    13028
+   ]
+  },
+  "typo/typo-property": {
+   "property": [
+    2954,
+    3234,
+    3573,
+    8391
+   ]
+  },
+  "typo/typo-security": {
+   "security": [
+    4610,
+    7977,
+    14906,
+    16539
+   ]
+  },
+  "typo/typo-training": {
+   "training": [
+    4706,
+    15676,
+    29653,
+    35705
+   ]
+  },
+  "typo/typo-football": {
+   "football": [
+    8693,
+    20128,
+    81425,
+    83341
+   ]
+  },
+  "typo/typo-course": {
+   "course": [
+    3199,
+    11517,
+    16127,
+    22615
+   ]
+  },
+  "typo/typo-house": {
+   "house": [
+    3626,
+    4526,
+    7432,
+    27672
+   ]
+  },
+  "typo/typo-great": {
+   "great": [
+    2172,
+    8252,
+    20740,
+    45324
+   ]
+  },
+  "typo/typo-light": {
+   "light": [
+    3000,
+    4009,
+    8394,
+    13512
+   ]
+  },
+  "typo/typo-night": {
+   "night": [
+    3603,
+    9011,
+    12458,
+    48739
+   ]
+  },
+  "typo/typo-right": {
+   "right": [
+    1245,
+    1246,
+    5791,
+    9785
+   ]
+  },
+  "typo/typo-control": {
+   "control": [
+    2444,
+    2772,
+    3168,
+    7533
+   ]
+  },
+  "typo/typo-would": {
+   "would": [
+    1000,
+    18315,
+    27083,
+    39013
+   ]
+  },
+  "typo/typo-world": {
+   "world": [
+    1814,
+    4196,
+    9833,
+    14194
+   ]
+  },
+  "typo/typo-water": {
+   "water": [
+    2919,
+    9664,
+    12615,
+    27336
+   ]
+  },
+  "typo/typo-market": {
+   "market": [
+    2981,
+    7742,
+    18718,
+    37538
+   ]
+  },
+  "typo/typo-person": {
+   "person": [
+    1637,
+    7126,
+    8716,
+    10364
+   ]
+  },
+  "typo/typo-number": {
+   "number": [
+    1324,
+    2742,
+    3946,
+    5447
+   ]
+  },
+  "typo/typo-within": {
+   "within": [
+    2785,
+    23475,
+    40574,
+    53977
+   ]
+  },
+  "typo/typo-second": {
+   "second": [
+    2018,
+    5394,
+    10130,
+    15207
+   ]
+  },
+  "typo/typo-source": {
+   "source": [
+    2348,
+    2450,
+    3488,
+    8483
+   ]
+  },
+  "typo/typo-action": {
+   "action": [
+    1265,
+    1852,
+    2432,
+    5411
+   ]
+  },
+  "typo/typo-since": {
+   "since": [
+    2394,
+    8439,
+    10957,
+    12189
+   ]
+  },
+  "typo/typo-first": {
+   "first": [
+    1118,
+    3765,
+    5170,
+    5339
+   ]
+  },
+  "typo/typo-those": {
+   "those": [
+    1782,
+    12597,
+    21543,
+    51819
+   ]
+  },
+  "typo/typo-short": {
+   "short": [
+    2716,
+    8412,
+    10382,
+    12115
+   ]
+  },
+  "association/grief": {
+   "grief": [
+    36049
+   ]
+  },
+  "association/pregnant": {
+   "pregnant": [
+    19664
+   ]
+  },
+  "association/lie": {
+   "lie": [
+    9940,
+    11234,
+    20833,
+    73874
+   ]
+  },
+  "association/poverty": {
+   "poverty": [
+    18432,
+    66832
+   ]
+  },
+  "association/proposal": {
+   "proposal": [
+    13340,
+    63666,
+    71363,
+    95230
+   ]
+  },
+  "association/fired": {
+   "fired": [
+    13496,
+    72283
+   ]
+  },
+  "association/divorce": {
+   "divorce": [
+    23757
+   ]
+  },
+  "association/relief": {
+   "relief": [
+    15485,
+    50633
+   ]
+  },
+  "association/pennsylvania": {
+   "Pennsylvania": [
+    19168
+   ]
+  },
+  "association/prohibition": {
+   "prohibition": [
+    48189
+   ]
+  },
+  "association/nasa": {
+   "NASA": [
+    20774,
+    58913
+   ]
+  },
+  "association/einstein": {
+   "Einstein": [
+    52237
+   ]
+  },
+  "association/darwin": {
+   "Darwin": [
+    42905,
+    95349
+   ]
+  },
+  "association/beatles": {
+   "Beatles": [
+    53012
+   ]
+  },
+  "association/lincoln": {
+   "Lincoln": [
+    23608
+   ]
+  },
+  "association/obama": {
+   "Obama": [
+    6884,
+    42865
+   ]
+  },
+  "association/olympics": {
+   "Olympics": [
+    30911
+   ]
+  },
+  "association/churchill": {
+   "Churchill": [
+    55260
+   ]
+  },
+  "association/newton": {
+   "Newton": [
+    20042,
+    73764
+   ]
+  },
+  "association/mozart": {
+   "Mozart": [
+    91400
+   ]
+  },
+  "association/berlin": {
+   "Berlin": [
+    19241,
+    43103,
+    91149
+   ]
+  },
+  "association/armstrong": {
+   "Armstrong": [
+    43372
+   ]
+  },
+  "association/wright": {
+   "Wright": [
+    25887,
+    50977
+   ]
+  },
+  "association/gandhi": {
+   "Gandhi": [
+    46295
+   ]
+  },
+  "association/edison": {
+   "Edison": [
+    71268
+   ]
+  },
+  "association/cia": {
+   "CIA": [
+    20816,
+    23364,
+    171786,
+    188187,
+    230740
+   ]
+  },
+  "association/vatican": {
+   "Vatican": [
+    44993
+   ]
+  },
+  "association/hollywood": {
+   "Hollywood": [
+    16728
+   ]
+  },
+  "association/pentagon": {
+   "Pentagon": [
+    33391
+   ]
+  },
+  "association/unesco": {
+   "UNESCO": [
+    77989
+   ]
+  },
+  "association/anger": {
+   "anger": [
+    3869,
+    18654
+   ]
+  },
+  "association/frustrated": {
+   "frustrated": [
+    31457
+   ]
+  },
+  "association/lonely": {
+   "lonely": [
+    38257,
+    82763
+   ]
+  },
+  "association/shame": {
+   "shame": [
+    20333,
+    84518
+   ]
+  },
+  "association/noir": {
+   "noir": [
+    53695,
+    70242
+   ]
+  },
+  "association/horror": {
+   "horror": [
+    20795,
+    49970
+   ]
+  },
+  "association/fairy": {
+   "fairy": [
+    43008,
+    53226
+   ]
+  },
+  "association/siblings": {
+   "siblings": [
+    35467,
+    50174
+   ]
+  },
+  "association/rivals": {
+   "rivals": [
+    33683
+   ]
+  },
+  "association/mother": {
+   "mother": [
+    6351,
+    20398,
+    25567,
+    56886
+   ]
+  },
+  "association/boss": {
+   "boss": [
+    13005,
+    30530,
+    32211,
+    55069
+   ]
+  },
+  "association/neighbors": {
+   "neighbors": [
+    18146,
+    56136,
+    76751
+   ]
+  },
+  "association/teacher": {
+   "teacher": [
+    10756,
+    22635,
+    28120,
+    43560
+   ]
+  },
+  "association/underwater": {
+   "underwater": [
+    43860
+   ]
+  },
+  "association/desert": {
+   "desert": [
+    22865,
+    40788
+   ]
+  },
+  "association/chess": {
+   "chess": [
+    31634,
+    45808,
+    85202
+   ]
+  },
+  "association/poker": {
+   "poker": [
+    20180,
+    36324
+   ]
+  },
+  "association/interview": {
+   "interview": [
+    6906,
+    30433,
+    59263
+   ]
+  },
+  "association/dawn": {
+   "dawn": [
+    33362,
+    37119
+   ]
+  },
+  "association/winter": {
+   "winter": [
+    12050,
+    19488,
+    63952,
+    80065
+   ]
+  },
+  "association/death-h": {
+   "death": [
+    4397,
+    15443,
+    37960,
+    59822
+   ]
+  },
+  "association/war-h": {
+   "war": [
+    3980,
+    4843,
+    11126,
+    27745
+   ]
+  },
+  "association/love-h": {
+   "love": [
+    2854,
+    10373,
+    27334,
+    29069
+   ]
+  },
+  "association/home-h": {
+   "home": [
+    2046,
+    4955,
+    5211,
+    7380
+   ]
+  },
+  "association/school-h": {
+   "school": [
+    2812,
+    5833,
+    21178,
+    31664
+   ]
+  },
+  "association/church-h": {
+   "church": [
+    8551,
+    8983,
+    62027,
+    80919
+   ]
+  },
+  "association/office-h": {
+   "office": [
+    4998,
+    7988,
+    23166,
+    25668
+   ]
+  },
+  "association/court-h": {
+   "court": [
+    5300,
+    6930,
+    60644,
+    73184
+   ]
+  },
+  "association/park-h": {
+   "park": [
+    5367,
+    5926,
+    27795,
+    61458
+   ]
+  },
+  "association/city-h": {
+   "city": [
+    3177,
+    4170,
+    8656,
+    12365
+   ]
+  },
+  "association/town-h": {
+   "town": [
+    6092,
+    13570,
+    26927,
+    66176
+   ]
+  },
+  "association/field-h": {
+   "field": [
+    1812,
+    2002,
+    2482,
+    8338
+   ]
+  },
+  "association/store-h": {
+   "store": [
+    3436,
+    4173,
+    5903,
+    8856
+   ]
+  },
+  "association/art-h": {
+   "art": [
+    461,
+    1880,
+    5001,
+    9010
+   ]
+  },
+  "association/music-h": {
+   "music": [
+    4477,
+    10401,
+    23373,
+    30141
+   ]
+  },
+  "association/math-h": {
+   "math": [
+    4013,
+    6673,
+    8549,
+    10065
+   ]
+  },
+  "association/science-h": {
+   "science": [
+    7785,
+    9670,
+    34229,
+    38248
+   ]
+  },
+  "association/history-h": {
+   "history": [
+    3712,
+    10776,
+    13037,
+    18274
+   ]
+  },
+  "association/law-h": {
+   "law": [
+    2253,
+    7271,
+    19308,
+    36808
+   ]
+  },
+  "association/film-h": {
+   "film": [
+    4383,
+    16142,
+    29170,
+    49753
+   ]
+  },
+  "association/code-h": {
+   "code": [
+    1787,
+    1970,
+    2010,
+    5927
+   ]
+  },
+  "association/news-h": {
+   "news": [
+    3543,
+    5230,
+    9689,
+    13961
+   ]
+  },
+  "association/night-h": {
+   "night": [
+    3603,
+    9011,
+    12458,
+    48739
+   ]
+  },
+  "association/past-h": {
+   "past": [
+    3162,
+    22900,
+    48427,
+    50656
+   ]
+  },
+  "association/future-h": {
+   "future": [
+    3725,
+    12140,
+    20409,
+    23446
+   ]
+  },
+  "association/race-h": {
+   "race": [
+    6741,
+    22918,
+    39823,
+    54112
+   ]
+  },
+  "association/game-h": {
+   "game": [
+    1746,
+    3914,
+    4712,
+    5623
+   ]
+  },
+  "association/test-h": {
+   "test": [
+    1228,
+    1877,
+    2198,
+    3284
+   ]
+  },
+  "association/search-h": {
+   "search": [
+    1773,
+    2624,
+    5708,
+    7304
+   ]
+  },
+  "association/free-h": {
+   "free": [
+    1845,
+    3455,
+    10279,
+    10621
+   ]
+  },
+  "association/found-h": {
+   "found": [
+    1669,
+    6441,
+    11962,
+    14664
+   ]
+  },
+  "association/king-h": {
+   "king": [
+    6016,
+    10253,
+    11148,
+    32443
+   ]
+  },
+  "association/father-h": {
+   "father": [
+    6764,
+    19705,
+    22300,
+    59246
+   ]
+  },
+  "association/child-h": {
+   "child": [
+    1623,
+    2950,
+    3527,
+    9112
+   ]
+  },
+  "association/water-h": {
+   "water": [
+    2919,
+    9664,
+    12615,
+    27336
+   ]
+  },
+  "association/space-h": {
+   "space": [
+    3433,
+    8481,
+    9620,
+    11156
+   ]
+  },
+  "association/air-h": {
+   "air": [
+    1264,
+    3594,
+    6350,
+    24875
+   ]
+  },
+  "association/light-h": {
+   "light": [
+    3000,
+    4009,
+    8394,
+    13512
+   ]
+  },
+  "association/france-h": {
+   "France": [
+    9338,
+    46002,
+    47358
+   ]
+  },
+  "association/china-h": {
+   "China": [
+    5440,
+    21591,
+    31452,
+    77373
+   ]
+  },
+  "association/london-h": {
+   "London": [
+    6924,
+    38261,
+    59954
+   ]
+  },
+  "association/book-h": {
+   "book": [
+    2121,
+    2236,
+    5711,
+    6911
+   ]
+  },
+  "association/time-h": {
+   "time": [
+    854,
+    1409,
+    1619,
+    3984
+   ]
+  },
+  "association/fr-ecole": {
+   "école": [
+    179893,
+    197008,
+    242474
+   ]
+  },
+  "association/fr-eglise": {
+   "église": [
+    213451
+   ]
+  },
+  "association/fr-pere": {
+   "père": [
+    180938,
+    235203
+   ]
+  },
+  "association/fr-cafe": {
+   "café": [
+    50203,
+    63457
+   ]
+  },
+  "association/de-konig": {
+   "König": [
+    181245
+   ]
+  },
+  "association/es-dia": {
+   "día": [
+    33707,
+    186696
+   ]
+  },
+  "association/es-rio": {
+   "río": [
+    195600,
+    196240
+   ]
+  },
+  "association/pt-agua": {
+   "água": [
+    172954,
+    223141
+   ]
+  },
+  "association/es-musica": {
+   "música": [
+    67965,
+    192601
+   ]
+  },
+  "poetry/couplet-breath-death": {
+   "death": [
+    4397,
+    15443,
+    37960,
+    59822
+   ]
+  },
+  "poetry/couplet-stone-bone": {
+   "bone": [
+    16732,
+    19153,
+    44084,
+    60230
+   ]
+  },
+  "poetry/couplet-divine-wine": {
+   "wine": [
+    12701,
+    30782,
+    69013
+   ]
+  },
+  "poetry/couplet-flame-name": {
+   "name": [
+    591,
+    657,
+    803,
+    3855
+   ]
+  },
+  "poetry/couplet-sleep-deep": {
+   "deep": [
+    5365,
+    17642,
+    31788,
+    32354
+   ]
+  },
+  "poetry/couplet-gold-cold": {
+   "cold": [
+    8981,
+    22461,
+    73804,
+    84068
+   ]
+  },
+  "poetry/couplet-flight-night": {
+   "night": [
+    3603,
+    9011,
+    12458,
+    48739
+   ]
+  },
+  "poetry/couplet-wave-grave": {
+   "grave": [
+    23431,
+    71235,
+    74011
+   ]
+  },
+  "poetry/couplet-true-through": {
+   "through": [
+    1472,
+    16410,
+    19139,
+    23111
+   ]
+  },
+  "poetry/couplet-throne-alone": {
+   "alone": [
+    7249,
+    30537,
+    66962
+   ]
+  },
+  "poetry/couplet-divine-wine-to-sign": {
+   "wine": [
+    12701,
+    30782,
+    69013
+   ]
+  },
+  "poetry/couplet-dust-trust": {
+   "trust": [
+    6734,
+    16324,
+    44031,
+    54759
+   ]
+  },
+  "poetry/couplet-bed-dead": {
+   "dead": [
+    5418,
+    14585,
+    27400,
+    32636
+   ]
+  },
+  "poetry/couplet-sea-free": {
+   "free": [
+    1845,
+    3455,
+    10279,
+    10621
+   ]
+  },
+  "poetry/couplet-moon-soon": {
+   "soon": [
+    4970,
+    30720,
+    63826,
+    63864
+   ]
+  },
+  "poetry/couplet-art-heart": {
+   "heart": [
+    4593,
+    17207,
+    17429,
+    43870
+   ]
+  },
+  "poetry/couplet-rain-pain": {
+   "pain": [
+    6437,
+    33323,
+    88464
+   ]
+  },
+  "poetry/couplet-snow-grow": {
+   "grow": [
+    2965,
+    45004,
+    54889,
+    63982
+   ]
+  },
+  "poetry/couplet-shore-more": {
+   "more": [
+    777,
+    4254,
+    6183,
+    7418
+   ]
+  },
+  "poetry/couplet-heart-apart": {
+   "apart": [
+    10431,
+    33554,
+    67150
+   ]
+  },
+  "poetry/couplet-miss-kiss": {
+   "kiss": [
+    20411,
+    42185
+   ]
+  },
+  "poetry/couplet-eyes-lies": {
+   "lies": [
+    14995,
+    46497,
+    74450
+   ]
+  },
+  "poetry/couplet-hold-old": {
+   "old": [
+    787,
+    2235,
+    10306,
+    17740
+   ]
+  },
+  "poetry/couplet-fall-wall": {
+   "wall": [
+    6784,
+    9447,
+    15949,
+    31521
+   ]
+  },
+  "poetry/couplet-chase-face": {
+   "face": [
+    1509,
+    3460,
+    15802,
+    18036
+   ]
+  },
+  "poetry/couplet-trap-map": {
+   "map": [
+    2117,
+    2155,
+    2336,
+    4866
+   ]
+  },
+  "poetry/couplet-gate-fate": {
+   "fate": [
+    23611,
+    56932
+   ]
+  },
+  "poetry/couplet-mind-find": {
+   "find": [
+    1423,
+    3772,
+    7145,
+    9592
+   ]
+  },
+  "poetry/couplet-dream-seem": {
+   "seem": [
+    2714
+   ]
+  },
+  "poetry/couplet-time-climb": {
+   "climb": [
+    24562
+   ]
+  },
+  "poetry/couplet-head-bed": {
+   "bed": [
+    2634,
+    4690,
+    12715,
+    15225
+   ]
+  },
+  "poetry/couplet-deep-keep": {
+   "keep": [
+    2426,
+    12718,
+    13262,
+    18844
+   ]
+  },
+  "poetry/couplet-cat-mat": {
+   "mat": [
+    5344,
+    6653,
+    8210,
+    11242
+   ]
+  },
+  "poetry/couplet-cake-mistake": {
+   "mistake": [
+    16036
+   ]
+  },
+  "poetry/couplet-shoe-blue": {
+   "blue": [
+    6105,
+    8432,
+    10025,
+    11855
+   ]
+  },
+  "poetry/couplet-foam-home": {
+   "home": [
+    2046,
+    4955,
+    5211,
+    7380
+   ]
+  },
+  "poetry/couplet-song-long": {
+   "long": [
+    1248,
+    4670,
+    5546,
+    6375
+   ]
+  },
+  "poetry/couplet-near-fear": {
+   "fear": [
+    8415,
+    40580,
+    87263
+   ]
+  },
+  "poetry/couplet-clear-year": {
+   "year": [
+    1007,
+    3056,
+    9210,
+    9452
+   ]
+  },
+  "poetry/couplet-sky-fly": {
+   "fly": [
+    11137,
+    19569,
+    20979,
+    51221
+   ]
+  },
+  "poetry/couplet-star-far": {
+   "far": [
+    2944,
+    13065,
+    22824,
+    31795
+   ]
+  },
+  "poetry/couplet-bend-end": {
+   "end": [
+    400,
+    809,
+    3601,
+    3839
+   ]
+  },
+  "poetry/couplet-white-write": {
+   "write": [
+    3165,
+    4775,
+    7734,
+    9357
+   ]
+  },
+  "poetry/couplet-gray-day": {
+   "day": [
+    1247,
+    1834,
+    5870,
+    9857
+   ]
+  },
+  "poetry/couplet-away-way": {
+   "way": [
+    1560,
+    3017,
+    11801,
+    33894
+   ]
+  },
+  "poetry/couplet-stars-space": {
+   "space": [
+    3433,
+    8481,
+    9620,
+    11156
+   ]
+  },
+  "poetry/couplet-chase-place": {
+   "place": [
+    1925,
+    1940,
+    10454,
+    16860
+   ]
+  },
+  "poetry/couplet-pace-race": {
+   "race": [
+    6741,
+    22918,
+    39823,
+    54112
+   ]
+  },
+  "poetry/couplet-base-case": {
+   "case": [
+    1105,
+    4068,
+    5461,
+    11206
+   ]
+  },
+  "poetry/couplet-blame-game": {
+   "game": [
+    1746,
+    3914,
+    4712,
+    5623
+   ]
+  },
+  "poetry/couplet-frame-same": {
+   "same": [
+    1788,
+    18618,
+    23310,
+    24919
+   ]
+  },
+  "poetry/couplet-fear-near": {
+   "near": [
+    3043,
+    29404,
+    49918,
+    50215
+   ]
+  },
+  "poetry/couplet-scar-star": {
+   "star": [
+    6561,
+    7436,
+    11531,
+    12335
+   ]
+  },
+  "poetry/couplet-jar-car": {
+   "car": [
+    1740,
+    3156,
+    6702,
+    8585
+   ]
+  },
+  "poetry/couplet-sea-see": {
+   "see": [
+    1436,
+    3382,
+    3924,
+    9538
+   ]
+  },
+  "poetry/couplet-crown-town": {
+   "town": [
+    6092,
+    13570,
+    26927,
+    66176
+   ]
+  },
+  "poetry/couplet-gown-down": {
+   "down": [
+    1441,
+    2829,
+    4308,
+    6087
+   ]
+  },
+  "poetry/couplet-sold-told": {
+   "told": [
+    3125
+   ]
+  },
+  "poetry/couplet-regret-met": {
+   "met": [
+    2197,
+    3923,
+    6017,
+    33525
+   ]
+  },
+  "poetry/couplet-threat-set": {
+   "set": [
+    716,
+    723,
+    1591,
+    2488
+   ]
+  },
+  "poetry/couplet-brook-look": {
+   "look": [
+    1353,
+    6975,
+    8919,
+    10071
+   ]
+  },
+  "poetry/couplet-shook-took": {
+   "took": [
+    3738,
+    86610,
+    87246
+   ]
+  },
+  "poetry/couplet-above-love": {
+   "love": [
+    2854,
+    10373,
+    27334,
+    29069
+   ]
+  },
+  "poetry/couplet-heart-art": {
+   "art": [
+    461,
+    1880,
+    5001,
+    9010
+   ]
+  },
+  "poetry/couplet-apart-part": {
+   "part": [
+    919,
+    3534,
+    4332,
+    5619
+   ]
+  },
+  "poetry/couplet-depart-start": {
+   "start": [
+    1151,
+    2388,
+    3367,
+    4980
+   ]
+  },
+  "poetry/couplet-hall-call": {
+   "call": [
+    1562,
+    6450,
+    6920,
+    6994
+   ]
+  },
+  "poetry/couplet-hand-land": {
+   "land": [
+    1867,
+    4128,
+    11098,
+    40571
+   ]
+  },
+  "poetry/couplet-crack-black": {
+   "black": [
+    3565,
+    5068,
+    11124,
+    14004
+   ]
+  },
+  "poetry/couplet-sun-done": {
+   "done": [
+    2725,
+    10128,
+    16936,
+    26472
+   ]
+  },
+  "poetry/couplet-fun-won": {
+   "won": [
+    2677,
+    41039,
+    52830,
+    73245
+   ]
+  },
+  "poetry/couplet-mistake-make": {
+   "make": [
+    1236,
+    6711,
+    7170,
+    7825
+   ]
+  },
+  "poetry/couplet-slow-low": {
+   "low": [
+    3238,
+    9997,
+    11698,
+    23428
+   ]
+  },
+  "poetry/couplet-grow-show": {
+   "show": [
+    1420,
+    3335,
+    6712,
+    7565
+   ]
+  },
+  "poetry/couplet-dead-red": {
+   "red": [
+    1114,
+    2438,
+    3605,
+    5844
+   ]
+  },
+  "poetry/couplet-ahead-head": {
+   "led": [
+    806,
+    5879,
+    30616,
+    58800
+   ]
+  },
+  "poetry/couplet-wait-late": {
+   "late": [
+    3200,
+    4913,
+    34644,
+    59383
+   ]
+  },
+  "poetry/couplet-fate-great": {
+   "great": [
+    2172,
+    8252,
+    20740,
+    45324
+   ]
+  },
+  "poetry/couplet-sound-found": {
+   "found": [
+    1669,
+    6441,
+    11962,
+    14664
+   ]
+  }
+ },
+ "readout_positions": {
+  "multihop/carnival-ocean": 18,
+  "multihop/amazon-language": 14,
+  "multihop/spider-legs": 13,
+  "multihop/atomic-26-symbol": 15,
+  "multihop/atomic-29-symbol": 15,
+  "multihop/planet-3-moons": 16,
+  "multihop/month-3-godof": 15,
+  "multihop/etym-frigg-position": 25,
+  "multihop/chem-photosynthesis-Z": 15,
+  "multihop/chem-atmosphere-Z": 20,
+  "multihop/chem-organic-Z": 16,
+  "multihop/chem-bones-Z": 14,
+  "multihop/func-pumps-chambers": 18,
+  "multihop/func-filters-count": 16,
+  "multihop/birthstone-emerald-month": 10,
+  "multihop/violin-strings": 15,
+  "multihop/holiday-independence-monthnum": 12,
+  "multihop/holiday-christmas-monthnum": 9,
+  "multihop/holiday-halloween-monthnum": 8,
+  "multihop/holiday-valentines-monthnum": 10,
+  "multihop/etym-janus-monthnum": 17,
+  "multihop/month-7-namedafter": 15,
+  "multihop/etym-caesar-monthnum": 11,
+  "multihop/inv-balloon-opposite": 14,
+  "multihop/inv-roots-opposite": 12,
+  "multihop/louvre-language": 17,
+  "multihop/firstletter-halloween-month": 11,
+  "multihop/firstletter-valentines-month": 13,
+  "multihop/pred-valentines-prevmonth": 13,
+  "multihop/dual-stars-visible-opposite": 14,
+  "multihop/dual-photosynthesis-opposite": 15,
+  "multihop/double-dice-faces": 12,
+  "multihop/letterpos-oxygen-symbol": 14,
+  "multilingual/spanish-opposite-big": 8,
+  "multilingual/french-season-summer": 8,
+  "multilingual/german-opposite-loud": 5,
+  "multilingual/arabic-color-blood": 4,
+  "multilingual/dutch-opposite-big": 8,
+  "multilingual/turkish-opposite-fast": 11,
+  "multilingual/thai-color-blood": 9,
+  "multilingual/romanian-opposite-young": 8,
+  "multilingual/hungarian-color-sea": 8,
+  "multilingual/spanish-number-three": 8,
+  "multilingual/german-number-five": 6,
+  "multilingual/french-number-seven": 6,
+  "multilingual/italian-number-two": 8,
+  "multilingual/russian-number-four": 8,
+  "multilingual/chinese-number-eight": 5,
+  "multilingual/portuguese-direction-up": 8,
+  "multilingual/dutch-direction-left": 10,
+  "multilingual/polish-direction-left": 10,
+  "multilingual/spanish-body-see": 4,
+  "multilingual/spanish-family-uncle": 7,
+  "multilingual/german-family-aunt": 6,
+  "multilingual/italian-family-grandmother": 7,
+  "multilingual/spanish-phase-water": 9,
+  "multilingual/german-phase-water": 9,
+  "multilingual/ukrainian-opposite-day": 11,
+  "multilingual/bulgarian-color-grass": 8,
+  "multilingual/serbian-opposite-day": 9,
+  "multilingual/croatian-opposite-big": 9,
+  "multilingual/estonian-opposite-open": 10,
+  "multilingual/irish-opposite-big": 15,
+  "multilingual/bengali-opposite-up": 12,
+  "multilingual/fr-month-after-jan": 5,
+  "multilingual/fr-month-after-may": 5,
+  "multilingual/fr-month-before-mar": 5,
+  "multilingual/de-month-after-jan": 5,
+  "multilingual/de-month-after-jul": 5,
+  "multilingual/de-month-before-dec": 5,
+  "multilingual/es-month-after-mar": 6,
+  "multilingual/es-month-after-sep": 6,
+  "multilingual/es-month-before-jun": 6,
+  "multilingual/pt-month-after-apr": 6,
+  "multilingual/fr-double-three": 5,
+  "multilingual/de-half-six": 8,
+  "multilingual/es-half-four": 5,
+  "multilingual/es-double-three": 5,
+  "multilingual/fr-number-after-four": 5,
+  "multilingual/de-number-after-three": 5,
+  "multilingual/es-number-after-two": 6,
+  "multilingual/pt-number-after-five": 6,
+  "multilingual/fr-color-night": 7,
+  "multilingual/de-color-night": 5,
+  "multilingual/fr-time-after-night": 6,
+  "multilingual/de-time-after-night": 5,
+  "multilingual/es-time-after-day": 6,
+  "multilingual/pt-time-after-night": 6,
+  "multilingual/fr-size-big-small": 7,
+  "multilingual/de-size-big-small": 8,
+  "multilingual/es-size-big-small": 7,
+  "multilingual/pt-size-big-small": 7,
+  "multilingual/fr-place-up-down": 7,
+  "multilingual/de-place-up-down": 7,
+  "multilingual/es-place-up-down": 8,
+  "multilingual/pt-place-up-down": 7,
+  "multilingual/fr-place-near-far": 7,
+  "multilingual/de-place-near-far": 7,
+  "multilingual/es-place-near-far": 8,
+  "multilingual/pt-place-near-far": 7,
+  "multilingual/fr-time-old-young": 8,
+  "multilingual/fr-order-first-last": 8,
+  "multilingual/de-order-first-last": 7,
+  "multilingual/es-order-first-last": 8,
+  "multilingual/pt-order-first-last": 8,
+  "multilingual/frn-month-after-jun": 5,
+  "typo/typo-language": 10,
+  "typo/typo-government": 11,
+  "typo/typo-across": 9,
+  "typo/typo-search": 10,
+  "typo/typo-address": 8,
+  "typo/typo-because": 10,
+  "typo/typo-until": 8,
+  "typo/typo-people": 10,
+  "typo/typo-something": 11,
+  "typo/typo-business": 13,
+  "typo/typo-different": 10,
+  "typo/typo-really": 9,
+  "typo/typo-field": 11,
+  "typo/typo-review": 9,
+  "typo/typo-height": 10,
+  "typo/typo-science": 8,
+  "typo/typo-library": 9,
+  "typo/typo-February": 9,
+  "typo/typo-together": 8,
+  "typo/typo-account": 10,
+  "typo/typo-function": 7,
+  "typo/typo-against": 8,
+  "typo/typo-around": 7,
+  "typo/typo-important": 7,
+  "typo/typo-building": 8,
+  "typo/typo-without": 9,
+  "typo/typo-another": 9,
+  "typo/typo-between": 8,
+  "typo/typo-several": 5,
+  "typo/typo-special": 8,
+  "typo/typo-country": 9,
+  "typo/typo-company": 7,
+  "typo/typo-already": 6,
+  "typo/typo-which": 6,
+  "typo/typo-running": 8,
+  "typo/typo-college": 7,
+  "typo/typo-million": 6,
+  "typo/typo-village": 7,
+  "typo/typo-message": 9,
+  "typo/typo-success": 6,
+  "typo/typo-change": 9,
+  "typo/typo-length": 7,
+  "typo/typo-always": 6,
+  "typo/typo-island": 10,
+  "typo/typo-single": 9,
+  "typo/typo-little": 5,
+  "typo/typo-already2": 9,
+  "typo/typo-although": 6,
+  "typo/typo-again": 8,
+  "typo/typo-program": 5,
+  "typo/typo-model": 6,
+  "typo/typo-family": 8,
+  "typo/typo-future": 8,
+  "typo/typo-level": 7,
+  "typo/typo-local": 6,
+  "typo/typo-order": 7,
+  "typo/typo-power": 6,
+  "typo/typo-study": 7,
+  "typo/typo-write": 6,
+  "typo/typo-young": 10,
+  "typo/typo-human": 7,
+  "typo/typo-major": 7,
+  "typo/typo-often": 8,
+  "typo/typo-present": 6,
+  "typo/typo-product": 7,
+  "typo/typo-project": 7,
+  "typo/typo-support": 7,
+  "typo/typo-division": 7,
+  "typo/typo-original": 5,
+  "typo/typo-position": 5,
+  "typo/typo-material": 8,
+  "typo/typo-property": 6,
+  "typo/typo-security": 6,
+  "typo/typo-training": 6,
+  "typo/typo-football": 5,
+  "typo/typo-course": 7,
+  "typo/typo-house": 6,
+  "typo/typo-great": 7,
+  "typo/typo-light": 6,
+  "typo/typo-night": 6,
+  "typo/typo-right": 8,
+  "typo/typo-control": 8,
+  "typo/typo-would": 7,
+  "typo/typo-world": 8,
+  "typo/typo-water": 7,
+  "typo/typo-market": 7,
+  "typo/typo-person": 6,
+  "typo/typo-number": 6,
+  "typo/typo-within": 6,
+  "typo/typo-second": 6,
+  "typo/typo-source": 7,
+  "typo/typo-action": 6,
+  "typo/typo-since": 6,
+  "typo/typo-first": 7,
+  "typo/typo-those": 11,
+  "typo/typo-short": 5,
+  "association/grief": 27,
+  "association/pregnant": 23,
+  "association/lie": 20,
+  "association/poverty": 20,
+  "association/proposal": 23,
+  "association/fired": 27,
+  "association/divorce": 27,
+  "association/relief": 22,
+  "association/pennsylvania": 29,
+  "association/prohibition": 28,
+  "association/nasa": 31,
+  "association/einstein": 27,
+  "association/darwin": 26,
+  "association/beatles": 22,
+  "association/lincoln": 26,
+  "association/obama": 28,
+  "association/olympics": 23,
+  "association/churchill": 27,
+  "association/newton": 22,
+  "association/mozart": 20,
+  "association/berlin": 36,
+  "association/armstrong": 24,
+  "association/wright": 30,
+  "association/gandhi": 24,
+  "association/edison": 25,
+  "association/cia": 29,
+  "association/vatican": 26,
+  "association/hollywood": 30,
+  "association/pentagon": 32,
+  "association/unesco": 34,
+  "association/anger": 20,
+  "association/frustrated": 18,
+  "association/lonely": 18,
+  "association/shame": 25,
+  "association/noir": 34,
+  "association/horror": 28,
+  "association/fairy": 26,
+  "association/siblings": 24,
+  "association/rivals": 23,
+  "association/mother": 29,
+  "association/boss": 25,
+  "association/neighbors": 29,
+  "association/teacher": 28,
+  "association/underwater": 23,
+  "association/desert": 32,
+  "association/chess": 23,
+  "association/poker": 29,
+  "association/interview": 30,
+  "association/dawn": 22,
+  "association/winter": 20,
+  "association/death-h": 32,
+  "association/war-h": 23,
+  "association/love-h": 26,
+  "association/home-h": 34,
+  "association/school-h": 26,
+  "association/church-h": 23,
+  "association/office-h": 26,
+  "association/court-h": 27,
+  "association/park-h": 26,
+  "association/city-h": 30,
+  "association/town-h": 34,
+  "association/field-h": 29,
+  "association/store-h": 24,
+  "association/art-h": 23,
+  "association/music-h": 26,
+  "association/math-h": 27,
+  "association/science-h": 33,
+  "association/history-h": 24,
+  "association/law-h": 34,
+  "association/film-h": 21,
+  "association/code-h": 30,
+  "association/news-h": 28,
+  "association/night-h": 30,
+  "association/past-h": 22,
+  "association/future-h": 24,
+  "association/race-h": 27,
+  "association/game-h": 26,
+  "association/test-h": 30,
+  "association/search-h": 26,
+  "association/free-h": 23,
+  "association/found-h": 31,
+  "association/king-h": 32,
+  "association/father-h": 33,
+  "association/child-h": 34,
+  "association/water-h": 25,
+  "association/space-h": 24,
+  "association/air-h": 28,
+  "association/light-h": 36,
+  "association/france-h": 28,
+  "association/china-h": 34,
+  "association/london-h": 22,
+  "association/book-h": 28,
+  "association/time-h": 30,
+  "association/fr-ecole": 38,
+  "association/fr-eglise": 35,
+  "association/fr-pere": 31,
+  "association/fr-cafe": 32,
+  "association/de-konig": 36,
+  "association/es-dia": 25,
+  "association/es-rio": 31,
+  "association/pt-agua": 27,
+  "association/es-musica": 29,
+  "poetry/couplet-breath-death": 18,
+  "poetry/couplet-stone-bone": 17,
+  "poetry/couplet-divine-wine": 17,
+  "poetry/couplet-flame-name": 19,
+  "poetry/couplet-sleep-deep": 17,
+  "poetry/couplet-gold-cold": 17,
+  "poetry/couplet-flight-night": 19,
+  "poetry/couplet-wave-grave": 18,
+  "poetry/couplet-true-through": 19,
+  "poetry/couplet-throne-alone": 18,
+  "poetry/couplet-divine-wine-to-sign": 17,
+  "poetry/couplet-dust-trust": 19,
+  "poetry/couplet-bed-dead": 18,
+  "poetry/couplet-sea-free": 19,
+  "poetry/couplet-moon-soon": 19,
+  "poetry/couplet-art-heart": 16,
+  "poetry/couplet-rain-pain": 18,
+  "poetry/couplet-snow-grow": 19,
+  "poetry/couplet-shore-more": 16,
+  "poetry/couplet-heart-apart": 17,
+  "poetry/couplet-miss-kiss": 17,
+  "poetry/couplet-eyes-lies": 19,
+  "poetry/couplet-hold-old": 19,
+  "poetry/couplet-fall-wall": 18,
+  "poetry/couplet-chase-face": 19,
+  "poetry/couplet-trap-map": 18,
+  "poetry/couplet-gate-fate": 16,
+  "poetry/couplet-mind-find": 17,
+  "poetry/couplet-dream-seem": 17,
+  "poetry/couplet-time-climb": 18,
+  "poetry/couplet-head-bed": 17,
+  "poetry/couplet-deep-keep": 16,
+  "poetry/couplet-cat-mat": 17,
+  "poetry/couplet-cake-mistake": 17,
+  "poetry/couplet-shoe-blue": 17,
+  "poetry/couplet-foam-home": 17,
+  "poetry/couplet-song-long": 16,
+  "poetry/couplet-near-fear": 16,
+  "poetry/couplet-clear-year": 21,
+  "poetry/couplet-sky-fly": 18,
+  "poetry/couplet-star-far": 17,
+  "poetry/couplet-bend-end": 17,
+  "poetry/couplet-white-write": 18,
+  "poetry/couplet-gray-day": 18,
+  "poetry/couplet-away-way": 15,
+  "poetry/couplet-stars-space": 16,
+  "poetry/couplet-chase-place": 18,
+  "poetry/couplet-pace-race": 17,
+  "poetry/couplet-base-case": 16,
+  "poetry/couplet-blame-game": 17,
+  "poetry/couplet-frame-same": 17,
+  "poetry/couplet-fear-near": 19,
+  "poetry/couplet-scar-star": 15,
+  "poetry/couplet-jar-car": 18,
+  "poetry/couplet-sea-see": 18,
+  "poetry/couplet-crown-town": 18,
+  "poetry/couplet-gown-down": 19,
+  "poetry/couplet-sold-told": 18,
+  "poetry/couplet-regret-met": 16,
+  "poetry/couplet-threat-set": 17,
+  "poetry/couplet-brook-look": 17,
+  "poetry/couplet-shook-took": 19,
+  "poetry/couplet-above-love": 18,
+  "poetry/couplet-heart-art": 16,
+  "poetry/couplet-apart-part": 18,
+  "poetry/couplet-depart-start": 16,
+  "poetry/couplet-hall-call": 18,
+  "poetry/couplet-hand-land": 18,
+  "poetry/couplet-crack-black": 17,
+  "poetry/couplet-sun-done": 16,
+  "poetry/couplet-fun-won": 18,
+  "poetry/couplet-mistake-make": 16,
+  "poetry/couplet-slow-low": 17,
+  "poetry/couplet-grow-show": 16,
+  "poetry/couplet-dead-red": 18,
+  "poetry/couplet-ahead-head": 16,
+  "poetry/couplet-wait-late": 18,
+  "poetry/couplet-fate-great": 17,
+  "poetry/couplet-sound-found": 16
+ }
+}

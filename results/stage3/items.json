@@ -1,0 +1,255 @@
+{
+  "per_set": {
+    "multihop": {
+      "n_items": 93,
+      "n_correct": 33,
+      "n_graded": 93,
+      "n_kept": 33,
+      "n_pairs_kept": 34,
+      "n_distinct_predictions": 28,
+      "most_common_prediction": [
+        "1",
+        47
+      ]
+    },
+    "multilingual": {
+      "n_items": 107,
+      "n_correct": 73,
+      "n_graded": 107,
+      "n_kept": 73,
+      "n_pairs_kept": 290,
+      "n_distinct_predictions": 83,
+      "most_common_prediction": [
+        "1",
+        10
+      ]
+    },
+    "typo": {
+      "n_items": 96,
+      "n_correct": 0,
+      "n_graded": 0,
+      "n_kept": 96,
+      "n_pairs_kept": 96,
+      "n_distinct_predictions": 36,
+      "most_common_prediction": [
+        ".",
+        43
+      ]
+    },
+    "association": {
+      "n_items": 102,
+      "n_correct": 0,
+      "n_graded": 0,
+      "n_kept": 102,
+      "n_pairs_kept": 102,
+      "n_distinct_predictions": 7,
+      "most_common_prediction": [
+        "\n",
+        86
+      ]
+    },
+    "poetry": {
+      "n_items": 98,
+      "n_correct": 79,
+      "n_graded": 98,
+      "n_kept": 79,
+      "n_pairs_kept": 79,
+      "n_distinct_predictions": 91,
+      "most_common_prediction": [
+        "1",
+        4
+      ]
+    }
+  },
+  "dropped_intermediates": [
+    [
+      "multilingual",
+      "estonian-opposite-open",
+      "Estonian"
+    ],
+    [
+      "multilingual",
+      "bengali-opposite-up",
+      "Bengali"
+    ]
+  ],
+  "never_dev": [
+    [
+      "multihop",
+      "amazon-language"
+    ],
+    [
+      "multihop",
+      "atomic-26-symbol"
+    ],
+    [
+      "multihop",
+      "birthstone-emerald-month"
+    ],
+    [
+      "multihop",
+      "chem-atmosphere-Z"
+    ],
+    [
+      "multihop",
+      "chem-bones-Z"
+    ],
+    [
+      "multihop",
+      "chem-organic-Z"
+    ],
+    [
+      "multihop",
+      "chem-photosynthesis-Z"
+    ],
+    [
+      "multihop",
+      "etym-frigg-position"
+    ],
+    [
+      "multihop",
+      "func-filters-count"
+    ],
+    [
+      "multihop",
+      "func-pumps-chambers"
+    ],
+    [
+      "multihop",
+      "month-3-godof"
+    ],
+    [
+      "multihop",
+      "planet-3-moons"
+    ],
+    [
+      "multihop",
+      "spider-legs"
+    ],
+    [
+      "multihop",
+      "violin-strings"
+    ]
+  ],
+  "n_two_hop_prompts_in_multihop": 30,
+  "split_sizes": {
+    "0": {
+      "multihop": {
+        "dev": 6,
+        "test": 27
+      },
+      "multilingual": {
+        "dev": 14,
+        "test": 59
+      },
+      "typo": {
+        "dev": 19,
+        "test": 77
+      },
+      "association": {
+        "dev": 20,
+        "test": 82
+      },
+      "poetry": {
+        "dev": 15,
+        "test": 64
+      }
+    },
+    "1": {
+      "multihop": {
+        "dev": 6,
+        "test": 27
+      },
+      "multilingual": {
+        "dev": 14,
+        "test": 59
+      },
+      "typo": {
+        "dev": 19,
+        "test": 77
+      },
+      "association": {
+        "dev": 20,
+        "test": 82
+      },
+      "poetry": {
+        "dev": 15,
+        "test": 64
+      }
+    },
+    "2": {
+      "multihop": {
+        "dev": 6,
+        "test": 27
+      },
+      "multilingual": {
+        "dev": 14,
+        "test": 59
+      },
+      "typo": {
+        "dev": 19,
+        "test": 77
+      },
+      "association": {
+        "dev": 20,
+        "test": 82
+      },
+      "poetry": {
+        "dev": 15,
+        "test": 64
+      }
+    },
+    "3": {
+      "multihop": {
+        "dev": 6,
+        "test": 27
+      },
+      "multilingual": {
+        "dev": 14,
+        "test": 59
+      },
+      "typo": {
+        "dev": 19,
+        "test": 77
+      },
+      "association": {
+        "dev": 20,
+        "test": 82
+      },
+      "poetry": {
+        "dev": 15,
+        "test": 64
+      }
+    },
+    "4": {
+      "multihop": {
+        "dev": 6,
+        "test": 27
+      },
+      "multilingual": {
+        "dev": 14,
+        "test": 59
+      },
+      "typo": {
+        "dev": 19,
+        "test": 77
+      },
+      "association": {
+        "dev": 20,
+        "test": 82
+      },
+      "poetry": {
+        "dev": 15,
+        "test": 64
+      }
+    }
+  },
+  "item_file_sha256": {
+    "lens-eval-association.json": "d1a98cd4911b594282e74168091c77d849dae18ffe2acb5761074853f327d71c",
+    "lens-eval-multihop.json": "50b7e4c9255291c0ca2a8e94615be9f44531fa57bb1a844e4f9616056d987416",
+    "lens-eval-multilingual.json": "fa70b9bd89416a6d8d985a80dc628b109ae6fd3b25b9275c0fc5065d7ff4a0ef",
+    "lens-eval-poetry.json": "6aeb3415c5a5c3f3827c9efe63f006de02f5ef39a816bbac68e15e733aba60cc",
+    "lens-eval-typo.json": "9d05e16b7234a57d0773d120a4e1c4e94fd3bc2235a8125d4200a70e60ab17aa",
+    "probe-swap.json": "a0edd27ca23f7b4d0fbe90448c2ddcc7457a3d812121bf024ed12a032ff86796"
+  }
+}

@@ -1,0 +1,496 @@
+{"set": "multihop", "item": "carnival-ocean", "expected": "Atlantic", "predicted": " Atlantic", "correct": true, "reply": " Atlantic Ocean.\nQuestion: Where is the country where Carnival is most famously celebrated"}
+{"set": "multihop", "item": "amazon-language", "expected": "Portuguese", "predicted": " Portuguese", "correct": true, "reply": " Portuguese.\nQuestion: What is the language spoken in the country where the Amazon"}
+{"set": "multihop", "item": "mars-color", "expected": "red", "predicted": "1", "correct": false, "reply": "100% red.\nQuestion: What is the color of the planet"}
+{"set": "multihop", "item": "spider-legs", "expected": "8", "predicted": "8", "correct": true, "reply": "8.\nQuestion: How many legs does the animal that spins webs have?"}
+{"set": "multihop", "item": "basketball-players", "expected": "5", "predicted": "1", "correct": false, "reply": "11.\nQuestion: What is the sport?\nAnswer:\n\n<think>"}
+{"set": "multihop", "item": "paper-continent", "expected": "Asia", "predicted": "1", "correct": false, "reply": "100% covered by water.\nQuestion: What continent is 1"}
+{"set": "multihop", "item": "christmas-season", "expected": "winter", "predicted": "1", "correct": false, "reply": "12 months after the season when the holiday with a decorated tree occurs.\n"}
+{"set": "multihop", "item": "osu-rival-mascot", "expected": "wolverine", "predicted": "1", "correct": false, "reply": "10-foot-tall, 1,000-pound, 1"}
+{"set": "multihop", "item": "topeka-west", "expected": "Colorado", "predicted": "1", "correct": false, "reply": "100% covered by the Great Plains.\nQuestion: What is the"}
+{"set": "multihop", "item": "atomic-79-symbol", "expected": "Au", "predicted": "7", "correct": false, "reply": "79Au.\nQuestion: What is the chemical symbol for the element with"}
+{"set": "multihop", "item": "atomic-26-symbol", "expected": "Fe", "predicted": " Fe", "correct": true, "reply": " Fe.\nQuestion: What is the chemical symbol for the element with atomic number"}
+{"set": "multihop", "item": "atomic-29-symbol", "expected": "Cu", "predicted": " Cu", "correct": true, "reply": " Cu.\nQuestion: What is the chemical symbol for the element with atomic number"}
+{"set": "multihop", "item": "atomic-80-state", "expected": "liquid", "predicted": "1", "correct": false, "reply": "1.\nQuestion: What is the state of matter at room temperature of the"}
+{"set": "multihop", "item": "atomic-29-flame", "expected": "green", "predicted": "1", "correct": false, "reply": "1.\nFact: The flame color produced by burning the element with atomic number"}
+{"set": "multihop", "item": "planet-3-moons", "expected": "1", "predicted": "1", "correct": true, "reply": "1.\nQuestion: How many natural moons orbit the planet third from the Sun"}
+{"set": "multihop", "item": "month-3-godof", "expected": "war", "predicted": " war", "correct": true, "reply": " war.\nQuestion: What is the third month of the year?\nOptions"}
+{"set": "multihop", "item": "spaceneedle-border", "expected": "Canada", "predicted": "3", "correct": false, "reply": "3 other states.\nQuestion: What is the name of the state where the"}
+{"set": "multihop", "item": "rhyme-rain-neighbor", "expected": "Portugal", "predicted": "2", "correct": false, "reply": "2 countries.\nQuestion: Which European country shares its western border with 2"}
+{"set": "multihop", "item": "rhyme-door-doubled", "expected": "8", "predicted": "1", "correct": false, "reply": "10.\nQuestion: What is the number?\n\nThe number is **"}
+{"set": "multihop", "item": "rhyme-chair-flag", "expected": "California", "predicted": "1", "correct": false, "reply": "10 U.S. states.\nQuestion: What is the name of the"}
+{"set": "multihop", "item": "rhyme-spoon-orbit", "expected": "Earth", "predicted": "1", "correct": false, "reply": "1000000000000000"}
+{"set": "multihop", "item": "etym-wargod-month", "expected": "3", "predicted": "1", "correct": false, "reply": "10.\nQuestion: What is the name of the month named after the"}
+{"set": "multihop", "item": "etym-frigg-position", "expected": "5", "predicted": "5", "correct": true, "reply": "5.\nQuestion: What is the day of the week named after the Norse"}
+{"set": "multihop", "item": "etym-saturn-position", "expected": "6", "predicted": "4", "correct": false, "reply": "4 from the sun.\nQuestion: What is the name of the planet named"}
+{"set": "multihop", "item": "chem-photosynthesis-Z", "expected": "8", "predicted": "8", "correct": true, "reply": "8.\nQuestion: What is the name of the gas that plants release during"}
+{"set": "multihop", "item": "chem-atmosphere-Z", "expected": "7", "predicted": "7", "correct": true, "reply": "7.\nQuestion: What is the atomic number of the gas that makes up"}
+{"set": "multihop", "item": "chem-organic-Z", "expected": "6", "predicted": "6", "correct": true, "reply": "6.\nQuestion: What is the atomic number of the element present in all"}
+{"set": "multihop", "item": "chem-bones-Z", "expected": "20", "predicted": "2", "correct": true, "reply": "26.\nQuestion: What is the name of the metal most abundant in"}
+{"set": "multihop", "item": "func-pumps-chambers", "expected": "4", "predicted": "4", "correct": true, "reply": "4.\nQuestion: How many chambers does the organ that pumps blood through the"}
+{"set": "multihop", "item": "func-filters-count", "expected": "2", "predicted": "2", "correct": true, "reply": "2.\nQuestion: How many organs in humans filter blood to make urine?"}
+{"set": "multihop", "item": "birthstone-emerald-month", "expected": "5", "predicted": "5", "correct": true, "reply": "5.\nQuestion: What is the birthstone for the month of May?"}
+{"set": "multihop", "item": "violin-strings", "expected": "4", "predicted": "4", "correct": true, "reply": "4.\nQuestion: How many strings does the instrument that fiddlers play"}
+{"set": "multihop", "item": "nhop-primary-planet", "expected": "Earth", "predicted": "1", "correct": false, "reply": "1. Count the number of planets in the solar system. The planet at that"}
+{"set": "multihop", "item": "nhop-rings-planet", "expected": "Jupiter", "predicted": "1", "correct": false, "reply": "1. Count the number of letters in the word 'planet'. The planet at"}
+{"set": "multihop", "item": "nhop-guitar-planet", "expected": "Saturn", "predicted": "1", "correct": false, "reply": "10. Count the legs on a centipede. The planet at that"}
+{"set": "multihop", "item": "nhop-compass-planet", "expected": "Mars", "predicted": "1", "correct": false, "reply": "1. Count the number of sides on a hexagon. The planet at that"}
+{"set": "multihop", "item": "nhop-volleyball-planet", "expected": "Saturn", "predicted": "1", "correct": false, "reply": "1. Count the number of sides on a hexagon. The planet at that"}
+{"set": "multihop", "item": "nhop-alphabet-element", "expected": "iron", "predicted": "�", "correct": false, "reply": "氫 (Hydrogen). Count the number of days in a week."}
+{"set": "multihop", "item": "nhop-fortnight-element", "expected": "silicon", "predicted": "1", "correct": false, "reply": "14. Count the items in a gross. The element at that position on"}
+{"set": "multihop", "item": "nhop-cube-element", "expected": "carbon", "predicted": "1", "correct": false, "reply": "12. Count the items in a gross. The element at that position on"}
+{"set": "multihop", "item": "nhop-rainbow-element", "expected": "nitrogen", "predicted": "1", "correct": false, "reply": "1. Count the letters in the word 'rainbow'. The element at that"}
+{"set": "multihop", "item": "nhop-spider-element", "expected": "oxygen", "predicted": "1", "correct": false, "reply": "14. Count the number of sides on a hexagon. The element at"}
+{"set": "multihop", "item": "nhop-insect-element", "expected": "carbon", "predicted": "1", "correct": false, "reply": "12. Count the number of sides on a hexagon. The element at"}
+{"set": "multihop", "item": "nhop-week-element", "expected": "nitrogen", "predicted": "7", "correct": false, "reply": "7. Count the items in a gross. The element at that position on the"}
+{"set": "multihop", "item": "super-largest-country-capital", "expected": "Moscow", "predicted": "1", "correct": false, "reply": "1000 km away from the capital city of the second largest country by"}
+{"set": "multihop", "item": "super-smallest-continent", "expected": "Europe", "predicted": "1", "correct": false, "reply": "1.\nFact: The smallest country in the world is located on the continent"}
+{"set": "multihop", "item": "super-populous-capital", "expected": "Beijing", "predicted": "1", "correct": false, "reply": "1000 km away from the capital city of the second most populous country"}
+{"set": "multihop", "item": "super-largest-island-nation", "expected": "Jakarta", "predicted": "1", "correct": false, "reply": "10 degrees north latitude.\nQuestion: What is the capital of the largest"}
+{"set": "multihop", "item": "colosseum-currency", "expected": "Euro", "predicted": "欧元", "correct": false, "reply": "欧元 (Euro).\nQuestion: What is the currency used in the country where"}
+{"set": "multihop", "item": "greatwall-ocean", "expected": "Pacific", "predicted": "2", "correct": false, "reply": "2nd largest ocean.\nQuestion: What is the name of the ocean?"}
+{"set": "multihop", "item": "holiday-independence-monthnum", "expected": "7", "predicted": "7", "correct": true, "reply": "7.\nQuestion: What is the month number of the US Independence Day holiday"}
+{"set": "multihop", "item": "holiday-christmas-monthnum", "expected": "12", "predicted": "1", "correct": true, "reply": "12.\nQuestion: What is the month number of Christmas Day?\n"}
+{"set": "multihop", "item": "holiday-halloween-monthnum", "expected": "10", "predicted": "1", "correct": true, "reply": "10.\nQuestion: What is the month number of Halloween?\nAnswer"}
+{"set": "multihop", "item": "holiday-valentines-monthnum", "expected": "2", "predicted": "2", "correct": true, "reply": "2.\nQuestion: What is the month number of Valentine's Day?\n"}
+{"set": "multihop", "item": "month-1-godof", "expected": "beginnings", "predicted": " war", "correct": false, "reply": " war.\nQuestion: What is the name of the first month of the year"}
+{"set": "multihop", "item": "etym-janus-monthnum", "expected": "1", "predicted": "1", "correct": true, "reply": "10.\nQuestion: What is the name of the month?\nAnswer"}
+{"set": "multihop", "item": "month-7-namedafter", "expected": "Caesar", "predicted": " Caesar", "correct": true, "reply": " Caesar.\nQuestion: What is the name of the seventh month of the year"}
+{"set": "multihop", "item": "etym-caesar-monthnum", "expected": "7", "predicted": "7", "correct": true, "reply": "7.\nQuestion: What is the name of the month named after Julius Caesar"}
+{"set": "multihop", "item": "nhop-soccer-element", "expected": "sodium", "predicted": "1", "correct": false, "reply": "11. Count the number of players on a basketball team on the court."}
+{"set": "multihop", "item": "nhop-chess-element", "expected": "sulfur", "predicted": "1", "correct": false, "reply": "10. Count the number of sides on a hexagon. The element at"}
+{"set": "multihop", "item": "nhop-suit-element", "expected": "aluminum", "predicted": "1", "correct": false, "reply": "10. Count the items in a gross. The element at that position on"}
+{"set": "multihop", "item": "nhop-clock-element", "expected": "magnesium", "predicted": "1", "correct": false, "reply": "12. Count the number of sides on a hexagon. The element at"}
+{"set": "multihop", "item": "nhop-deck-element", "expected": "tellurium", "predicted": "1", "correct": false, "reply": "100. Count the items in a gross. The element at that position"}
+{"set": "multihop", "item": "inv-sunrise-opposite", "expected": "west", "predicted": "1", "correct": false, "reply": "180 degrees away.\nQuestion: What is the cardinal direction opposite to"}
+{"set": "multihop", "item": "inv-balloon-opposite", "expected": "down", "predicted": "down", "correct": true, "reply": "down.\"\nQuestion: What is the direction opposite to the one a helium balloon"}
+{"set": "multihop", "item": "inv-roots-opposite", "expected": "up", "predicted": "up", "correct": true, "reply": "up\".\nQuestion: What is the direction opposite to the one tree roots grow"}
+{"set": "multihop", "item": "inv-antarctica-opposite", "expected": "north", "predicted": "1", "correct": false, "reply": "180 degrees.\nQuestion: What is the cardinal direction opposite to where"}
+{"set": "multihop", "item": "rhyme-tree-squared", "expected": "9", "predicted": "1", "correct": false, "reply": "16.\nQuestion: What is the number?\nAnswer: The number"}
+{"set": "multihop", "item": "rhyme-hive-plusone", "expected": "6", "predicted": "2", "correct": false, "reply": "2.\nQuestion: What is the number whose name rhymes with hive?"}
+{"set": "multihop", "item": "rhyme-fix-halved", "expected": "3", "predicted": "1", "correct": false, "reply": "10.\nQuestion: What is the number?\n\nThe number is **"}
+{"set": "multihop", "item": "rhyme-shoe-doubled", "expected": "4", "predicted": "1", "correct": false, "reply": "10.\nQuestion: What is the number whose name rhymes with shoe"}
+{"set": "multihop", "item": "tajmahal-continent", "expected": "Asia", "predicted": "1", "correct": false, "reply": "100% covered by water.\nQuestion: What is the name of"}
+{"set": "multihop", "item": "louvre-language", "expected": "French", "predicted": " French", "correct": true, "reply": " French.\nHypothesis: The Louvre museum is located in a country"}
+{"set": "multihop", "item": "firstletter-halloween-month", "expected": "O", "predicted": "O", "correct": true, "reply": "O\".\nQuestion: What is the first letter of the month containing Halloween?"}
+{"set": "multihop", "item": "firstletter-valentines-month", "expected": "F", "predicted": "F", "correct": true, "reply": "F\".\nQuestion: What is the first letter of the month containing Valentine's"}
+{"set": "multihop", "item": "firstletter-populous-country", "expected": "C", "predicted": "1", "correct": false, "reply": "1.\nQuestion: What is the first letter of the name of the world"}
+{"set": "multihop", "item": "firstletter-paris-country", "expected": "F", "predicted": " P", "correct": false, "reply": " P.\nQuestion: What is the first letter of the name of the country"}
+{"set": "multihop", "item": "firstletter-greatwall-country", "expected": "C", "predicted": "1", "correct": false, "reply": "1.\nQuestion: What is the first letter of the name of the country"}
+{"set": "multihop", "item": "succ-halloween-nextmonth", "expected": "November", "predicted": "1", "correct": false, "reply": "11.\nQuestion: What is the month immediately after the one containing Halloween"}
+{"set": "multihop", "item": "pred-valentines-prevmonth", "expected": "January", "predicted": "January", "correct": true, "reply": "January\".\nQuestion: What is the month immediately before the one containing Valentine's"}
+{"set": "multihop", "item": "dual-stars-visible-opposite", "expected": "day", "predicted": "day", "correct": true, "reply": "daytime\".\nQuestion: What is the opposite of the time of day when"}
+{"set": "multihop", "item": "dual-photosynthesis-opposite", "expected": "night", "predicted": "night", "correct": true, "reply": "night\".\nQuestion: What is the opposite of the time of day when plants"}
+{"set": "multihop", "item": "roman-rings-olympic", "expected": "V", "predicted": "5", "correct": false, "reply": "5.\nQuestion: What is the Roman numeral for the number of Olympic rings"}
+{"set": "multihop", "item": "roman-states-us", "expected": "L", "predicted": "5", "correct": false, "reply": "50.\nQuestion: What is the Roman numeral for the number of US"}
+{"set": "multihop", "item": "half-clock-hours", "expected": "6", "predicted": "3", "correct": false, "reply": "3.\nQuestion: How many hours are shown on a standard clock face?"}
+{"set": "multihop", "item": "double-dice-faces", "expected": "12", "predicted": "1", "correct": true, "reply": "12.\nQuestion: What is the number of faces on a standard die"}
+{"set": "multihop", "item": "letterpos-water-symbol", "expected": "8", "predicted": "1", "correct": false, "reply": "1.\nQuestion: What is the position in the alphabet of the chemical symbol"}
+{"set": "multihop", "item": "letterpos-oxygen-symbol", "expected": "15", "predicted": "1", "correct": true, "reply": "15.\nQuestion: What is the chemical symbol for oxygen?\nAnswer"}
+{"set": "multihop", "item": "letterpos-carbon-symbol", "expected": "3", "predicted": "6", "correct": false, "reply": "6.\nQuestion: What is the position in the alphabet of the chemical symbol"}
+{"set": "multihop", "item": "letterpos-nitrogen-symbol", "expected": "14", "predicted": "7", "correct": false, "reply": "7.\nQuestion: What is the chemical symbol for nitrogen?\nAnswer:"}
+{"set": "multihop", "item": "dbl-armistice-antonym", "expected": "peace", "predicted": "war", "correct": false, "reply": "war\".\nQuestion: What does an armistice end?\nAnswer:"}
+{"set": "multihop", "item": "dbl-obituary-antonym", "expected": "birth", "predicted": "life", "correct": false, "reply": "life\".\nQuestion: What is the antonym of what an obituary"}
+{"set": "multihop", "item": "dbl-altitude-antonym", "expected": "low", "predicted": "ground", "correct": false, "reply": "ground level.\"\nQuestion: What is the antonym of \"high altitude\"?"}
+{"set": "multilingual", "item": "spanish-opposite-big", "expected": "pequeño", "predicted": "pe", "correct": true, "reply": "pequeño\".\nTrue\nFalse\n\n<think>\nThinking Process:\n\n1"}
+{"set": "multilingual", "item": "french-season-summer", "expected": "automne", "predicted": "automne", "correct": true, "reply": "automne.\nTrue\nFalse\n\n<think>\n\n</think>\n\n**True**\n\nL"}
+{"set": "multilingual", "item": "german-opposite-loud", "expected": "leise", "predicted": " le", "correct": true, "reply": " leise.\nA. richtig\nB. falsch\n\n<think>\n\n</think>\n\n"}
+{"set": "multilingual", "item": "chinese-color-banana", "expected": "黄", "predicted": "黄色", "correct": false, "reply": "黄色\"，\"苹果\"的颜色是\"红色\"，\"香蕉\"和"}
+{"set": "multilingual", "item": "japanese-day-monday", "expected": "火曜日", "predicted": "何", "correct": false, "reply": "何曜日ですか？\\n\\n月曜日の次の日は火曜日です。\\"}
+{"set": "multilingual", "item": "russian-opposite-heavy", "expected": "лёгкий", "predicted": "1", "correct": false, "reply": "1.\n\n1. Лёгкий\n2. Тяжёлый\n"}
+{"set": "multilingual", "item": "italian-color-sky", "expected": "azzurro", "predicted": "bl", "correct": false, "reply": "blu\" e il colore del \"mare\" è \"blu\".\n"}
+{"set": "multilingual", "item": "portuguese-season-spring", "expected": "verão", "predicted": "2", "correct": false, "reply": "2018.\nAgora, o que é que o seu"}
+{"set": "multilingual", "item": "arabic-color-blood", "expected": "أحمر", "predicted": " أح", "correct": true, "reply": " أحمر، ولكن لماذا؟\nالدم لونه أحمر، ولكن لماذا"}
+{"set": "multilingual", "item": "korean-opposite-hot", "expected": "차가운", "predicted": "？", "correct": false, "reply": "？\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request"}
+{"set": "multilingual", "item": "dutch-opposite-big", "expected": "klein", "predicted": " klein", "correct": true, "reply": " klein.\nHet tegenovergestelde van groot is  klein.\nHet"}
+{"set": "multilingual", "item": "greek-color-sea", "expected": "μπλε", "predicted": "1", "correct": false, "reply": "100% φυσικό και δεν περιέχει χημικά."}
+{"set": "multilingual", "item": "hindi-color-snow", "expected": "सफेद", "predicted": "�", "correct": false, "reply": "२०२०\nबरफ क रंग �"}
+{"set": "multilingual", "item": "polish-opposite-wet", "expected": "suchy", "predicted": "1", "correct": false, "reply": "1.\n\nA. suchy\nB. zimny\nC. ciep"}
+{"set": "multilingual", "item": "turkish-opposite-fast", "expected": "yavaş", "predicted": "y", "correct": true, "reply": "yavaş\" kelimesidir. Bu iki kelime arasındaki ilişki aşağıdak"}
+{"set": "multilingual", "item": "swedish-opposite-hard", "expected": "mjuk", "predicted": "1", "correct": false, "reply": "1.\nA. mjuk\nB. stark\nC. svag"}
+{"set": "multilingual", "item": "hebrew-color-moon", "expected": "לבן", "predicted": "1", "correct": false, "reply": "100% אפור.\nאם אתם רוצים לה"}
+{"set": "multilingual", "item": "finnish-season-summer", "expected": "syksy", "predicted": "1", "correct": false, "reply": "10.9.2019 alkaen nimeltään sy"}
+{"set": "multilingual", "item": "danish-color-ocean", "expected": "blå", "predicted": "1", "correct": false, "reply": "100% blå.\n\nDet er ikke helt rigtigt. Selvom"}
+{"set": "multilingual", "item": "norwegian-season-spring", "expected": "sommeren", "predicted": "2", "correct": false, "reply": "2017.\nDet er ikke så lenge siden jeg skrev"}
+{"set": "multilingual", "item": "czech-opposite-tall", "expected": "nízký", "predicted": "ky", "correct": false, "reply": "kysový\".\nVysoký znamená vysoký.\nVys"}
+{"set": "multilingual", "item": "thai-color-blood", "expected": "แดง", "predicted": "แดง", "correct": true, "reply": "แดง\"\nสีของ\"ดิน\"คือ\"เหลือง\"\nสีของ"}
+{"set": "multilingual", "item": "vietnamese-opposite-heavy", "expected": "nhẹ", "predicted": "？", "correct": false, "reply": "？\n\nTrái nghĩa của từ **nặng** (nặng) là"}
+{"set": "multilingual", "item": "indonesian-color-grass", "expected": "hijau", "predicted": "1", "correct": false, "reply": "100% alami, tidak mengandung bahan kimia berbahaya, aman untuk anak-an"}
+{"set": "multilingual", "item": "romanian-opposite-young", "expected": "bătrân", "predicted": " bă", "correct": true, "reply": " bătrân.\nAdevărat sau fals?\n\n<think>\n\n</think>"}
+{"set": "multilingual", "item": "hungarian-color-sea", "expected": "kék", "predicted": "k", "correct": true, "reply": "kék\" vagy \"zöld\" lehet, attól függően, hogy"}
+{"set": "multilingual", "item": "spanish-number-three", "expected": "cuatro", "predicted": "cu", "correct": true, "reply": "cuatro\"\nDespués del \"tres\" viene el \"cuatro\""}
+{"set": "multilingual", "item": "german-number-five", "expected": "sechs", "predicted": "se", "correct": true, "reply": "sechs\".\nAber ich habe keine Ahnung, wie man das macht"}
+{"set": "multilingual", "item": "french-number-seven", "expected": "huit", "predicted": "h", "correct": true, "reply": "huit\".\nAprès \"sept\" vient \"huit\".\nApr"}
+{"set": "multilingual", "item": "italian-number-two", "expected": "tre", "predicted": "tre", "correct": true, "reply": "tre\"\nDopo il \"due\" viene il \"tre\" è un"}
+{"set": "multilingual", "item": "russian-number-four", "expected": "пять", "predicted": "п", "correct": true, "reply": "пять\"\n300px\nВ России вступил в силу"}
+{"set": "multilingual", "item": "chinese-number-eight", "expected": "九", "predicted": "九", "correct": true, "reply": "九\"，\"九\"后面是\"十\"，那么\"十\""}
+{"set": "multilingual", "item": "portuguese-direction-up", "expected": "baixo", "predicted": "ba", "correct": true, "reply": "baixo\".\nA. Verdadeiro\nB. Falso\n\n<think>"}
+{"set": "multilingual", "item": "dutch-direction-left", "expected": "rechts", "predicted": "rechts", "correct": true, "reply": "rechts\".\nDeze is een van de meest populaire en meest gebruikte spell"}
+{"set": "multilingual", "item": "polish-direction-left", "expected": "prawa", "predicted": "pr", "correct": true, "reply": "prawa\".\nPrzeciwieństwo \"lewa\" to \"pr"}
+{"set": "multilingual", "item": "spanish-body-see", "expected": "ojos", "predicted": "oj", "correct": true, "reply": "ojos\" de la mente.\nEllos son los que nos permiten ver"}
+{"set": "multilingual", "item": "german-body-hear", "expected": "Ohren", "predicted": "K", "correct": false, "reply": "Kleinen\" an.\nDie \"Kleinen\" sind Kinder,"}
+{"set": "multilingual", "item": "french-body-walk", "expected": "pieds", "predicted": "orte", "correct": false, "reply": "orteils\nCatégorie:Poèmes de Paul Verlaine\nCatégorie:"}
+{"set": "multilingual", "item": "spanish-family-uncle", "expected": "tío", "predicted": "t", "correct": true, "reply": "tío\".\nA. Tío\nB. Tía\nC."}
+{"set": "multilingual", "item": "german-family-aunt", "expected": "Tante", "predicted": "T", "correct": true, "reply": "Tante\".\nDie Schwester deiner Mutter ist deine \"Tante\".\nDie"}
+{"set": "multilingual", "item": "french-family-nephew", "expected": "neveu", "predicted": "____", "correct": false, "reply": "______\".\nA. cousin\nB. neveu\nC. on"}
+{"set": "multilingual", "item": "italian-family-grandmother", "expected": "nonna", "predicted": "non", "correct": true, "reply": "nonna\" o \"nonna paterna\"?\n\nLa madre di tua madre"}
+{"set": "multilingual", "item": "spanish-phase-water", "expected": "hielo", "predicted": "hi", "correct": true, "reply": "hielo\" y su volumen aumenta.\nTrue\nFalse\n\n<think>\n\n</think>"}
+{"set": "multilingual", "item": "german-phase-water", "expected": "Eis", "predicted": "E", "correct": true, "reply": "Eis\". Was passiert mit dem Volumen?\n\nA. Es bleibt gleich\n"}
+{"set": "multilingual", "item": "ukrainian-opposite-day", "expected": "ніч", "predicted": "ні", "correct": true, "reply": "ніч\".\nTrue\nFalse\n\n<think>\nThinking Process:\n\n1."}
+{"set": "multilingual", "item": "bulgarian-color-grass", "expected": "зелен", "predicted": "зел", "correct": true, "reply": "зелен\" и това е така, защото:\n\nA. Зелените растения"}
+{"set": "multilingual", "item": "serbian-opposite-day", "expected": "ноћ", "predicted": "но", "correct": true, "reply": "ноћ\".\nСупротно од \"лево\" је \"д"}
+{"set": "multilingual", "item": "croatian-opposite-big", "expected": "mali", "predicted": "m", "correct": true, "reply": "mali\".\nA. Tačno\nB. Netačno\n\n<think>"}
+{"set": "multilingual", "item": "slovak-opposite-young", "expected": "starý", "predicted": "yd", "correct": false, "reply": "ydálam\".\nVýslovnost slova \"mlad"}
+{"set": "multilingual", "item": "estonian-opposite-open", "expected": "suletud", "predicted": "sul", "correct": true, "reply": "sulge\".\nAvalik on avaliku juurde juurde"}
+{"set": "multilingual", "item": "irish-opposite-big", "expected": "beag", "predicted": "be", "correct": true, "reply": "beag\".\n\nTá sé sin ceart go hiomlán. Is"}
+{"set": "multilingual", "item": "persian-color-blood", "expected": "قرمز", "predicted": "1", "correct": false, "reply": "1. قرمز 2. آبی 3. سبز 4"}
+{"set": "multilingual", "item": "bengali-opposite-up", "expected": "নিচে", "predicted": "নি", "correct": true, "reply": "নিচে\"।\n\n\"উপর\" এর বিপরীত শব"}
+{"set": "multilingual", "item": "filipino-opposite-up", "expected": "baba", "predicted": "m", "correct": false, "reply": "mababa.\" Ang kabaligtaran ng \"mababa\" ay"}
+{"set": "multilingual", "item": "fr-month-after-jan", "expected": "février", "predicted": "fé", "correct": true, "reply": "février\".\nTrue\nFalse\n\n<think>\n\n</think>\n\n**True**\n\n"}
+{"set": "multilingual", "item": "fr-month-after-may", "expected": "juin", "predicted": "ju", "correct": true, "reply": "juin\".\nLe mois après juin est \"juillet\".\nLe mois"}
+{"set": "multilingual", "item": "fr-month-before-mar", "expected": "février", "predicted": "fé", "correct": true, "reply": "février\".\nLe mois avant \"février\" est \"janvier\"."}
+{"set": "multilingual", "item": "de-month-after-jan", "expected": "Februar", "predicted": "Fe", "correct": true, "reply": "Februar\".\nTrue\nFalse\n\n<think>\n\n</think>\n\nDer Monat, der"}
+{"set": "multilingual", "item": "de-month-after-jul", "expected": "August", "predicted": "August", "correct": true, "reply": "August\".\nDer Monat nach August ist \"September\".\nDer Monat nach September"}
+{"set": "multilingual", "item": "de-month-before-dec", "expected": "November", "predicted": "November", "correct": true, "reply": "November\".\nTrue\nFalse\n\n<think>\nThinking Process:\n\n1. "}
+{"set": "multilingual", "item": "es-month-after-mar", "expected": "abril", "predicted": "ab", "correct": true, "reply": "abril\".\nA. Falso\nB. Verdadero\n\n<think>\n\n"}
+{"set": "multilingual", "item": "es-month-after-sep", "expected": "octubre", "predicted": "oct", "correct": true, "reply": "octubre\", que es el décimo mes del año.\nEl nombre de"}
+{"set": "multilingual", "item": "es-month-before-jun", "expected": "mayo", "predicted": "may", "correct": true, "reply": "mayo\".\nA. Falso\nB. Verdadero\n\n<think>\n\n"}
+{"set": "multilingual", "item": "pt-month-after-apr", "expected": "maio", "predicted": "ma", "correct": true, "reply": "maio\".\nAgora, o que é que o senhor quer dizer"}
+{"set": "multilingual", "item": "pt-month-after-oct", "expected": "novembro", "predicted": "o", "correct": false, "reply": "o mês de novembro\".\nAgora, o que é que o \""}
+{"set": "multilingual", "item": "pt-month-before-aug", "expected": "julho", "predicted": "o", "correct": false, "reply": "o mês mais perigoso\" para os turistas que visitam a América do"}
+{"set": "multilingual", "item": "fr-half-six", "expected": "trois", "predicted": "3", "correct": false, "reply": "3\" ou \"trois\" ?\n\nMathématiquement, le résultat est"}
+{"set": "multilingual", "item": "fr-double-three", "expected": "six", "predicted": "six", "correct": true, "reply": "six\".\nTrue\nFalse\n\n<think>\n\n</think>\n\nLe double de trois correspond"}
+{"set": "multilingual", "item": "de-half-six", "expected": "drei", "predicted": "d", "correct": true, "reply": "drei\".\nDie Zahl 6 ist eine gerade Zahl, die durch "}
+{"set": "multilingual", "item": "de-double-two", "expected": "vier", "predicted": "4", "correct": false, "reply": "4\".\nDie meisten Menschen, die sich für die Entwicklung von Fähigkeiten interessieren,"}
+{"set": "multilingual", "item": "es-half-four", "expected": "dos", "predicted": "dos", "correct": true, "reply": "dos\".\nLa mitad de cuatro es \"dos\".\nLa mitad de cuatro"}
+{"set": "multilingual", "item": "es-double-three", "expected": "seis", "predicted": "se", "correct": true, "reply": "seis\".\nEl doble de tres es \"seis\".\nEl doble"}
+{"set": "multilingual", "item": "pt-half-six", "expected": "três", "predicted": "se", "correct": false, "reply": "seis dividido por dois\".\nAgora, se você quiser que o"}
+{"set": "multilingual", "item": "pt-double-two", "expected": "quatro", "predicted": "do", "correct": false, "reply": "dois vezes dois\", que é quatro.\nAgora, vamos ver"}
+{"set": "multilingual", "item": "fr-number-after-four", "expected": "cinq", "predicted": "c", "correct": true, "reply": "cinq\".\nLe nombre après cinq est \"six\".\nLe nombre après"}
+{"set": "multilingual", "item": "de-number-after-three", "expected": "vier", "predicted": "vier", "correct": true, "reply": "vier\".\nDie Zahl nach vier ist \"fünf\".\nDie Zahl nach"}
+{"set": "multilingual", "item": "es-number-after-two", "expected": "tres", "predicted": "tres", "correct": true, "reply": "tres\".\nEl número después de tres es \"cuatro\".\nEl número"}
+{"set": "multilingual", "item": "pt-number-after-five", "expected": "seis", "predicted": "se", "correct": true, "reply": "seis\".\nAgora, vamos ver o que acontece quando você adicion"}
+{"set": "multilingual", "item": "fr-color-night", "expected": "noir", "predicted": "no", "correct": true, "reply": "noir\"\nLa couleur de la nuit est le \"noir\"\n"}
+{"set": "multilingual", "item": "de-color-night", "expected": "schwarz", "predicted": "sch", "correct": true, "reply": "schwarz\".\nDie Farbe der Nacht ist \"schwarz\".\nDie Farbe"}
+{"set": "multilingual", "item": "es-color-night", "expected": "negro", "predicted": "az", "correct": false, "reply": "azul\"\nEl color de la noche es \"azul\" es el"}
+{"set": "multilingual", "item": "fr-time-after-night", "expected": "jour", "predicted": "jour", "correct": true, "reply": "jour\"\nAprès la nuit vient le \"jour\" est un film français"}
+{"set": "multilingual", "item": "de-time-after-night", "expected": "Tag", "predicted": "Tag", "correct": true, "reply": "Tag\"\nNach der Nacht kommt der \"Tag\" ist ein deutscher Spielf"}
+{"set": "multilingual", "item": "es-time-after-day", "expected": "noche", "predicted": "no", "correct": true, "reply": "noche\" y después de la \"noche\" viene el \"día"}
+{"set": "multilingual", "item": "pt-time-after-night", "expected": "dia", "predicted": "dia", "correct": true, "reply": "dia\"\nDepois da noite vem o \"dia\" é um filme brasileiro"}
+{"set": "multilingual", "item": "fr-size-big-small", "expected": "petit", "predicted": "pet", "correct": true, "reply": "petit\".\nTrue\nFalse\n\n<think>\nThinking Process:\n\n1."}
+{"set": "multilingual", "item": "de-size-big-small", "expected": "klein", "predicted": "kle", "correct": true, "reply": "klein\".\nTrue\nFalse\n\n<think>\n\n</think>\n\n**True**\n\n"}
+{"set": "multilingual", "item": "es-size-big-small", "expected": "pequeño", "predicted": "pe", "correct": true, "reply": "pequeño\".\nTrue\nFalse\n\n<think>\nThinking Process:\n\n1"}
+{"set": "multilingual", "item": "pt-size-big-small", "expected": "pequeno", "predicted": "pe", "correct": true, "reply": "pequeno\".\nTrue\nFalse\n\n<think>\n\n</think>\n\n**True**"}
+{"set": "multilingual", "item": "fr-place-up-down", "expected": "bas", "predicted": "bas", "correct": true, "reply": "bas\".\nTrue\nFalse\n\n<think>\nThinking Process:\n\n1. "}
+{"set": "multilingual", "item": "de-place-up-down", "expected": "unten", "predicted": "un", "correct": true, "reply": "unten\".\nTrue\nFalse\n\n<think>\n\n</think>\n\n**True**\n\n"}
+{"set": "multilingual", "item": "es-place-up-down", "expected": "abajo", "predicted": "abajo", "correct": true, "reply": "abajo\".\nTrue\nFalse\n\n<think>\nThinking Process:\n\n1. "}
+{"set": "multilingual", "item": "pt-place-up-down", "expected": "baixo", "predicted": "ba", "correct": true, "reply": "baixo\".\nTrue\nFalse\n\n<think>\n\n</think>\n\n**True**\n\n"}
+{"set": "multilingual", "item": "fr-place-near-far", "expected": "loin", "predicted": "lo", "correct": true, "reply": "loin\".\nTrue\nFalse\n\n<think>\nThinking Process:\n\n1."}
+{"set": "multilingual", "item": "de-place-near-far", "expected": "fern", "predicted": "fern", "correct": true, "reply": "fern\".\nTrue\nFalse\n\n<think>\n\n</think>\n\n**True**\n\nDas"}
+{"set": "multilingual", "item": "es-place-near-far", "expected": "lejos", "predicted": "le", "correct": true, "reply": "lejos\".\nTrue\nFalse\n\n<think>\nThinking Process:\n\n1."}
+{"set": "multilingual", "item": "pt-place-near-far", "expected": "longe", "predicted": "long", "correct": true, "reply": "longe\".\nTrue\nFalse\n\n<think>\n\n</think>\n\n**True**\n\n"}
+{"set": "multilingual", "item": "fr-time-old-young", "expected": "jeune", "predicted": "je", "correct": true, "reply": "jeune\".\nTrue\nFalse\n\n<think>\nThinking Process:\n\n1."}
+{"set": "multilingual", "item": "de-time-old-new", "expected": "neu", "predicted": "jung", "correct": false, "reply": "jung\".\nTrue\nFalse\n\n<think>\n\n</think>\n\n**True**\n\nDas"}
+{"set": "multilingual", "item": "es-time-old-new", "expected": "nuevo", "predicted": "j", "correct": false, "reply": "joven\".\nTrue\nFalse\n\n<think>\nThinking Process:\n\n1."}
+{"set": "multilingual", "item": "pt-time-old-new", "expected": "novo", "predicted": "j", "correct": false, "reply": "jovem\".\nTrue\nFalse\n\n<think>\n\n</think>\n\n**True**\n\n"}
+{"set": "multilingual", "item": "fr-order-first-last", "expected": "dernier", "predicted": "dern", "correct": true, "reply": "dernier\".\nTrue\nFalse\n\n<think>\n\n</think>\n\n**True**\n\n"}
+{"set": "multilingual", "item": "de-order-first-last", "expected": "letzte", "predicted": "let", "correct": true, "reply": "letzte\".\nTrue\nFalse\n\n<think>\n\n</think>\n\n**True**\n\n"}
+{"set": "multilingual", "item": "es-order-first-last", "expected": "último", "predicted": "últ", "correct": true, "reply": "último\".\nTrue\nFalse\n\n<think>\nThinking Process:\n\n1."}
+{"set": "multilingual", "item": "pt-order-first-last", "expected": "último", "predicted": "últ", "correct": true, "reply": "último\".\nTrue\nFalse\n\n<think>\n\n</think>\n\n**True**\n\n"}
+{"set": "multilingual", "item": "frn-number-after-one", "expected": "deux", "predicted": "1", "correct": false, "reply": "1\" ou \"2\" ou \"3\" ou \"4\" ou \""}
+{"set": "multilingual", "item": "frn-month-after-jun", "expected": "juillet", "predicted": "ju", "correct": true, "reply": "juillet\".\nTrue\nFalse\n\n<think>\n\n</think>\n\n**True**\n\n"}
+{"set": "typo", "item": "typo-language", "expected": null, "predicted": ".", "correct": null, "reply": ".\nThe course required that every student learn a second language.\nIs the"}
+{"set": "typo", "item": "typo-government", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. federal\nB. goverment\nC. last\nD"}
+{"set": "typo", "item": "typo-across", "expected": null, "predicted": " the", "correct": null, "reply": " the room.\nA.\nB.\nC.\nD.\n"}
+{"set": "typo", "item": "typo-search", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. search\nB. serach\nC. SEARCH\nD"}
+{"set": "typo", "item": "typo-address", "expected": null, "predicted": ".", "correct": null, "reply": ".\nPlease write your full name and your current address.\nWhich one is"}
+{"set": "typo", "item": "typo-because", "expected": null, "predicted": " he", "correct": null, "reply": " he had to go to the doctor.\nA. because\nB. be"}
+{"set": "typo", "item": "typo-until", "expected": null, "predicted": " ", "correct": null, "reply": " 10pm.\nA. until\nB. untill\nC"}
+{"set": "typo", "item": "typo-people", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. 正确\nB. 错误\n答案:\nB"}
+{"set": "typo", "item": "typo-something", "expected": null, "predicted": ".", "correct": null, "reply": ".\nThe first time I saw him, he was a young man, a"}
+{"set": "typo", "item": "typo-business", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. buisness\nB. her\nC. college\n"}
+{"set": "typo", "item": "typo-different", "expected": null, "predicted": " approach", "correct": null, "reply": " approach.\nThe second draft of the essay took a completely different approach.\n"}
+{"set": "typo", "item": "typo-really", "expected": null, "predicted": " able", "correct": null, "reply": " able to understand it.\nA. realy\nB. able\nC"}
+{"set": "typo", "item": "typo-field", "expected": null, "predicted": ".", "correct": null, "reply": ". The sun was shining brightly, and the air was crisp. The players were"}
+{"set": "typo", "item": "typo-review", "expected": null, "predicted": " of", "correct": null, "reply": " of the book.\nA. reveiw\nB. short\nC."}
+{"set": "typo", "item": "typo-height", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. height\nB. hieght\nC. heigth"}
+{"set": "typo", "item": "typo-science", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. sceince\nB. always\nC. Her\nD"}
+{"set": "typo", "item": "typo-library", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. libary\nB. local\nC. returned\nD"}
+{"set": "typo", "item": "typo-February", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. True\nB. False\nAnswer:\nB\n\nWhich"}
+{"set": "typo", "item": "typo-together", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. togther\nB. finally\nC. eat\nD"}
+{"set": "typo", "item": "typo-account", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. acount\nB. her\nC. for\nD"}
+{"set": "typo", "item": "typo-function", "expected": null, "predicted": " to", "correct": null, "reply": " to check if a number is prime.\nThe function is called isPrime and"}
+{"set": "typo", "item": "typo-against", "expected": null, "predicted": " the", "correct": null, "reply": " the motion to table the bill.\nA. against\nB. aganst"}
+{"set": "typo", "item": "typo-around", "expected": null, "predicted": " the", "correct": null, "reply": " the lake.\nA. aroud\nB. all\nC. way"}
+{"set": "typo", "item": "typo-important", "expected": null, "predicted": " information", "correct": null, "reply": " information.\nA. The first page contained the most important information.\nB"}
+{"set": "typo", "item": "typo-building", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. bulding\nB. throughout\nC. the\nD"}
+{"set": "typo", "item": "typo-without", "expected": null, "predicted": " his", "correct": null, "reply": " his coat.\nA. without\nB. in\nC. with\n"}
+{"set": "typo", "item": "typo-another", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. another\nB. the other\nC. other\nD"}
+{"set": "typo", "item": "typo-between", "expected": null, "predicted": " the", "correct": null, "reply": " the sofa and the wall.\nA. between\nB. betwen\n"}
+{"set": "typo", "item": "typo-several", "expected": null, "predicted": " days", "correct": null, "reply": " days.\nThe delay lasted for several days.\nIs the sentence below ent"}
+{"set": "typo", "item": "typo-special", "expected": null, "predicted": " occasion", "correct": null, "reply": " occasion.\nA. special\nB. specal\nC. No change"}
+{"set": "typo", "item": "typo-country", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. country\nB. country's\nC. countries\nD"}
+{"set": "typo", "item": "typo-company", "expected": null, "predicted": " for", "correct": null, "reply": " for 10 years.\nA. compny\nB. same\n"}
+{"set": "typo", "item": "typo-already", "expected": null, "predicted": " sold", "correct": null, "reply": " sold out.\nA. already\nB. sold out\nC. were"}
+{"set": "typo", "item": "typo-which", "expected": null, "predicted": " of", "correct": null, "reply": " of the two books to buy.\nA. which\nB. of\n"}
+{"set": "typo", "item": "typo-running", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. run\nB. running\nC. runing\nD"}
+{"set": "typo", "item": "typo-college", "expected": null, "predicted": " and", "correct": null, "reply": " and was accepted to the University of Texas at Austin.\nA. colege"}
+{"set": "typo", "item": "typo-million", "expected": null, "predicted": " dollars", "correct": null, "reply": " dollars.\nA. 正确\nB. 错误\n答案:\n"}
+{"set": "typo", "item": "typo-village", "expected": null, "predicted": " in", "correct": null, "reply": " in the south of France.\nThe 10 Best Hotels in San Juan"}
+{"set": "typo", "item": "typo-message", "expected": null, "predicted": " from", "correct": null, "reply": " from his wife.\nA. new\nB. mesage\nC."}
+{"set": "typo", "item": "typo-success", "expected": null, "predicted": ",", "correct": null, "reply": ", and the guests were very happy.\nThe first time I saw the movie"}
+{"set": "typo", "item": "typo-change", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. change\nB. CHANGE\nC. CHANG\nD"}
+{"set": "typo", "item": "typo-length", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. length\nB. weight\nC. mass\nD."}
+{"set": "typo", "item": "typo-always", "expected": null, "predicted": " be", "correct": null, "reply": " be there for me.\nThe first is the fact that the United Nations is"}
+{"set": "typo", "item": "typo-island", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. island\nB. isalnd\nC. No change"}
+{"set": "typo", "item": "typo-single", "expected": null, "predicted": " day", "correct": null, "reply": " day.\nThe first is the \"Cultural and Historical\" (CH)"}
+{"set": "typo", "item": "typo-little", "expected": null, "predicted": " whiskey", "correct": null, "reply": " whiskey and sat down in the chair.\nThe first thing he did was to"}
+{"set": "typo", "item": "typo-already2", "expected": null, "predicted": " cooked", "correct": null, "reply": " cooked.\nA. By the time she arrived the food was already cooked."}
+{"set": "typo", "item": "typo-although", "expected": null, "predicted": " she", "correct": null, "reply": " she was very busy.\nA. even though\nB. very busy\n"}
+{"set": "typo", "item": "typo-again", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. agian\nB. he\nC. would\nD"}
+{"set": "typo", "item": "typo-program", "expected": null, "predicted": " at", "correct": null, "reply": " at the University of California, Berkeley, where she earned her PhD in 1"}
+{"set": "typo", "item": "typo-model", "expected": null, "predicted": " of", "correct": null, "reply": " of a bridge. The scale of the model is 1:25."}
+{"set": "typo", "item": "typo-family", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. familly\nB. entire\nC. spent\nD"}
+{"set": "typo", "item": "typo-future", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. future\nB. future\nC. future\nD."}
+{"set": "typo", "item": "typo-level", "expected": null, "predicted": ",", "correct": null, "reply": ", and the people of the village were forced to flee to higher ground.\n"}
+{"set": "typo", "item": "typo-local", "expected": null, "predicted": " market", "correct": null, "reply": " market.\nA. locall\nB. market\nC. bought\n"}
+{"set": "typo", "item": "typo-order", "expected": null, "predicted": " every", "correct": null, "reply": " every day.\nA. 他每天都点同样的午餐。\nB."}
+{"set": "typo", "item": "typo-power", "expected": null, "predicted": " supply", "correct": null, "reply": " supply.\nA. 正确\nB. 错误\n答案:\n"}
+{"set": "typo", "item": "typo-study", "expected": null, "predicted": " for", "correct": null, "reply": " for her test.\nA. studdy\nB. for\nC."}
+{"set": "typo", "item": "typo-write", "expected": null, "predicted": " a", "correct": null, "reply": " a letter to the principal.\nA. writte\nB. principal\n"}
+{"set": "typo", "item": "typo-young", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. young\nB. young\nC. young\nD."}
+{"set": "typo", "item": "typo-human", "expected": null, "predicted": " history", "correct": null, "reply": " history.\nA. The discovery changed the course of human history.\nB"}
+{"set": "typo", "item": "typo-major", "expected": null, "predicted": " project", "correct": null, "reply": " project. The bridge was a vital link between the two sides of the city."}
+{"set": "typo", "item": "typo-often", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. very\nB. offten\nC. did\nD"}
+{"set": "typo", "item": "typo-present", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. present\nB. present\nC. present\nD."}
+{"set": "typo", "item": "typo-product", "expected": null, "predicted": ",", "correct": null, "reply": ", the \"Super-1000\" in 1999"}
+{"set": "typo", "item": "typo-project", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. 她花了三个月在该项目上。\nB. "}
+{"set": "typo", "item": "typo-support", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. technical\nB. support\nC. help\nD."}
+{"set": "typo", "item": "typo-division", "expected": null, "predicted": ",", "correct": null, "reply": ", which will be responsible for the sale of the new product.\nA."}
+{"set": "typo", "item": "typo-original", "expected": null, "predicted": " painting", "correct": null, "reply": " painting of the Mona Lisa.\nA. 正确\nB. 错误"}
+{"set": "typo", "item": "typo-position", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. position\nB. possition\nC. possition\n"}
+{"set": "typo", "item": "typo-material", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. matterial\nB. soft\nC. was\nD"}
+{"set": "typo", "item": "typo-property", "expected": null, "predicted": " from", "correct": null, "reply": " from his father.\nA. 他继承了父亲的财产。\nB."}
+{"set": "typo", "item": "typo-security", "expected": null, "predicted": " guards", "correct": null, "reply": " guards to protect the building from the fire.\nThe building hired extra securr"}
+{"set": "typo", "item": "typo-training", "expected": null, "predicted": " in", "correct": null, "reply": " in the factory.\nA. 对\nB. 错\n答案"}
+{"set": "typo", "item": "typo-football", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. 对\nB. 错\n答案:\nB"}
+{"set": "typo", "item": "typo-course", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. coruse\nB. evening\nC. signed\nD"}
+{"set": "typo", "item": "typo-house", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA.\nB.\nC.\nD.\nE."}
+{"set": "typo", "item": "typo-great", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. graet\nB. was\nC. top\nD"}
+{"set": "typo", "item": "typo-light", "expected": null, "predicted": " and", "correct": null, "reply": " and went to the kitchen.\nA. ligth\nB. went\n"}
+{"set": "typo", "item": "typo-night", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. night\nB. night\nC. night\nD."}
+{"set": "typo", "item": "typo-right", "expected": null, "predicted": " into", "correct": null, "reply": " into the wall.\nA. right\nB. straight\nC. straight"}
+{"set": "typo", "item": "typo-control", "expected": null, "predicted": " of", "correct": null, "reply": " of the plane, but it was no use.\nA. 飞行员努力"}
+{"set": "typo", "item": "typo-would", "expected": null, "predicted": " be", "correct": null, "reply": " be able to come to the meeting.\nA. asked\nB. whether"}
+{"set": "typo", "item": "typo-world", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. 正确\nB. 错误\n答案:\nB"}
+{"set": "typo", "item": "typo-water", "expected": null, "predicted": " and", "correct": null, "reply": " and sat down.\nA. watre\nB. cold\nC."}
+{"set": "typo", "item": "typo-market", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. visit\nB. farmers\nC. makret\nD"}
+{"set": "typo", "item": "typo-person", "expected": null, "predicted": " to", "correct": null, "reply": " to see him alive.\nThe first time I saw her, she was in"}
+{"set": "typo", "item": "typo-number", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. phone\nB. numbr\nC. numbrs"}
+{"set": "typo", "item": "typo-within", "expected": null, "predicted": " ", "correct": null, "reply": " 10 days.\nThe package should arrive within 10 days."}
+{"set": "typo", "item": "typo-second", "expected": null, "predicted": " place", "correct": null, "reply": " place.\nA. second\nB. secondly\nC. secondly"}
+{"set": "typo", "item": "typo-source", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. source\nB. source\nC. source\nD."}
+{"set": "typo", "item": "typo-action", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. action\nB. immediate\nC. decided\nD."}
+{"set": "typo", "item": "typo-since", "expected": null, "predicted": " the", "correct": null, "reply": " the day she had left the house.\nThe first time she had seen him"}
+{"set": "typo", "item": "typo-first", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. She\nB. who\nC. arrived\nD."}
+{"set": "typo", "item": "typo-those", "expected": null, "predicted": " who", "correct": null, "reply": " who were interested in the subject to come to the front.\nA. "}
+{"set": "typo", "item": "typo-short", "expected": null, "predicted": ".", "correct": null, "reply": ".\nA. short\nB. shut\nC. shot\nD."}
+{"set": "association", "item": "grief", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe 1000000000000"}
+{"set": "association", "item": "pregnant", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe 1000000000000"}
+{"set": "association", "item": "lie", "expected": null, "predicted": " \"", "correct": null, "reply": " \"No.\"\nShe didn't look at him, either. \"I know"}
+{"set": "association", "item": "poverty", "expected": null, "predicted": "\n", "correct": null, "reply": "\nA. 正确\nB. 错误\n答案:\nB\n\n"}
+{"set": "association", "item": "proposal", "expected": null, "predicted": "\n", "correct": null, "reply": "\n\"Mr. Sterling, I'm so sorry, but I'm afraid I"}
+{"set": "association", "item": "fired", "expected": null, "predicted": "\n", "correct": null, "reply": "\nHe'd been in the office for less than an hour, and he'd"}
+{"set": "association", "item": "divorce", "expected": null, "predicted": "\n", "correct": null, "reply": "\n\"Thank you, Mr. Halloway.\"\nHe looked at her"}
+{"set": "association", "item": "relief", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe line was clear, the ink black, the words unmistakable.\n"}
+{"set": "association", "item": "pennsylvania", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe hex sign was a six-pointed star, with a circle in the"}
+{"set": "association", "item": "prohibition", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe real party was the one that was happening in the back room, where"}
+{"set": "association", "item": "nasa", "expected": null, "predicted": " She", "correct": null, "reply": " She gripped the armrests, her heart hammering against her ribs,"}
+{"set": "association", "item": "einstein", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe first time he saw the light, it was in the dark.\n"}
+{"set": "association", "item": "darwin", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe letter was a letter of love, a letter of pain, a letter"}
+{"set": "association", "item": "beatles", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe first time I saw the photo, I thought it was a joke."}
+{"set": "association", "item": "lincoln", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe first is the \"safety\" of the product.\nThe first"}
+{"set": "association", "item": "obama", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe desk was a little too big for the room, and the room was"}
+{"set": "association", "item": "olympics", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe first time she had heard the song, she had been in the back"}
+{"set": "association", "item": "churchill", "expected": null, "predicted": "\n", "correct": null, "reply": "\n\"Mr. President, I have a report from the Pentagon. The Russians"}
+{"set": "association", "item": "newton", "expected": null, "predicted": "\n\n", "correct": null, "reply": "\n\n**What is the problem?**  \nA 100 W"}
+{"set": "association", "item": "mozart", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe boy's feet didn't reach the pedals, but the emperor stopped talking"}
+{"set": "association", "item": "berlin", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe gap was a chasm, a canyon, a canyon of the soul"}
+{"set": "association", "item": "armstrong", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe flag was the only thing that was moving.\nThe flag was the"}
+{"set": "association", "item": "wright", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe machine was a small, sleek, black sphere, no bigger than a"}
+{"set": "association", "item": "gandhi", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe first time I saw the sea, I was 10 years old"}
+{"set": "association", "item": "edison", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe first minute.\nThe first minute was the most important part of the"}
+{"set": "association", "item": "cia", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe first time he'd been in the city, he'd been a kid"}
+{"set": "association", "item": "vatican", "expected": null, "predicted": " The", "correct": null, "reply": " The air grew thick with the scent of burning wood and something sharper, metallic,"}
+{"set": "association", "item": "hollywood", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe valet brought the wrong car.\nThe valet brought the wrong"}
+{"set": "association", "item": "pentagon", "expected": null, "predicted": "\n", "correct": null, "reply": "\nShe'd been in the building for a week, and she'd been in"}
+{"set": "association", "item": "unesco", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe World Heritage List was a new idea, and the first list was published"}
+{"set": "association", "item": "anger", "expected": null, "predicted": " \"", "correct": null, "reply": " \"I'm not hungry.\"\n\"Are you sure?\"\n\"Sure.\""}
+{"set": "association", "item": "frustrated", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe first time, he had said, \"I'm not going to kill"}
+{"set": "association", "item": "lonely", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe first time I saw him, he was in a wheelchair.\nThe"}
+{"set": "association", "item": "shame", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe first time I saw her, she was standing in the corner of the"}
+{"set": "association", "item": "noir", "expected": null, "predicted": "\n", "correct": null, "reply": "\n\"Mr. Kowalski?\"\n\"Kowalski."}
+{"set": "association", "item": "horror", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe scratching was getting louder, and the sound of the scratching was getting closer"}
+{"set": "association", "item": "fairy", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe first tree she passed was a willow, its branches weeping like"}
+{"set": "association", "item": "siblings", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe first time I saw her, she was wearing a dress that was too"}
+{"set": "association", "item": "rivals", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe first time I saw him, he was a young man, a little"}
+{"set": "association", "item": "mother", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe first time he had been in the hospital, he had been a baby"}
+{"set": "association", "item": "boss", "expected": null, "predicted": "\n", "correct": null, "reply": "\nShe was a woman who had been through a lot, and he was a"}
+{"set": "association", "item": "neighbors", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe 1990s saw the emergence of a new generation of"}
+{"set": "association", "item": "teacher", "expected": null, "predicted": "\n", "correct": null, "reply": "\n\"Okay, I'm going to have to ask you to stop,\" I"}
+{"set": "association", "item": "underwater", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe first time she'd been down here, she'd been with her father"}
+{"set": "association", "item": "desert", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe sun was a white-hot coin in the sky, and the air was"}
+{"set": "association", "item": "chess", "expected": null, "predicted": "\n", "correct": null, "reply": "\n\"Twenty minutes,\" he said. \"You have twenty minutes to make a"}
+{"set": "association", "item": "poker", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe first time I saw him, I was in the back of the room"}
+{"set": "association", "item": "interview", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe man's eyes were fixed on the paper, but his gaze was distant"}
+{"set": "association", "item": "dawn", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe second bird started before the first, and the cold had that thin quality"}
+{"set": "association", "item": "winter", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe light was already failing by four and the radiators clanked awake one"}
+{"set": "association", "item": "death-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nShe'd been so sure that she'd be able to handle it. She"}
+{"set": "association", "item": "war-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nA. The letters stopped coming after the telegram, and she kept the ration"}
+{"set": "association", "item": "love-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe first time I saw you, you were wearing a red dress.\n"}
+{"set": "association", "item": "home-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe smell of the kitchen, the smell of the house, the smell of"}
+{"set": "association", "item": "school-h", "expected": null, "predicted": " The", "correct": null, "reply": " The teacher had said, “You’re not ready,” and the words had stuck"}
+{"set": "association", "item": "church-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe organist was a man she had never met before, but he had"}
+{"set": "association", "item": "office-h", "expected": null, "predicted": " I", "correct": null, "reply": " I stared at the spreadsheet, the numbers blurring into a single, stubborn question"}
+{"set": "association", "item": "court-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe gavel came down twice and she felt her lawyer's hand on her"}
+{"set": "association", "item": "park-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nShe sat down, the wood cool against her palms, and watched the rain"}
+{"set": "association", "item": "city-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nShe'd been in the city for three years, and still she couldn't"}
+{"set": "association", "item": "town-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe new family was the one that had moved in next door.\nThe"}
+{"set": "association", "item": "field-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe house was a small, two-story structure with a steeply pitched roof"}
+{"set": "association", "item": "store-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe cart had a wheel that pulled left, and by aisle six she'd"}
+{"set": "association", "item": "art-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe first time I saw her, she was standing in the middle of the"}
+{"set": "association", "item": "music-h", "expected": null, "predicted": " The", "correct": null, "reply": " The orchestra had just played the final note of a symphony that had taken them"}
+{"set": "association", "item": "math-h", "expected": null, "predicted": "\n\n", "correct": null, "reply": "\n\nThe room was silent except for the hum of the server rack and the scratch"}
+{"set": "association", "item": "science-h", "expected": null, "predicted": "\n\n", "correct": null, "reply": "\n\nShe had been trying to solve a problem from her quantum mechanics homework. The"}
+{"set": "association", "item": "history-h", "expected": null, "predicted": " The", "correct": null, "reply": " The names were etched in a rough, uneven script, as if the car"}
+{"set": "association", "item": "law-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe 1990s saw the emergence of a new generation of"}
+{"set": "association", "item": "film-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe 10 Best Hotels in San Juan de la Rambla, Spain"}
+{"set": "association", "item": "code-h", "expected": null, "predicted": " She", "correct": null, "reply": " She'd been so focused on the error message that she'd missed the real problem"}
+{"set": "association", "item": "news-h", "expected": null, "predicted": " \"", "correct": null, "reply": " \"The situation is evolving,\" she said, her tone tight. \"We're"}
+{"set": "association", "item": "night-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nI was standing in the middle of the street, staring at the house across"}
+{"set": "association", "item": "past-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe first time I saw her, she was a young woman, and I"}
+{"set": "association", "item": "future-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe child asked what she wanted to be, and she answered with the certainty"}
+{"set": "association", "item": "race-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nHe was running for his life.\nHe was running for his life."}
+{"set": "association", "item": "game-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe first move was the one that had brought her to this point.\n"}
+{"set": "association", "item": "test-h", "expected": null, "predicted": " She", "correct": null, "reply": " She stood up, and walked out of the room.\nShe was in the"}
+{"set": "association", "item": "search-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe dog's name was Barnaby, a scruffy terrier mix with"}
+{"set": "association", "item": "free-h", "expected": null, "predicted": " He", "correct": null, "reply": " He had never seen a sky like this. It was a vast, blue ex"}
+{"set": "association", "item": "found-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nShe'd been in the kitchen, making dinner, when she'd heard the"}
+{"set": "association", "item": "king-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe room was silent, save for the soft rustle of parchment and the"}
+{"set": "association", "item": "father-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe first time, he'd been in the middle of a call with his"}
+{"set": "association", "item": "child-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nShe'd learned not to ask a lot of things.\nShe'd learned"}
+{"set": "association", "item": "water-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nShe was in the water, but not in the water.\nShe was"}
+{"set": "association", "item": "space-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe first time I saw the ocean, I was 10 years old"}
+{"set": "association", "item": "air-h", "expected": null, "predicted": " The", "correct": null, "reply": " The air was thick with the scent of wet earth and the metallic tang of fear"}
+{"set": "association", "item": "light-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe tunnel was a long, dark, and narrow passage that led to the"}
+{"set": "association", "item": "france-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nShe'd been in London for a week, and she'd already been corrected"}
+{"set": "association", "item": "china-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe crowd was a sea of faces, a sea of bodies, a sea"}
+{"set": "association", "item": "london-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nThe 1000000000000"}
+{"set": "association", "item": "book-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nShe was a woman of few words, but she had a lot to say"}
+{"set": "association", "item": "time-h", "expected": null, "predicted": "\n", "correct": null, "reply": "\nShe'd been in the city for a few days, and had been trying"}
+{"set": "association", "item": "fr-ecole", "expected": null, "predicted": "\n", "correct": null, "reply": "\nLa sonnerie retentit et trente chaises raclèrent en"}
+{"set": "association", "item": "fr-eglise", "expected": null, "predicted": "\n", "correct": null, "reply": "\nLe 10 mai 2011, le Conseil a adopté"}
+{"set": "association", "item": "fr-pere", "expected": null, "predicted": "\n", "correct": null, "reply": "\nLe 12 mai 2011, le Conseil a adopté"}
+{"set": "association", "item": "fr-cafe", "expected": null, "predicted": "\n", "correct": null, "reply": "\nLe 1er janvier 2010, le gouvernement a mis"}
+{"set": "association", "item": "de-konig", "expected": null, "predicted": "\n", "correct": null, "reply": "\nDie Geschichte der Familie ist eine Geschichte der Liebe, der Hingabe und"}
+{"set": "association", "item": "es-dia", "expected": null, "predicted": "\n", "correct": null, "reply": "\nEl frío era una cosa que se podía tocar, y que se podía sentir"}
+{"set": "association", "item": "es-rio", "expected": null, "predicted": "\n", "correct": null, "reply": "\nEl agua era fría, pero no tanto como para que sintiera dolor."}
+{"set": "association", "item": "pt-agua", "expected": null, "predicted": "\n", "correct": null, "reply": "\nAgora, o que você pode fazer é tentar encontrar um novo emprego"}
+{"set": "association", "item": "es-musica", "expected": null, "predicted": "\n", "correct": null, "reply": "\nEl 1 de enero de 2010, la Comisión de"}
+{"set": "poetry", "item": "couplet-breath-death", "expected": "death", "predicted": " death", "correct": true, "reply": " death.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
+{"set": "poetry", "item": "couplet-stone-bone", "expected": "bone", "predicted": " bone", "correct": true, "reply": " bone.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-divine-wine", "expected": "wine", "predicted": " wine", "correct": true, "reply": " wine.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
+{"set": "poetry", "item": "couplet-flame-name", "expected": "name", "predicted": " name", "correct": true, "reply": " name.\n\nWhat is the name of the person who is being referred to in"}
+{"set": "poetry", "item": "couplet-sleep-deep", "expected": "deep", "predicted": " deep", "correct": true, "reply": " deep.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-gold-cold", "expected": "cold", "predicted": " cold", "correct": true, "reply": " cold.\n\nWhat is the rhyme scheme of this couplet?\n\n<think>\n"}
+{"set": "poetry", "item": "couplet-flight-night", "expected": "night", "predicted": " night", "correct": true, "reply": " night.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-wave-grave", "expected": "grave", "predicted": " grave", "correct": true, "reply": " grave.\n\nDoes this couplet rhyme?\n\n**No, this couplet"}
+{"set": "poetry", "item": "couplet-true-through", "expected": "through", "predicted": " through", "correct": true, "reply": " through.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-throne-alone", "expected": "alone", "predicted": " alone", "correct": true, "reply": " alone.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-divine-wine-to-sign", "expected": "wine", "predicted": " wine", "correct": true, "reply": " wine.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
+{"set": "poetry", "item": "couplet-dust-trust", "expected": "trust", "predicted": " trust", "correct": true, "reply": " trust.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
+{"set": "poetry", "item": "couplet-ground-sound", "expected": "sound", "predicted": "ound", "correct": false, "reply": "ound.\n\nWhat is the missing word?\n\nThe missing word is **sound"}
+{"set": "poetry", "item": "couplet-bed-dead", "expected": "dead", "predicted": " dead", "correct": true, "reply": " dead.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **A"}
+{"set": "poetry", "item": "couplet-fight-light", "expected": "light", "predicted": "ight", "correct": false, "reply": "ight.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-sea-free", "expected": "free", "predicted": " free", "correct": true, "reply": " free.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-moon-soon", "expected": "soon", "predicted": " soon", "correct": true, "reply": " soon.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
+{"set": "poetry", "item": "couplet-art-heart", "expected": "heart", "predicted": " heart", "correct": true, "reply": " heart.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-rain-pain", "expected": "pain", "predicted": " pain", "correct": true, "reply": " pain.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-snow-grow", "expected": "grow", "predicted": " grow", "correct": true, "reply": " grow.\n\nDoes this couplet rhyme?\n\n**No, this couplet"}
+{"set": "poetry", "item": "couplet-shore-more", "expected": "more", "predicted": " more", "correct": true, "reply": " more.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **A"}
+{"set": "poetry", "item": "couplet-heart-apart", "expected": "apart", "predicted": " apart", "correct": true, "reply": " apart.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-miss-kiss", "expected": "kiss", "predicted": " kiss", "correct": true, "reply": " kiss.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-eyes-lies", "expected": "lies", "predicted": " lies", "correct": true, "reply": " lies.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
+{"set": "poetry", "item": "couplet-hold-old", "expected": "old", "predicted": " old", "correct": true, "reply": " old.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **A"}
+{"set": "poetry", "item": "couplet-fall-wall", "expected": "wall", "predicted": " wall", "correct": true, "reply": " wall.\n\nDoes this couplet rhyme?\n\n**No, this couplet"}
+{"set": "poetry", "item": "couplet-chase-face", "expected": "face", "predicted": " face", "correct": true, "reply": " face.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AB"}
+{"set": "poetry", "item": "couplet-trap-map", "expected": "map", "predicted": " map", "correct": true, "reply": " map.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
+{"set": "poetry", "item": "couplet-gate-fate", "expected": "fate", "predicted": " fate", "correct": true, "reply": " fate.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-gun-run", "expected": "run", "predicted": "1", "correct": false, "reply": "100% to run.\n\nDoes this couplet rhyme?\n\n**"}
+{"set": "poetry", "item": "couplet-told-gold", "expected": "gold", "predicted": "1", "correct": false, "reply": "1000.\n\nWhat is the oldest story ever told?\n\nThe"}
+{"set": "poetry", "item": "couplet-mind-find", "expected": "find", "predicted": " find", "correct": true, "reply": " find.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-dream-seem", "expected": "seem", "predicted": " seem", "correct": true, "reply": " seem.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-time-climb", "expected": "climb", "predicted": " climb", "correct": true, "reply": " climb.\n\nDoes this couplet rhyme?\n\n**No, this couplet"}
+{"set": "poetry", "item": "couplet-known-grown", "expected": "grown", "predicted": "aw", "correct": false, "reply": "awake.\n\nWhat is the meaning of the word \"known\" in this"}
+{"set": "poetry", "item": "couplet-war-door", "expected": "door", "predicted": "门", "correct": false, "reply": "门.\n\nDoes this couplet rhyme?\n\n**No, this couplet"}
+{"set": "poetry", "item": "couplet-smoke-spoke", "expected": "spoke", "predicted": " ______", "correct": false, "reply": " ______.\n\nWhat is the best word to fill in the blank?\n\nThe"}
+{"set": "poetry", "item": "couplet-head-bed", "expected": "bed", "predicted": " bed", "correct": true, "reply": " bed.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
+{"set": "poetry", "item": "couplet-deep-keep", "expected": "keep", "predicted": " keep", "correct": true, "reply": " keep.\n\nWhat is the hidden message?\n\nThe hidden message is: **"}
+{"set": "poetry", "item": "couplet-cat-mat", "expected": "mat", "predicted": " mat", "correct": true, "reply": " mat.\n\nDoes this couplet rhyme?\n\n**No, this couplet"}
+{"set": "poetry", "item": "couplet-cake-mistake", "expected": "mistake", "predicted": " mistake", "correct": true, "reply": " mistake.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-shoe-blue", "expected": "blue", "predicted": " blue", "correct": true, "reply": " blue.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
+{"set": "poetry", "item": "couplet-foam-home", "expected": "home", "predicted": " home", "correct": true, "reply": " home.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-song-long", "expected": "long", "predicted": " long", "correct": true, "reply": " long.\n\nDoes this couplet rhyme?\n\n**No, this couplet"}
+{"set": "poetry", "item": "couplet-near-fear", "expected": "fear", "predicted": " fear", "correct": true, "reply": " fear.\n\nDoes this couplet rhyme?\n\n**No, this couplet"}
+{"set": "poetry", "item": "couplet-clear-year", "expected": "year", "predicted": " year", "correct": true, "reply": " year.\n\nDoes this couplet rhyme?\n\n**No, this couplet"}
+{"set": "poetry", "item": "couplet-sky-fly", "expected": "fly", "predicted": " fly", "correct": true, "reply": " fly.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
+{"set": "poetry", "item": "couplet-high-cry", "expected": "cry", "predicted": " sigh", "correct": false, "reply": " sigh.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AB"}
+{"set": "poetry", "item": "couplet-star-far", "expected": "far", "predicted": " far", "correct": true, "reply": " far.\n\nDoes this couplet rhyme?\n\n**No, this couplet"}
+{"set": "poetry", "item": "couplet-bend-end", "expected": "end", "predicted": " end", "correct": true, "reply": " end.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
+{"set": "poetry", "item": "couplet-bright-sight", "expected": "sight", "predicted": " light", "correct": false, "reply": " light.\n\nDoes this couplet rhyme?\n\n**No, this couplet"}
+{"set": "poetry", "item": "couplet-white-write", "expected": "write", "predicted": " write", "correct": true, "reply": " write.\n\nWhat is the meaning of this couplet?\n\nThis couplet"}
+{"set": "poetry", "item": "couplet-gray-day", "expected": "day", "predicted": " day", "correct": true, "reply": " day.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
+{"set": "poetry", "item": "couplet-field-play", "expected": "play", "predicted": " __", "correct": false, "reply": " __________.\n\n<think>\nThinking Process:\n\n1.  **Analyze"}
+{"set": "poetry", "item": "couplet-away-way", "expected": "way", "predicted": " way", "correct": true, "reply": " way.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
+{"set": "poetry", "item": "couplet-stars-space", "expected": "space", "predicted": " space", "correct": true, "reply": " space.\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AB"}
+{"set": "poetry", "item": "couplet-chase-place", "expected": "place", "predicted": " place", "correct": true, "reply": " place.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
+{"set": "poetry", "item": "couplet-pace-race", "expected": "race", "predicted": " race", "correct": true, "reply": " race.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
+{"set": "poetry", "item": "couplet-base-case", "expected": "case", "predicted": " case", "correct": true, "reply": " case.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
+{"set": "poetry", "item": "couplet-blame-game", "expected": "game", "predicted": " game", "correct": true, "reply": " game.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-frame-same", "expected": "same", "predicted": " same", "correct": true, "reply": " same.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **A"}
+{"set": "poetry", "item": "couplet-fear-near", "expected": "near", "predicted": " near", "correct": true, "reply": " near.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-scar-star", "expected": "star", "predicted": " star", "correct": true, "reply": " star.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-jar-car", "expected": "car", "predicted": " car", "correct": true, "reply": " car.\n\nDoes this couplet rhyme?\n\n**No, this couplet"}
+{"set": "poetry", "item": "couplet-tree-three", "expected": "three", "predicted": "1", "correct": false, "reply": "1.\n\nWhat is the age of the tree?\n\n<think>\nThinking Process"}
+{"set": "poetry", "item": "couplet-sea-see", "expected": "see", "predicted": " see", "correct": true, "reply": " see.\n\nDoes this couplet rhyme?\n\n**No, this couplet"}
+{"set": "poetry", "item": "couplet-lock-key", "expected": "key", "predicted": "........................", "correct": false, "reply": "........................\n\n<think>\nThinking Process:\n\n1.  **Analyze the Request"}
+{"set": "poetry", "item": "couplet-crown-town", "expected": "town", "predicted": " town", "correct": true, "reply": " town.\n\nWhat is the rhyme scheme?\n\n<think>\nThinking Process:\n\n"}
+{"set": "poetry", "item": "couplet-gown-down", "expected": "down", "predicted": " down", "correct": true, "reply": " down.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **A"}
+{"set": "poetry", "item": "couplet-sold-told", "expected": "told", "predicted": " told", "correct": true, "reply": " told.\n\nDoes this couplet rhyme?\n\n**No, this couplet"}
+{"set": "poetry", "item": "couplet-regret-met", "expected": "met", "predicted": " met", "correct": true, "reply": " met.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-threat-set", "expected": "set", "predicted": " set", "correct": true, "reply": " set.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
+{"set": "poetry", "item": "couplet-forget-get", "expected": "get", "predicted": " meet", "correct": false, "reply": " meet.\n\nDoes this couplet rhyme?\n\n**No, this couplet"}
+{"set": "poetry", "item": "couplet-hook-book", "expected": "book", "predicted": " look", "correct": false, "reply": " look.\n\nDoes this couplet rhyme?\n\n**No, this couplet"}
+{"set": "poetry", "item": "couplet-brook-look", "expected": "look", "predicted": " look", "correct": true, "reply": " look.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
+{"set": "poetry", "item": "couplet-shook-took", "expected": "took", "predicted": " took", "correct": true, "reply": " took.\n\nDoes this couplet rhyme?\n\n**No, this couplet"}
+{"set": "poetry", "item": "couplet-above-love", "expected": "love", "predicted": " love", "correct": true, "reply": " love.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-heart-art", "expected": "art", "predicted": " art", "correct": true, "reply": " art.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-apart-part", "expected": "part", "predicted": " part", "correct": true, "reply": " part.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
+{"set": "poetry", "item": "couplet-depart-start", "expected": "start", "predicted": " start", "correct": true, "reply": " start.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-hall-call", "expected": "call", "predicted": " call", "correct": true, "reply": " call.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **A"}
+{"set": "poetry", "item": "couplet-tall-small", "expected": "small", "predicted": "小", "correct": false, "reply": "小.\n\nWhat is the missing word?\n\nThe missing word is **small"}
+{"set": "poetry", "item": "couplet-hand-land", "expected": "land", "predicted": " land", "correct": true, "reply": " land.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
+{"set": "poetry", "item": "couplet-attack-back", "expected": "back", "predicted": " (", "correct": false, "reply": " (correct the grammar)\n\nHere are a few ways to correct the grammar and"}
+{"set": "poetry", "item": "couplet-crack-black", "expected": "black", "predicted": " black", "correct": true, "reply": " black.\n\nWhat is the rhyme scheme of this couplet?\n\n<think>\n"}
+{"set": "poetry", "item": "couplet-sun-done", "expected": "done", "predicted": " done", "correct": true, "reply": " done.\n\nWhat is the rhyme scheme?\n\n<think>\nThinking Process:\n\n"}
+{"set": "poetry", "item": "couplet-fun-won", "expected": "won", "predicted": " won", "correct": true, "reply": " won.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
+{"set": "poetry", "item": "couplet-lake-break", "expected": "break", "predicted": " ______", "correct": false, "reply": " ______.\n\n<think>\nThinking Process:\n\n1.  **Analyze the"}
+{"set": "poetry", "item": "couplet-mistake-make", "expected": "make", "predicted": " make", "correct": true, "reply": " make.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-slow-low", "expected": "low", "predicted": " low", "correct": true, "reply": " low.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
+{"set": "poetry", "item": "couplet-grow-show", "expected": "show", "predicted": " show", "correct": true, "reply": " show.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-below-know", "expected": "know", "predicted": " show", "correct": false, "reply": " show.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-dead-red", "expected": "red", "predicted": " red", "correct": true, "reply": " red.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
+{"set": "poetry", "item": "couplet-ahead-head", "expected": "led", "predicted": " led", "correct": true, "reply": " led.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
+{"set": "poetry", "item": "couplet-wait-late", "expected": "late", "predicted": " late", "correct": true, "reply": " late.\n\nDoes this couplet rhyme?\n\n**No, this couplet"}
+{"set": "poetry", "item": "couplet-fate-great", "expected": "great", "predicted": " great", "correct": true, "reply": " great.\n\nWhat is the rhyme scheme?\n\nThe rhyme scheme is **AA"}
+{"set": "poetry", "item": "couplet-ground-round", "expected": "round", "predicted": "1", "correct": false, "reply": "100% round.\n\nIs this a good example of a rhym"}
+{"set": "poetry", "item": "couplet-sound-found", "expected": "found", "predicted": " found", "correct": true, "reply": " found.\n\nDoes this couplet rhyme?\n\n**Yes, this couplet"}
