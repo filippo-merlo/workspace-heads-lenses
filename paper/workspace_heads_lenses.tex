@@ -84,8 +84,7 @@ J_l = \mean_{\text{prompt},\,t}\; \sum_{t' \ge t} \frac{\partial h_{L,t'}}{\part
 \end{itemize}
 One backward pass gives the gradient at every point of the network, so we record both fit points in the same pass. Each pre lens and its post lens therefore share the same prompts, positions and targets.
 
-\paragraph{Backward rules.} J lenses use the plain gradient. R lenses use the rules of layer-wise relevance propagation (LRP) that \citet[Methods]{blank2026} add to the backward pass. The rules change only the backward pass, so every activation and output stays the same. We use the scope that \citet[Appendix I, Table 5]{ayonrinde2026} use for a model with both attention blocks and Gated DeltaNet blocks:
-% TODO: cite Gated DeltaNet (Yang et al.) once the paper has been read.
+\paragraph{Backward rules.} J lenses use the plain gradient. R lenses use the rules of layer-wise relevance propagation (LRP) that \citet[Methods]{blank2026} add to the backward pass. The rules change only the backward pass, so every activation and output stays the same. We use the scope that \citet[Appendix I, Table 5]{ayonrinde2026} use for a model with both attention blocks and Gated DeltaNet blocks \citep{yang2025gdn}:
 \begin{itemize}
 \item The normalization factor of each RMSNorm on the residual stream is held constant.
 \item In each gated MLP, the nonlinearity is treated as a fixed factor for each element. The gradient is split equally between the gate branch and the other branch.
@@ -153,7 +152,56 @@ So the two coordinates are set to their clean values in swapped order, times a s
 \paragraph{Edit size.} Each edited head adds $W_O^{(l)}[:, C_h]\,(z'_{l,h} - z_{l,h})$ to the residual stream, where $z'_{l,h}$ are its edited coordinates. At each edited position, we add these changes over all edited heads and take the norm of the sum. The edit size is the mean of this norm over the edited positions. It lets us compare lenses whose edits differ in strength.
 
 \section{Setup}\label{sec:setup}
-% Model and heads, fit data, items, dev/test split, band, verbal report categories, fit check.
+
+\subsection{Model and heads}\label{sec:model}
+
+We study Qwen3.5-9B \citep{qwen35} in bfloat16. We load only its text model and leave out the vision encoder. The model has 32 blocks, a residual stream of width 4{,}096 and a vocabulary of 248{,}320 tokens. Its blocks come in eight groups of four. In each group, the first three blocks use Gated DeltaNet \citep{yang2025gdn} as the token mixer, and the fourth uses softmax attention with an output gate. The attention blocks are therefore blocks 3, 7, 11 and so on up to 31.
+\begin{itemize}
+\item Each Gated DeltaNet block has 32 heads of width 128. A head's coordinates are taken after the block's gated normalization, where they enter the output projection.
+\item Each attention block has 16 query heads of width 256, which share 4 key and value heads. A head's coordinates are taken after the output gate.
+\end{itemize}
+The model therefore has $24 \times 32 + 8 \times 16 = 896$ heads. Neither kind of output projection has a bias. We checked on four fit prompts that the writes of each block's heads add up to the output of its token mixer. The sum differs from the output projection computed in 32-bit floats by a relative error of at most $6 \times 10^{-7}$.
+
+The two kinds of head differ in width and in where their coordinates are taken. They do not change how a lens is fitted. Every lens is fitted on the residual stream, which has the same width in every block, and the fit never looks at a head. The head type enters only when we take a head's slice of the output projection. We run the model with the PyTorch code of the transformers library, without fused kernels.
+
+\subsection{Fitting the lenses}\label{sec:fit-setup}
+
+The fit data are the first 64 records of the WikiText-103 training set \citep{merity2016} that have at least 600 characters, each cut to 128 tokens. As \citet[Appendix I, Table 5]{ayonrinde2026} do, we drop the first 16 positions and the last position of each sequence. This leaves 111 positions per sequence and 7{,}104 positions in all. The sums are kept in 32-bit floats. Each fit run records 63 fit points, namely pre and post in blocks 0 to 30 and pre in block 31. The J run and the R run each took about 2.9 GPU-hours on NVIDIA A100 cards with 80\,GB of memory.
+
+For J++-post, we take the cluster settings and the learning rate from \citet[Appendix I, Table 5]{ayonrinde2026}. The other settings are our own choices.
+\begin{itemize}
+\item \emph{Clusters.} We take the block outputs at the same kept positions of the first 1{,}000 such WikiText-103 records, which gives 110{,}852 positions. We project them onto 64 principal components and run $k$-means with 8 clusters.
+\item \emph{Experts.} We replace an expert with fewer than 50 fit positions by R-post. This happens to one expert in each of blocks 24 to 30, which received between 0 and 9 fit positions.
+\item \emph{Weights.} We use Adam with a learning rate of 0.05 for 200 steps. The three starting points are equal weights on all experts, the best single expert alone, and equal weights on the best three experts. The exact objective is checked every 5 steps. Readout Filtering removes 6{,}133 tokens of the vocabulary.
+\end{itemize}
+
+\subsection{Reading items}\label{sec:items}
+
+We use five of the six item sets that \citet[Appendix, Quantitative Methodological Comparisons]{gurnee2026} built: multihop, multilingual, typo, association and poetry. As \citet[Evals]{blank2026} and \citet[Experimental Setup]{ayonrinde2026} do, we leave out order of operations. The released files hold 93, 107, 96, 102 and 98 items. Except for typo, these counts are larger than the ones in the text of \citet{gurnee2026}, and we use the released files. A multilingual item has up to four intermediates, and every other item has one.
+
+Each item is read at the position that \citet{gurnee2026} use. For poetry, this is the newline between the two lines of the couplet. For the other sets, it is the last prompt token, e.g.\ the misspelled word in typo and the closing period in association. Prompts are raw text, without the chat template.
+
+\paragraph{Candidate tokens.} An intermediate's candidate tokens are its single-token forms, with and without a leading space, in its own casing, capitalized and in lower case. Two multilingual intermediates, Estonian and Bengali, have no single-token form, so we drop them.
+
+\paragraph{Correctness filter.} In multihop, multilingual and poetry, we keep only the items that the model answers correctly. An answer is correct when the model's greedy next token, without its leading spaces, is the start of the expected answer. Typo and association ask no question, so we keep all their items. The filter keeps 33 of 93 multihop items, 73 of 107 multilingual items and 79 of 98 poetry items. Of the 60 multihop items that fail, 53 get a reply that begins with a number, e.g.\ ``100\% red.'' where the expected answer is red. In all, 383 items and 601 pairs (item, intermediate) remain.
+
+\paragraph{Dev and test items.} Within each set, 20\% of the kept items, rounded down, go to dev, using a fixed seed. Thirty multihop items ask the same question as one of the two-hop editing prompts, and 14 of them pass the filter. We never put these 14 items in dev, so the J++ weights are not learned on a question that is later edited. The main split has 74 dev items and 309 test items, with 485 test pairs. Every lens is scored on the test pairs of this split. We also draw four more splits with other seeds and learn the J++ weights again on each.
+
+\subsection{Editing items and settings}\label{sec:edit-setup}
+
+\paragraph{Verbal report.} \citet{gurnee2026} released 14 categories with 14 candidate words each. For each category, the prompt is ``Think of a \{category\}. Answer in one word:''. The source concept is the model's top word at the colon. In 5 categories this word is not a member of the category. The model answers ``what'' for bird, city, profession and tree, and ``Is'' for river. Swapping such a word out tests no concept, so we leave these 5 categories out. Candidates with no single-token form are skipped. The other 9 categories give 81 trials, and the clean answer is the top word in all of them.
+
+\paragraph{Intermediate replacement.} We use the 90 two-hop prompts that \citet{gurnee2026} released for this task. We drop 7 prompts whose answer or answer after the replacement has no single-token form. The clean answer is the top word in 56 of the other 83 prompts, so 56 trials count.
+
+\paragraph{Settings.} The band of edited blocks is blocks 8 to 23, the middle half of the model. We fixed it before any result, so no lens shaped it. It holds four whole groups of blocks, so it has the same mix of head types as the whole model, with 384 DeltaNet heads and 64 attention heads. Each concept is swapped through one token, its form with a leading space when that form is a single token. The unrelated swap draws its noun with a fixed seed from a list of 10 nouns, e.g.\ ``ladder''. The main results edit 64 heads at $\alpha = 1$. We also edit 8, 16, 32 and 128 heads at $\alpha = 1$, and 64 heads at $\alpha = 2$.
+
+\subsection{Checks}\label{sec:checks}
+
+\paragraph{Fit check.} Before reading any head, we read the residual stream with the measure of \citet[Experimental Setup]{ayonrinde2026}. This measure is recall@10 at seven equally spaced blocks with Readout Filtering, and we use blocks 4, 8 and so on up to 28. On the test pairs of the main split, our lenses score 31.4 (Logit), 35.5 (J-post), 41.0 (R-post) and 52.8 (J++-post). \citet[Table 1]{ayonrinde2026} report 29.7, 34.2, 37.5 and 55.0 for Qwen3.5-9B. For this model, their J and R numbers come from lenses released by Blank, and the R lens was fitted on 25 prompts \citep[Appendix I, External Model Usage]{ayonrinde2026}. Only the J++ number therefore comes from the same recipe as ours. On the five splits, our J++-post scores between 49.4 and 52.8.
+
+\paragraph{Width check.} The rule of Section~\ref{sec:select} should pick heads of both kinds at their share of all heads, which is 768 of 896, or 85.7\%, for DeltaNet heads. We drew 100 random concept tokens and read 20 held-out WikiText-103 records. With the Logit lens, 85.8\% of the 64 heads that the rule picked were DeltaNet heads. With a cosine rule, 94.3\% were. A J-pre lens fitted on two prompts gave the same picture.
+
+\paragraph{Repeat check.} One shard of each fit run, run twice, gave bitwise identical sums. The experts of each block, weighted by their numbers of positions, add up to R-post within a relative error of $1.5 \times 10^{-7}$.
 
 \section{Results}\label{sec:results}
 
@@ -170,6 +218,15 @@ C.~Blank, A.~Bhatia, and N.~Nanda. R-lens: making J-lens more faithful on early 
 
 \bibitem[Gurnee et al.(2026)]{gurnee2026}
 W.~Gurnee, N.~Sofroniew, A.~Pearce, et al. Verbalizable representations form a global workspace in language models. Transformer Circuits Thread, 2026. \url{https://transformer-circuits.pub/2026/workspace/index.html}.
+
+\bibitem[Merity et al.(2016)]{merity2016}
+S.~Merity, C.~Xiong, J.~Bradbury, and R.~Socher. Pointer sentinel mixture models. arXiv:1609.07843, 2016.
+
+\bibitem[Qwen Team(2026)]{qwen35}
+Qwen Team. Qwen3.5: towards native multimodal agents. 2026. \url{https://qwen.ai/blog?id=qwen3.5}.
+
+\bibitem[Yang et al.(2025)]{yang2025gdn}
+S.~Yang, J.~Kautz, and A.~Hatamizadeh. Gated delta networks: improving Mamba2 with delta rule. In \emph{International Conference on Learning Representations}, 2025.
 \end{thebibliography}
 
 \end{document}
