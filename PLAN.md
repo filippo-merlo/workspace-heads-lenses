@@ -1,6 +1,6 @@
 # workspace-heads-lenses: executable plan
 
-Status: plan agreed on 2026-12-07. Nothing has been built or run. Stage 0 ends with a design document that the user must approve before any GPU job starts.
+Status: plan agreed on 2026-12-07. Stages 0 to 4 were run on 2026-12-07. The paper draft (Stage 5) was finished on 2026-12-08, in `paper/workspace_heads_lenses.tex`.
 
 ## 1. Goal
 
