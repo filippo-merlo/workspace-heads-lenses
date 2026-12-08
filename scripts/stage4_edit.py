@@ -25,7 +25,13 @@ Each lens is run at ``alpha = 1`` with every head count in ``editing.head_counts
 and at ``alpha = 2`` with ``editing.n_heads`` heads. Every trial is written to
 ``results/stage4/edit_{lens}.jsonl``.
 
-Usage: python scripts/stage4_edit.py --device cuda:0 --lenses logit j_pre
+With ``--rank-cutoffs``, the heads are instead every band head whose readout ranks the
+source concept at or above each cutoff in ``editing.rank_cutoffs`` (no cap, so the
+number of heads differs by trial and lens; it can be zero, and then the model runs
+unedited). Each cutoff is run at every strength in ``editing.rank_cutoff_alphas``.
+Trials go to ``results/stage4_rank/edit_{lens}.jsonl`` with a ``rank_cutoff`` field.
+
+Usage: python scripts/stage4_edit.py --device cuda:0 --lenses logit j_pre [--rank-cutoffs]
 """
 
 from __future__ import annotations
@@ -44,7 +50,7 @@ from whlens.heads import final_norm_gain, head_geometry, head_writes
 from whlens.items import ITEMS_DIR, candidate_ids, load_two_hop
 from whlens.lenses import LENS_NAMES, LensSums, lens_set
 from whlens.model import load_model
-from whlens.select import concept_ranks, concept_zscores, top_heads
+from whlens.select import concept_ranks, concept_zscores, heads_within_rank, top_heads
 
 logger = logging.getLogger("stage4_edit")
 
@@ -87,12 +93,14 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--device", required=True)
     parser.add_argument("--lenses", nargs="+", choices=LENS_NAMES, required=True)
+    parser.add_argument("--rank-cutoffs", action="store_true",
+                        help="choose heads by rank cutoff (editing.rank_cutoffs) instead of a fixed count")
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(name)s %(message)s")
     config = load_config()
     edit_config = config["editing"]
     device = torch.device(args.device)
-    results = REPO_ROOT / "results" / "stage4"
+    results = REPO_ROOT / "results" / ("stage4_rank" if args.rank_cutoffs else "stage4")
     results.mkdir(parents=True, exist_ok=True)
 
     model = load_model(config["model"], args.device)
@@ -104,8 +112,12 @@ def main() -> None:
     formatting_mask[formatting_ids(tokenizer, vocab)] = True
     band = list(range(edit_config["band_first"], edit_config["band_last"] + 1))
     band_sites = [(b, h) for b in band for h in range(head_geometry(model, b)[0])]
-    settings = [(1.0, n) for n in edit_config["head_counts_curve"]] + [(2.0, edit_config["n_heads"])]
-    max_heads = max(n for _, n in settings)
+    # Each setting is (alpha, head count) or, with --rank-cutoffs, (alpha, rank cutoff).
+    if args.rank_cutoffs:
+        settings = [(a, k) for a in edit_config["rank_cutoff_alphas"] for k in edit_config["rank_cutoffs"]]
+    else:
+        settings = [(1.0, n) for n in edit_config["head_counts_curve"]] + [(2.0, edit_config["n_heads"])]
+    max_heads = len(band_sites) if args.rank_cutoffs else max(n for _, n in settings)
 
     seed = config["items"]["split_seeds"][0]
     weights = json.loads((REPO_ROOT / "results" / "stage3" / f"jpp_weights_seed{seed}.json").read_text())
@@ -128,8 +140,10 @@ def main() -> None:
     logger.info("%d trials", len(trials))
 
     for lens_name, lens in lenses.items():
-        out = open(results / f"edit_{lens_name}.jsonl", "w")
+        out = open(results / f"edit_{lens_name}.jsonl", "w", buffering=1)  # line-buffered: records reach disk as they are written
         selections: dict[tuple[str, str], list[int]] = {}
+        selection_ranks: dict[tuple[str, str], torch.Tensor] = {}
+        setting_key = "rank_cutoff" if args.rank_cutoffs else "n_heads"
         for index, trial in enumerate(trials):
             record = {"lens": lens_name, **{k: v for k, v in trial.items() if k != "prompt"}}
             c = clean[trial["prompt"]]
@@ -138,7 +152,7 @@ def main() -> None:
             source_token, target_token = swap_token(tokenizer, trial["source"]), swap_token(tokenizer, trial["target"])
             if not success_ids or not baseline_ids or source_token is None or target_token is None:
                 for alpha, n in settings:
-                    out.write(json.dumps(record | {"alpha": alpha, "n_heads": n, "dropped": True}) + "\n")
+                    out.write(json.dumps(record | {"alpha": alpha, setting_key: n, "dropped": True}) + "\n")
                 continue
             clean_baseline_rank = word_rank(c["logits"], formatting_mask, baseline_ids)
             clean_success_rank = word_rank(c["logits"], formatting_mask, success_ids)
@@ -153,9 +167,17 @@ def main() -> None:
                     ranks.append(concept_ranks(scores, selection_ids))
                     zs.append(concept_zscores(scores, selection_ids))
                 selections[key] = top_heads(torch.cat(ranks).cpu(), torch.cat(zs).cpu(), max_heads).tolist()
+                selection_ranks[key] = torch.cat(ranks).cpu()
             chosen = selections[key]
             positions = torch.arange(1, c["ids"].shape[1])
-            for alpha, n in settings:
+            for alpha, setting in settings:
+                if args.rank_cutoffs:
+                    within = heads_within_rank(selection_ranks[key], torch.zeros(len(band_sites)), setting)
+                    n = len(within)
+                    if set(within.tolist()) != set(chosen[:n]):
+                        raise RuntimeError("rank-cutoff heads are not a prefix of the ranked heads")
+                else:
+                    n = setting
                 heads_by_block: dict[int, list[int]] = {}
                 for site in chosen[:n]:
                     b, h = band_sites[site]
@@ -176,7 +198,7 @@ def main() -> None:
                     logits = model.logits(c["ids"])[0, -1].float()
                 masked = logits.masked_fill(formatting_mask, float("-inf"))
                 record_setting = record | {
-                    "alpha": alpha, "n_heads": n, "dropped": False,
+                    "alpha": alpha, setting_key: setting, "n_heads": n, "dropped": False,
                     "eligible": clean_baseline_rank == 1,
                     "clean_baseline_word_rank": clean_baseline_rank,
                     "clean_success_word_rank": clean_success_rank,
@@ -186,6 +208,7 @@ def main() -> None:
                     "clean_top_word": tokenizer.decode([int(c["logits"].masked_fill(formatting_mask, float("-inf")).argmax())]),
                     "edit_norm": swap.mean_edit_norm(),
                     "heads": [list(band_sites[s]) for s in chosen[:n]],
+                    "head_ranks": [int(selection_ranks[key][s]) for s in chosen[:n]],
                     "skipped_heads": skipped,
                     "source_token": source_token, "target_token": target_token,
                 }

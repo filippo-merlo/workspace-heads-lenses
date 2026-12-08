@@ -5,7 +5,7 @@ from __future__ import annotations
 import torch
 
 from whlens.router import fit_block_router
-from whlens.select import concept_ranks, concept_zscores, top_heads
+from whlens.select import concept_ranks, concept_zscores, heads_within_rank, top_heads
 
 
 def test_rank_counts_strictly_higher_scores_and_takes_best_candidate():
@@ -28,6 +28,15 @@ def test_top_heads_orders_by_rank_then_zscore():
     ranks = torch.tensor([3, 1, 1, 2, 1])
     z = torch.tensor([9.0, 1.0, 5.0, 0.0, 2.0])
     assert top_heads(ranks, z, 4).tolist() == [2, 4, 1, 3]
+
+
+def test_heads_within_rank_keeps_every_head_at_or_above_the_cutoff():
+    ranks = torch.tensor([3, 1, 1, 2, 1, 7])
+    z = torch.tensor([9.0, 1.0, 5.0, 0.0, 2.0, 4.0])
+    assert heads_within_rank(ranks, z, 1).tolist() == [2, 4, 1]
+    assert heads_within_rank(ranks, z, 2).tolist() == [2, 4, 1, 3]
+    assert heads_within_rank(ranks, z, 6).tolist() == [2, 4, 1, 3, 0]
+    assert heads_within_rank(torch.tensor([4, 5]), torch.tensor([0.0, 1.0]), 3).tolist() == []
 
 
 def test_router_recovers_separated_clusters():
