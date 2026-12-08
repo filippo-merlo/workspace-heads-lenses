@@ -304,7 +304,7 @@ In editing, the Jacobian lenses choose attention heads more often than their sha
 
 \section{Conclusion}\label{sec:conclusion}
 
-We apply six lenses to the writes of single heads in Qwen3.5-9B, both to read the intermediates of a prompt and to edit the concepts that heads carry. Every Jacobian lens reads heads better than the Logit lens. Its edits also change the answer of a two-hop question at least one and a half times as often, at about the same edit size.
+We apply six lenses to the writes of single heads in Qwen3.5-9B, both to read the intermediates of a prompt and to edit the concepts that heads carry. Every Jacobian lens reads heads better than the Logit lens. Its edits also change the answer of a two-hop question at least one and a half times as often, at about the same edit size. When we choose heads by a rank cutoff instead of a fixed number, only a few heads in the band carry a given concept by our rule. Editing about 8 to 10 of them changes the answer of a two-hop question about as often as editing 64. The Logit lens finds fewer such heads than the Jacobian lenses, and this explains part of its weaker editing.
 
 The answers to our three questions are short. The point where a lens is fitted makes little difference (Q1). The LRP rules help reading a little before the MLP, and they do not help editing (Q2). The expert weights of J++ help reading in the residual stream by a large margin, but at heads they help reading only a little and do not help editing (Q3). At single heads, most of the gain comes from using a Jacobian lens at all, and the changes to how it is fitted add little to that gain.
 
