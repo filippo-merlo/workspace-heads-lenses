@@ -205,6 +205,60 @@ Each item is read at the position that \citet{gurnee2026} use. For poetry, this 
 
 \section{Results}\label{sec:results}
 
+Table~\ref{tab:main} gives the main results. Table~\ref{tab:controls} gives the editing controls, and Appendix~\ref{app:results} gives the other tables.
+
+\begin{table}[t]
+\centering\small
+\caption{Main results. Reading: pass@1 of the best of 896 heads and its chance rate, mean over the five item sets, on the 485 test pairs of the main split (\%). Editing: successes when 64 heads are edited at $\alpha = 1$, for verbal report (VR) and intermediate replacement (IR). Size: the mean edit size of Section~\ref{sec:exp-edit}.}\label{tab:main}
+\input{tables/main.tex}
+\end{table}
+
+\begin{table}[t]
+\centering\small
+\caption{Editing controls at the same heads, positions and strength as the main swap (64 heads, $\alpha = 1$). Answer swap: the answer is swapped for the target answer. Unrelated: the source concept is swapped for an unrelated noun, and success is still scored against the target answer.}\label{tab:controls}
+\input{tables/controls.tex}
+\end{table}
+
+\subsection{Reading}\label{sec:res-read}
+
+Every Jacobian lens reads heads better than the Logit lens (Table~\ref{tab:main}). The chance rate is low and about the same for every lens, so the gain does not come from more chance hits. The gain comes from multihop, multilingual and association (Table~\ref{tab:per-set}). Typo is close to its ceiling for every lens, and poetry is low for every lens.
+
+The fit point changes reading by little, and not in one direction (Q1). J-post reads better than J-pre, while R-pre reads better than R-post. Each order holds on all five splits (Table~\ref{tab:splits}). The differences are a few points. Multihop has only 28 test pairs, so one multihop pair moves the mean by 0.7 points.
+
+The LRP rules help reading a little (Q2). Before the MLP, R-pre reads better than J-pre on all five splits. At the block output, R-post and J-post are almost level.
+
+The expert weights of J++ help reading far less at heads than in the residual stream (Q3). On the residual stream, J++-post is well ahead of R-post (Section~\ref{sec:checks}). At heads, J++-post is close to R-post on the main split. It is ahead of R-post on all five splits, by a few points at most, and its score varies less from split to split than the scores of the other lenses.
+
+Figure~\ref{fig:reading} shows the best head of each block. For every lens, block 23 stands out. For every Jacobian lens, the next best blocks include blocks 19 and 27, which are also attention blocks. The Jacobian lenses gain most over the Logit lens in blocks 6 to 11 and 16 to 19. In the last blocks, all six curves come close together.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.85\linewidth]{figures/fig1_reading_by_block.pdf}
+\caption{Reading pass@1 of the best head in each block, mean over the five item sets, on the test pairs of the main split. Colour gives the backward rule and line style gives the fit point: solid lines are post lenses and dashed lines are pre lenses. The dotted line is the Logit lens.}\label{fig:reading}
+\end{figure}
+
+\subsection{Editing}\label{sec:res-edit}
+
+In intermediate replacement, every Jacobian lens flips the answer about twice as often as the Logit lens (Table~\ref{tab:main}). The edit sizes are almost the same for all six lenses, so the gap does not come from larger edits. Figure~\ref{fig:editing} shows that the gap is already present with 8 heads. Beyond 16 heads, more heads add few successes for any lens.
+
+The controls support this reading of the main swap (Table~\ref{tab:controls}). The unrelated swap rarely succeeds, so successes are not chance. The answer swap at the same heads succeeds for every lens, so these heads can change the output. It succeeds less often than the main swap, though. The heads chosen for the intermediate thus change the output more often when we swap the intermediate than when we swap the answer.
+
+The fit point and the backward rule change editing by little (Q1 and Q2). Each pre lens and its post lens differ by at most a few trials. In intermediate replacement at $\alpha = 1$, the R lenses succeed slightly less often than the J lenses. At $\alpha = 2$, the four J and R lenses succeed about equally often (Table~\ref{tab:alpha2}). The expert weights do not help editing (Q3). J++-post is level with R-post at $\alpha = 1$, and below the J and R lenses on both tasks at $\alpha = 2$, with slightly smaller edits.
+
+Verbal report almost never succeeds at $\alpha = 1$, for any lens and even with 128 heads (Figure~\ref{fig:editing}). In about half of the failed trials, the clean answer stays the top word. In most of the others, another member of the category becomes the top word instead of the target, e.g.\ China in place of France. The edit often removes the answer, then, without putting the target in its place. At $\alpha = 2$, the Jacobian lenses succeed in about a third of the trials and the Logit lens rarely does (Table~\ref{tab:alpha2}). For every lens and task, the edited model's top word varies across trials, so no lens succeeds by pushing one fixed word.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig2_editing_vs_heads.pdf}
+\caption{Editing success against the number of edited heads at $\alpha = 1$, for verbal report (left, 81 trials) and intermediate replacement (right, 56 trials). Lines as in Figure~\ref{fig:reading}.}\label{fig:editing}
+\end{figure}
+
+\subsection{Two kinds of head}\label{sec:res-types}
+
+Both kinds of head carry intermediates that the lenses can read. Read alone, the DeltaNet heads and the attention heads reach similar scores, although the attention heads are only one in seven of all heads (Table~\ref{tab:head-types}). Each subset scores well below all heads together, so the two kinds of head often find different pairs. The Logit lens is lowest on both subsets. J++-post is highest on the DeltaNet heads, and R-pre is highest on the attention heads.
+
+In editing, the Jacobian lenses choose attention heads more often than their share of the band, which is one in seven. The Logit lens chooses them only a little more often than that share. Together with Figure~\ref{fig:reading}, this suggests that single attention heads carry intermediates more often than single DeltaNet heads.
+
 \section{Limitations}\label{sec:limitations}
 
 \section{Conclusion}\label{sec:conclusion}
@@ -228,5 +282,41 @@ Qwen Team. Qwen3.5: towards native multimodal agents. 2026. \url{https://qwen.ai
 \bibitem[Yang et al.(2025)]{yang2025gdn}
 S.~Yang, J.~Kautz, and A.~Hatamizadeh. Gated delta networks: improving Mamba2 with delta rule. In \emph{International Conference on Learning Representations}, 2025.
 \end{thebibliography}
+
+\appendix
+\section{More results}\label{app:results}
+\setcounter{table}{0}
+\renewcommand{\thetable}{A\arabic{table}}
+
+\begin{table}[h]
+\centering\small
+\caption{Reading hits per item set, for the best of 896 heads, on the test pairs of the main split. The number of test pairs is given for each set.}\label{tab:per-set}
+\setlength{\tabcolsep}{4pt}
+\input{tables/per_set.tex}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\caption{Reading pass@1 (\%) on the five dev/test splits. Split 0 is the main split. J++-post uses the weights learned on the dev items of each split, and every lens is scored on the test pairs of that split.}\label{tab:splits}
+\input{tables/splits.tex}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\caption{Reading pass@1 (\%) of the best head among all heads, among the 768 DeltaNet heads only and among the 128 attention heads only, on the main split. The last column gives the share of attention heads among the heads edited in the main setting (\%). Attention heads are 64 of the 448 heads in the band.}\label{tab:head-types}
+\input{tables/head_types.tex}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\caption{Editing successes when 64 heads are edited at $\alpha = 2$, and the mean edit size.}\label{tab:alpha2}
+\input{tables/alpha2.tex}
+\end{table}
+
+\begin{table}[h]
+\centering\small
+\caption{Editing successes at $\alpha = 1$ against the number of edited heads, for verbal report (VR, of 81) and intermediate replacement (IR, of 56).}\label{tab:curve}
+\input{tables/curve.tex}
+\end{table}
 
 \end{document}

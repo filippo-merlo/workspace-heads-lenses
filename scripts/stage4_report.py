@@ -1,8 +1,9 @@
 """Stage 4 report: tables and figures from the saved records only.
 
 Reads ``results/stage4/read.json`` and ``results/stage4/edit_{lens}.jsonl`` and writes
-``results/stage4/report.json``, ``results/stage4/tables.md`` and the two figures in
-``paper/figures``. A trial counts when it was not dropped and the clean answer is the top
+``results/stage4/report.json``, ``results/stage4/tables.md``, the two figures in
+``paper/figures`` and the bodies of the paper's tables in ``paper/tables`` (one
+``tabular`` per file; captions live in the paper). A trial counts when it was not dropped and the clean answer is the top
 word; it succeeds when the success answer becomes the top word.
 
 Verbal report keeps only the categories whose clean answer (the source concept) is one of
@@ -47,6 +48,66 @@ def counts(rows, **match) -> dict:
 
 def pct(x) -> str:
     return "–" if x is None else f"{100 * x:.1f}"
+
+
+def same_n(values: list[int]) -> int:
+    """Every lens is scored on the same trials, so the counts of trials must agree."""
+    if len(set(values)) != 1:
+        raise ValueError(f"lenses were scored on different numbers of trials: {values}")
+    return values[0]
+
+
+def tabular(columns: str, header: list[str], rows: list[list[str]]) -> str:
+    lines = [f"\\begin{{tabular}}{{{columns}}}", "\\toprule", " & ".join(header) + " \\\\", "\\midrule"]
+    lines += [" & ".join(row) + " \\\\" for row in rows]
+    return "\n".join(lines + ["\\bottomrule", "\\end{tabular}"]) + "\n"
+
+
+def write_latex_tables(report: dict, config: dict, out_dir) -> None:
+    """Table bodies for the paper, from ``report`` only."""
+    out_dir.mkdir(parents=True, exist_ok=True)
+    rd, ed = report["reading"], report["editing"]
+    n_heads, curve_counts = config["editing"]["n_heads"], config["editing"]["head_counts_curve"]
+    sets = config["items"]["reading_sets"]
+    hits = lambda c: str(c["hits"])  # noqa: E731
+    n_vr = same_n([ed[lens]["verbal_report/main"]["n"] for lens in LENS_NAMES])
+    n_ir = same_n([ed[lens]["replacement/main"]["n"] for lens in LENS_NAMES])
+    tables = {
+        "main": tabular("@{}lrrrrrr@{}",
+                        ["Lens", "Pass@1 (\\%)", "Chance (\\%)", f"VR (of {n_vr})", f"IR (of {n_ir})", "Size VR", "Size IR"],
+                        [[LABELS[l], pct(rd[l]["pass1"]["macro"]), pct(rd[l]["chance"]["macro"]),
+                          hits(ed[l]["verbal_report/main"]), hits(ed[l]["replacement/main"]),
+                          f"{ed[l]['verbal_report/main']['mean_edit_norm']:.2f}", f"{ed[l]['replacement/main']['mean_edit_norm']:.2f}"]
+                         for l in LENS_NAMES]),
+        "controls": tabular("@{}lrrr@{}",
+                            ["Lens", f"IR answer swap (of {n_ir})", f"IR unrelated (of {n_ir})", f"VR unrelated (of {n_vr})"],
+                            [[LABELS[l], hits(ed[l]["replacement/answer"]), hits(ed[l]["replacement/unrelated"]),
+                              hits(ed[l]["verbal_report/unrelated"])] for l in LENS_NAMES]),
+        "alpha2": tabular("@{}lrrrr@{}",
+                          ["Lens", f"VR (of {n_vr})", f"IR (of {n_ir})", "Size VR", "Size IR"],
+                          [[LABELS[l], hits(ed[l]["verbal_report/main/alpha2"]), hits(ed[l]["replacement/main/alpha2"]),
+                            f"{ed[l]['verbal_report/main/alpha2']['mean_edit_norm']:.2f}",
+                            f"{ed[l]['replacement/main/alpha2']['mean_edit_norm']:.2f}"] for l in LENS_NAMES]),
+        "per_set": tabular("@{}l" + "r" * len(sets) + "@{}",
+                           ["Lens"] + [f"{s} (of {same_n([rd[l]['pass1'][s]['n'] for l in LENS_NAMES])})" for s in sets],
+                           [[LABELS[l]] + [str(rd[l]["pass1"][s]["hits"]) for s in sets] for l in LENS_NAMES]),
+        "head_types": tabular("@{}lrrrr@{}",
+                              ["Lens", "All heads", "DeltaNet only", "Attention only", "Attention share of edited heads"],
+                              [[LABELS[l], pct(rd[l]["pass1"]["macro"]), pct(rd[l]["deltanet_only"]["macro"]),
+                                pct(rd[l]["attention_only"]["macro"]), pct(ed[l]["share_attention_heads_edited"])]
+                               for l in LENS_NAMES]),
+        "splits": tabular("@{}l" + "r" * len(rd[LENS_NAMES[0]]["splits"]) + "@{}",
+                          ["Lens"] + [f"Split {s}" for s in rd[LENS_NAMES[0]]["splits"]],
+                          [[LABELS[l]] + [pct(v) for v in rd[l]["splits"].values()] for l in LENS_NAMES]),
+        "curve": tabular("@{}ll" + "r" * len(curve_counts) + "@{}",
+                         ["Lens", "Task"] + [str(n) for n in curve_counts],
+                         [[LABELS[l], task] + [hits(ed[l][f"{key}/curve"][n]) for n in curve_counts]
+                          for l in LENS_NAMES for key, task in (("verbal_report", "VR"), ("replacement", "IR"))]),
+    }
+    if n_heads not in curve_counts:
+        raise ValueError("the main head count must be on the curve")
+    for name, body in tables.items():
+        (out_dir / f"{name}.tex").write_text(body)
 
 
 def main() -> None:
@@ -148,6 +209,7 @@ def main() -> None:
         lines.append(f"| {LABELS[lens]} | {pct(e['share_attention_heads_edited'])} | {e['n_skipped_heads']} | "
                      f"{e['verbal_report/main']['n_distinct_top_words']} / {e['replacement/main']['n_distinct_top_words']} |")
     (results / "tables.md").write_text("\n".join(lines) + "\n")
+    write_latex_tables(report, config, REPO_ROOT / "paper" / "tables")
 
     plt.rcParams.update({"font.size": 9, "axes.spines.top": False, "axes.spines.right": False,
                          "axes.edgecolor": "#9c9c9c", "axes.labelcolor": "#3a3a3a", "xtick.color": "#5a5a5a",
