@@ -47,7 +47,7 @@ A lens fitted on the residual stream can be applied to a head's write, because t
 
 We study Qwen3.5-9B \citep{qwen35}, which has two kinds of head, Gated DeltaNet heads \citep{yang2025gdn} and attention heads. We compare six lenses in two experiments. In the first, we read every head and ask whether some head ranks the intermediate of a prompt first. In the second, we edit the heads that carry a concept and ask whether the model's answer changes as the swap predicts. One rule chooses the heads in both experiments.
 
-All five Jacobian lenses read heads better than the Logit lens. Their edits also flip the answer of a two-hop question about twice as often, at about the same edit size. The fit point changes little in either experiment. The LRP rules help reading a little, mainly before the MLP, and they do not help editing. The expert weights of J++ help reading in the residual stream by a large margin, but at heads they help reading only a little and do not help editing. In verbal report, swapping the concept that the model reports almost never works at the main strength. For single heads, then, the choice among Jacobian lenses matters much less than the choice of a Jacobian lens over the Logit lens.
+All five Jacobian lenses read heads better than the Logit lens. Their edits also flip the answer of a two-hop question at least one and a half times as often, at about the same edit size. The fit point changes little in either experiment. The LRP rules help reading a little, mainly before the MLP, and they do not help editing. The expert weights of J++ help reading in the residual stream by a large margin, but at heads they help reading only a little and do not help editing. In verbal report, swapping the concept that the model reports almost never works at the main strength. For single heads, then, the choice among Jacobian lenses matters much less than the choice of a Jacobian lens over the Logit lens.
 
 \section{Background}\label{sec:background}
 
@@ -252,7 +252,7 @@ The LRP rules help reading a little (Q2). Before the MLP, R-pre reads better tha
 
 The expert weights of J++ help reading far less at heads than in the residual stream (Q3). On the residual stream, J++-post is well ahead of R-post (Section~\ref{sec:checks}). At heads, J++-post is close to R-post on the main split. It is ahead of R-post on all five splits, by a few points at most, and its score varies less from split to split than the scores of the other lenses.
 
-Figure~\ref{fig:reading} shows the best head of each block. For every lens, block 23 stands out. For every Jacobian lens, the next best blocks include blocks 19 and 27, which are also attention blocks. The Jacobian lenses gain most over the Logit lens in blocks 6 to 11 and 16 to 19. In the last blocks, all six curves come close together.
+Figure~\ref{fig:reading} shows the best head of each block. For every lens, block 23 stands out. For every Jacobian lens, the next best blocks include blocks 19 and 27, which are also attention blocks. The Jacobian lenses gain most over the Logit lens in blocks 16 to 19. They also gain in blocks 6 to 11, where the Logit lens finds almost no intermediates. In the last blocks, all six curves come close together.
 
 \begin{figure}[t]
 \centering
@@ -262,13 +262,13 @@ Figure~\ref{fig:reading} shows the best head of each block. For every lens, bloc
 
 \subsection{Editing}\label{sec:res-edit}
 
-In intermediate replacement, every Jacobian lens flips the answer about twice as often as the Logit lens (Table~\ref{tab:main}). The edit sizes are almost the same for all six lenses, so the gap does not come from larger edits. Figure~\ref{fig:editing} shows that the gap is already present with 8 heads. Beyond 16 heads, more heads add few successes for any lens.
+In intermediate replacement, every Jacobian lens flips the answer at least one and a half times as often as the Logit lens (Table~\ref{tab:main}). The edit sizes are almost the same for all six lenses, so the gap does not come from larger edits. Figure~\ref{fig:editing} shows that the gap is already present with 8 heads. Beyond 16 heads, more heads add few successes for any lens.
 
 The controls support this reading of the main swap (Table~\ref{tab:controls}). The unrelated swap rarely succeeds, so successes are not chance. The answer swap at the same heads succeeds for every lens, so these heads can change the output. It succeeds less often than the main swap, though. The heads chosen for the intermediate thus change the output more often when we swap the intermediate than when we swap the answer.
 
 The fit point and the backward rule change editing by little (Q1 and Q2). Each pre lens and its post lens differ by at most a few trials. In intermediate replacement at $\alpha = 1$, the R lenses succeed slightly less often than the J lenses. At $\alpha = 2$, the four J and R lenses succeed about equally often (Table~\ref{tab:alpha2}). The expert weights do not help editing (Q3). J++-post is level with R-post at $\alpha = 1$, and below the J and R lenses on both tasks at $\alpha = 2$, with slightly smaller edits.
 
-Verbal report almost never succeeds at $\alpha = 1$, for any lens and even with 128 heads (Figure~\ref{fig:editing}). In about half of the failed trials, the clean answer stays the top word. In most of the others, another member of the category becomes the top word instead of the target, e.g.\ China in place of France. The edit often removes the answer, then, without putting the target in its place. At $\alpha = 2$, the Jacobian lenses succeed in about a third of the trials and the Logit lens rarely does (Table~\ref{tab:alpha2}). For every lens and task, the edited model's top word varies across trials, so no lens succeeds by pushing one fixed word.
+With up to 64 heads, verbal report almost never succeeds at $\alpha = 1$ for any lens, and 128 heads help only a little (Figure~\ref{fig:editing}). In about half of the failed trials, the clean answer stays the top word. In most of the others, another member of the category becomes the top word instead of the target, e.g.\ China in place of France. The edit often removes the answer, then, without putting the target in its place. At $\alpha = 2$, the Jacobian lenses succeed in about a third of the trials and the Logit lens rarely does (Table~\ref{tab:alpha2}). For every lens and task, the edited model's top word varies across trials, so no lens succeeds by pushing one fixed word.
 
 \begin{figure}[t]
 \centering
@@ -294,13 +294,13 @@ In editing, the Jacobian lenses choose attention heads more often than their sha
 
 \paragraph{What reading shows.} A pair is a hit when any of 896 heads ranks the intermediate first. A hit shows that the write of some head scores the intermediate highest. It does not show that the model uses that head to reach its answer. Editing tests this only for the heads that each lens chooses, and only on the two editing tasks.
 
-\paragraph{Editing design.} Each lens chooses its own heads and edits them along its own directions. A gap in editing can therefore come from either step, and our design does not separate the two. Verbal report almost never succeeds at $\alpha = 1$, so at that strength it cannot tell the lenses apart. Our swap sets the coordinates to their swapped clean values, unlike the swap of \citet{gurnee2026}, so our success rates cannot be compared directly with theirs. The edit size counts only the direct change that the edited heads write into the residual stream. It leaves out what later blocks do with that change.
+\paragraph{Editing design.} Each lens chooses its own heads and edits them along its own directions. A gap in editing can therefore come from either step, and our design does not separate the two. With 64 heads at $\alpha = 1$, verbal report almost never succeeds, so in that setting it cannot tell the lenses apart. Our swap sets the coordinates to their swapped clean values, unlike the swap of \citet{gurnee2026}, so our success rates cannot be compared directly with theirs. The edit size counts only the direct change that the edited heads write into the residual stream. It leaves out what later blocks do with that change.
 
 \paragraph{Two kinds of head.} We ran the width check with the Logit lens and with a J-pre lens fitted on two prompts, but not with the fitted Jacobian lenses. The higher share of attention heads among the heads that the Jacobian lenses choose may therefore partly reflect a bias of these lenses toward wider heads, rather than what the heads carry.
 
 \section{Conclusion}\label{sec:conclusion}
 
-We apply six lenses to the writes of single heads in Qwen3.5-9B, both to read the intermediates of a prompt and to edit the concepts that heads carry. Every Jacobian lens reads heads better than the Logit lens. Its edits also change the answer of a two-hop question about twice as often, at about the same edit size.
+We apply six lenses to the writes of single heads in Qwen3.5-9B, both to read the intermediates of a prompt and to edit the concepts that heads carry. Every Jacobian lens reads heads better than the Logit lens. Its edits also change the answer of a two-hop question at least one and a half times as often, at about the same edit size.
 
 The answers to our three questions are short. The point where a lens is fitted makes little difference (Q1). The LRP rules help reading a little before the MLP, and they do not help editing (Q2). The expert weights of J++ help reading in the residual stream by a large margin, but at heads they help reading only a little and do not help editing (Q3). At single heads, most of the gain comes from using a Jacobian lens at all, and the changes to how it is fitted add little to that gain.
 
