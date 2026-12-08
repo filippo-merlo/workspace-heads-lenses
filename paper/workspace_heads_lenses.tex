@@ -1,0 +1,175 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[round]{natbib}
+\usepackage{microtype}
+\definecolor{linkblue}{RGB}{0,70,140}
+\usepackage[colorlinks=true,linkcolor=linkblue,citecolor=linkblue,urlcolor=linkblue]{hyperref}
+
+\newcommand{\dmodel}{d_{\text{model}}}
+\DeclareMathOperator*{\mean}{mean}
+
+\setlist{itemsep=2pt,topsep=4pt}
+
+\title{Reading and editing single heads with workspace lenses}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+% Abstract: written last (says what each experiment tests and finds, in words, no numbers).
+
+\section{Introduction}\label{sec:intro}
+% To be written after Method, Setup and Results.
+
+\section{Background}\label{sec:background}
+% J lens, R lens and J++ lens, at the level of detail of Gurnee et al.
+
+\section{Method}\label{sec:method}
+
+\subsection{The write of a head}\label{sec:write}
+
+Each block of the model adds two outputs to the residual stream. The first is the output of a token mixer, which moves information between positions. The second is the output of an MLP. The token mixer is split into heads, and each head owns a set of columns $C_h$ of the block's output projection $W_O^{(l)}$. Let $z_{l,h}$ be the coordinates that head $h$ of block $l$ passes to the output projection. The write of the head is
+\begin{equation}\label{eq:write}
+w_{l,h} = W_O^{(l)}[:, C_h]\, z_{l,h}.
+\end{equation}
+When the output projection has no bias, the writes of all heads in a block add up to the output of the token mixer. This sum enters the residual stream before the block's MLP. We read and edit heads only through their writes and their coordinates.
+
+\subsection{Six lenses}\label{sec:lenses}
+
+A lens maps a vector in the residual stream of block $l$ to a score for every token in the vocabulary. Each lens in this study is one square matrix $J_l$ per block, with the width of the residual stream. It gives the vector $x$ the scores
+\begin{equation}\label{eq:lens}
+W_U \big(g \odot J_l\, x\big),
+\end{equation}
+where $W_U$ is the unembedding and $g$ is the gain of the final normalization. The Logit lens uses the identity for $J_l$. The other five lenses are Jacobian lenses. Table~\ref{tab:lenses} lists how they differ.
+
+\begin{table}[t]
+\centering\small
+\caption{The six lenses. All Jacobian lenses are fitted on the same prompts, positions and target.}\label{tab:lenses}
+\begin{tabularx}{\linewidth}{@{}llYY@{}}
+\toprule
+Lens & Backward pass & Fit point in block $l$ & Extra step \\
+\midrule
+J-post & plain gradient & block output & none \\
+J-pre & plain gradient & after the token mixer's output is added, before the MLP & none \\
+R-post & LRP rules & block output & none \\
+R-pre & LRP rules & before the MLP & none \\
+J++-post & LRP rules & block output & expert lenses mixed with learned weights \\
+Logit & none & none & none \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Fitting.} We fit every Jacobian lens with the average Jacobian of \citet[The Jacobian Lens]{gurnee2026}, with one change. Let $h_{l,t}$ be the residual stream at the fit point of block $l$ and source position $t$. Let $h_{L,t'}$ be the output of the last block at position $t'$, before the final normalization. The lens at that fit point is
+\begin{equation}\label{eq:fit}
+J_l = \mean_{\text{prompt},\,t}\; \sum_{t' \ge t} \frac{\partial h_{L,t'}}{\partial h_{l,t}}.
+\end{equation}
+\citet{gurnee2026} average over the later positions $t'$, and we add them up instead. The sum gives each source position a weight equal to the number of positions after it, so early source positions count more than they would under the mean. Both $t$ and $t'$ run over the same positions of each fit sequence. We drop the first positions of each sequence. These positions can act as attention sinks, that is, positions that heads attend to whatever their content, and \citet[Methods]{ayonrinde2026} suggest that they may give outlier gradients. We also drop the last position of each sequence. At the last block, the block output is the target itself, so the post lens there is the identity.
+
+\paragraph{Two fit points.} A head writes into the residual stream in the middle of its block, before the MLP. Earlier workspace lenses are all fitted at the block output, after the MLP. We therefore fit each Jacobian lens at two points of every block:
+\begin{itemize}
+\item post, the block output;
+\item pre, the residual stream after the token mixer's output is added and before the MLP's normalization.
+\end{itemize}
+One backward pass gives the gradient at every point of the network, so we record both fit points in the same pass. Each pre lens and its post lens therefore share the same prompts, positions and targets.
+
+\paragraph{Backward rules.} J lenses use the plain gradient. R lenses use the rules of layer-wise relevance propagation (LRP) that \citet[Methods]{blank2026} add to the backward pass. The rules change only the backward pass, so every activation and output stays the same. We use the scope that \citet[Appendix I, Table 5]{ayonrinde2026} use for a model with both attention blocks and Gated DeltaNet blocks:
+% TODO: cite Gated DeltaNet (Yang et al.) once the paper has been read.
+\begin{itemize}
+\item The normalization factor of each RMSNorm on the residual stream is held constant.
+\item In each gated MLP, the nonlinearity is treated as a fixed factor for each element. The gradient is split equally between the gate branch and the other branch.
+\item Attention, Gated DeltaNet and all linear layers keep the plain gradient.
+\end{itemize}
+
+\paragraph{The J++ lens.} \citet[Methods, Jacobian Filtering]{ayonrinde2026} split the fit positions of each block into clusters and fit one LRP lens, called an expert, on each cluster. They then mix the experts with weights learned on labelled items. We build J++-post in three steps.
+\begin{itemize}
+\item \emph{Clusters.} For each block, we scale block-output activations to unit length, subtract their mean, and project them onto their top principal components. We then run $k$-means on the projections.
+\item \emph{Experts.} During the R run, each source position adds its gradient at the post fit point to the sum of its own cluster. Each expert is its cluster's sum divided by the cluster's number of positions. An expert fitted on too few positions is replaced by the pooled lens, R-post.
+\item \emph{Weights.} For each block, we learn one weight per expert on dev items (Section~\ref{sec:setup}). The objective is the share of pairs (item, intermediate) whose intermediate ranks in the top 10 of the residual-stream readout at that block. Shares are taken within each item set and averaged over the sets. The ranks leave out tokens with no letter or digit, which \citet{ayonrinde2026} call Readout Filtering. To make the objective smooth, we replace each hit by a sigmoid of the gap between the intermediate's best score and the tenth highest score. We run Adam from three starting points and keep the weights with the best exact objective.
+\end{itemize}
+Once the weights are fixed, J++-post is one matrix per block, like the other lenses.
+
+\subsection{Reading a head}\label{sec:read}
+
+A lens reads head $(l,h)$ by scoring its write with Equation~\eqref{eq:lens}:
+\begin{equation}\label{eq:read}
+s_{l,h} = W_U \big(g \odot J_l\, w_{l,h}\big).
+\end{equation}
+\citet{gurnee2026} also divide by the root mean square of $J_l w_{l,h}$ before the unembedding. That factor is one positive number for the whole vector, so it changes no rank, and we leave it out. A pre lens is fitted where the write enters the residual stream. A post lens is fitted after the block's MLP, so applying it to a head's write ignores what that MLP does to the write. Reading ranks every token in the vocabulary.
+
+\subsection{Choosing heads}\label{sec:select}
+
+Both experiments need a rule that says which heads carry a concept, and we use one rule for both. A concept can have several candidate tokens, e.g.\ with and without a leading space. A head carries concept $c$ when $c$ ranks high in the head's own readout $s_{l,h}$. The rank of $c$ is one plus the number of tokens whose score is strictly higher than the score of the best candidate of $c$. Ties in rank between heads are broken by the concept's score minus the mean of the head's scores, divided by their standard deviation.
+
+The rule compares each head only with itself, so it does not favour heads of one width. A cosine between a head's coordinates and a concept direction would favour narrow heads. Two random directions in $d$ dimensions have a cosine of about $1/\sqrt{d}$, so a head with fewer coordinates gets larger cosines by chance.
+
+\subsection{Experiment 1: reading}\label{sec:exp-read}
+
+Each reading item has a prompt, a readout position and one or more intermediates. An intermediate is a word that the model is expected to represent but that the prompt does not contain. For each pair (item, intermediate), we read every head at the item's readout position. The pair is a hit when at least one head ranks the intermediate first, so the score is pass@1 for the best head. We take the hit rate within each item set and average it over the sets with equal weight.
+
+With many heads, some head may rank a word first by chance. To measure this rate, we also score each pair against an intermediate drawn from another item of the same set. A draw that shares a candidate token with the item's own intermediates is drawn again.
+
+\subsection{Experiment 2: editing}\label{sec:exp-edit}
+
+\paragraph{Heads.} For each trial, we edit the $n$ heads in a fixed band of middle blocks whose readouts rank the source concept highest, by the rule of Section~\ref{sec:select}. The readout is taken at the last prompt token. Each lens chooses its own heads.
+
+\paragraph{Directions.} The direction of concept $c$ in the coordinates of head $(l,h)$ is
+\begin{equation}\label{eq:direction}
+a_{l,h,c} = W_O^{(l)}[:, C_h]^{\top} J_l^{\top} \big(g \odot W_U[c]\big),
+\end{equation}
+where $W_U[c]$ is the unembedding row of one token of $c$. It is the direction in which a change to $z_{l,h}$ raises the score of $c$ in the head's readout the most. We scale each direction to unit length, so no lens is favoured by the size of its vectors.
+
+\paragraph{Swap.} We use the coordinate swap of \citet[Technical details of J-lens use cases]{gurnee2026} in each chosen head's own coordinates. Let $V = [a_{\mathrm{src}}\; a_{\mathrm{tgt}}]$ hold the directions of the source concept and the target concept, and let $V^{+}$ be its pseudoinverse. On a clean forward pass, we record the coordinates $(k_{\mathrm{src}}, k_{\mathrm{tgt}}) = V^{+} z_{l,h}$ at every position. On the edited pass, we replace $z_{l,h}$ with
+\begin{equation}\label{eq:swap}
+z_{l,h} + V\big(k^{*} - V^{+} z_{l,h}\big), \qquad k^{*} = \alpha\,(k_{\mathrm{tgt}}, k_{\mathrm{src}}).
+\end{equation}
+So the two coordinates are set to their clean values in swapped order, times a strength $\alpha$. The part of $z_{l,h}$ outside the span of $V$ is unchanged. \citet{gurnee2026} swap the coordinates of the activation being edited. We instead set them to the swapped coordinates of the clean pass, so that edits at earlier blocks do not change the values that later heads are set to. The edit acts at every position except the first, and at all chosen heads in the same forward pass. A head is skipped when its two directions are nearly parallel ($|\cos| > 0.999$), because $V^{+}$ is then unstable.
+
+\paragraph{Success.} A trial succeeds when the target answer becomes the model's top word at the last prompt token. The top word ignores special tokens and tokens with no letter or digit. A trial counts only when the clean answer is already the top word.
+
+\paragraph{Tasks.} We use the two editing tasks of \citet{gurnee2026}.
+\begin{itemize}
+\item \emph{Verbal report.} The prompt asks the model to name one member of a category. The source concept is the model's answer. Each other member of the category that is not among the model's top 10 words is a target concept, and the target answer is that member itself.
+\item \emph{Intermediate replacement.} The prompt is a two-hop question, e.g.\ ``Fact: The language spoken in the country where the Amazon River ends is''. The source concept is the intermediate, here Brazil, and the target concept is a replacement, here Mexico. The target answer is the answer after the replacement, here Spanish.
+\end{itemize}
+
+\paragraph{Controls.} Two controls use the same heads, positions and strength as the main swap.
+\begin{itemize}
+\item \emph{Answer swap,} in intermediate replacement only. We swap the answer itself for the target answer. If this swap fails, the edit is too weak at these heads to change the output, and a failed main swap says little.
+\item \emph{Unrelated swap.} We swap the source concept for an unrelated noun and still score success against the target answer. This gives the rate of success by chance.
+\end{itemize}
+
+\paragraph{Edit size.} Each edited head adds $W_O^{(l)}[:, C_h]\,(z'_{l,h} - z_{l,h})$ to the residual stream, where $z'_{l,h}$ are its edited coordinates. At each edited position, we add these changes over all edited heads and take the norm of the sum. The edit size is the mean of this norm over the edited positions. It lets us compare lenses whose edits differ in strength.
+
+\section{Setup}\label{sec:setup}
+% Model and heads, fit data, items, dev/test split, band, verbal report categories, fit check.
+
+\section{Results}\label{sec:results}
+
+\section{Limitations}\label{sec:limitations}
+
+\section{Conclusion}\label{sec:conclusion}
+
+\begin{thebibliography}{9}
+\bibitem[Ayonrinde and Lindsey(2026)]{ayonrinde2026}
+K.~Ayonrinde and J.~Lindsey. J++ Lens: Jacobian filtering enables more faithful workspace lenses. LessWrong, 2026. \url{https://www.lesswrong.com/posts/nc9dHfcB22JdMzGbr}.
+
+\bibitem[Blank et al.(2026)]{blank2026}
+C.~Blank, A.~Bhatia, and N.~Nanda. R-lens: making J-lens more faithful on early layers. LessWrong, 2026. \url{https://www.lesswrong.com/posts/nv8oedrnLXKRzNEL9}.
+
+\bibitem[Gurnee et al.(2026)]{gurnee2026}
+W.~Gurnee, N.~Sofroniew, A.~Pearce, et al. Verbalizable representations form a global workspace in language models. Transformer Circuits Thread, 2026. \url{https://transformer-circuits.pub/2026/workspace/index.html}.
+\end{thebibliography}
+
+\end{document}
