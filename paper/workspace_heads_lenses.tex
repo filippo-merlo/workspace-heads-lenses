@@ -28,7 +28,9 @@
 \begin{document}
 \maketitle
 
-% Abstract: written last (says what each experiment tests and finds, in words, no numbers).
+\begin{abstract}
+Jacobian lenses map an activation of a language model to the tokens that the activation makes the model more likely to say. They are fitted on the residual stream at the output of a block, but a head writes into the residual stream before the block's MLP. We compare six lenses on the writes of single heads in Qwen3.5-9B. Four of them are the J lens and the R lens, each fitted at the block output and before the MLP. The other two are the J++ lens and the Logit lens, which uses no Jacobian. In the first experiment, we read every head and ask whether some head ranks the intermediate of a prompt first. In the second, we swap a concept for another in the heads that carry it and ask whether the model's answer changes as the swap predicts. Every Jacobian lens reads heads better than the Logit lens, and its edits change the answer of two-hop questions more often. Where a lens is fitted changes little. The backward rules of the R lens and the expert weights of the J++ lens help reading at heads only a little, and they do not help editing. At single heads, using a Jacobian lens matters much more than how it is fitted.
+\end{abstract}
 
 \section{Introduction}\label{sec:intro}
 
@@ -301,6 +303,30 @@ In editing, the Jacobian lenses choose attention heads more often than their sha
 We apply six lenses to the writes of single heads in Qwen3.5-9B, both to read the intermediates of a prompt and to edit the concepts that heads carry. Every Jacobian lens reads heads better than the Logit lens. Its edits also change the answer of a two-hop question about twice as often, at about the same edit size.
 
 The answers to our three questions are short. The point where a lens is fitted makes little difference (Q1). The LRP rules help reading a little before the MLP, and they do not help editing (Q2). The expert weights of J++ help reading in the residual stream by a large margin, but at heads they help reading only a little and do not help editing (Q3). At single heads, most of the gain comes from using a Jacobian lens at all, and the changes to how it is fitted add little to that gain.
+
+\section*{Data availability}
+
+The code, the configuration files and the results of this study are at \url{https://github.com/filippo-merlo/workspace-heads-lenses}. The results include the model's top word, before and after the edit, on every editing trial. The fitted lenses are too large for the repository, and the code fits them again from the configuration files. The model is \texttt{Qwen/Qwen3.5-9B} on the Hugging Face Hub, at revision \texttt{c2022362}. The fit data come from the file \nolinkurl{wikitext-103-raw-v1/train-00000-of-00002.parquet} of \texttt{Salesforce/wikitext}.
+
+The item files come unchanged from the release of \citet{gurnee2026}. We took the five reading sets and the two-hop prompts from the copy in the code of the J++ lens, at \url{https://github.com/safety-research/jpp_lens}, commit \texttt{d7efc0d}. We took the verbal report categories from \url{https://github.com/anthropics/jacobian-lens}, commit \texttt{581d398}. Table~\ref{tab:hashes} gives the SHA-256 hash of each file.
+
+\begin{table}[h]
+\centering\scriptsize
+\caption{SHA-256 hashes of the item files.}\label{tab:hashes}
+\begin{tabular}{@{}ll@{}}
+\toprule
+File & SHA-256 \\
+\midrule
+\texttt{lens-eval-association.json} & \texttt{d1a98cd4911b594282e74168091c77d849dae18ffe2acb5761074853f327d71c} \\
+\texttt{lens-eval-multihop.json} & \texttt{50b7e4c9255291c0ca2a8e94615be9f44531fa57bb1a844e4f9616056d987416} \\
+\texttt{lens-eval-multilingual.json} & \texttt{fa70b9bd89416a6d8d985a80dc628b109ae6fd3b25b9275c0fc5065d7ff4a0ef} \\
+\texttt{lens-eval-poetry.json} & \texttt{6aeb3415c5a5c3f3827c9efe63f006de02f5ef39a816bbac68e15e733aba60cc} \\
+\texttt{lens-eval-typo.json} & \texttt{9d05e16b7234a57d0773d120a4e1c4e94fd3bc2235a8125d4200a70e60ab17aa} \\
+\texttt{probe-swap.json} & \texttt{a0edd27ca23f7b4d0fbe90448c2ddcc7457a3d812121bf024ed12a032ff86796} \\
+\texttt{verbal-report.json} & \texttt{9a33b48074c4565413247bace11d37537a963774936740287f0fb7dff460652c} \\
+\bottomrule
+\end{tabular}
+\end{table}
 
 \begin{thebibliography}{9}
 \bibitem[Ayonrinde and Lindsey(2026)]{ayonrinde2026}
