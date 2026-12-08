@@ -2,7 +2,9 @@
 
 Reads ``results/stage4_rank/edit_{lens}.jsonl`` (written by
 ``scripts/stage4_edit.py --rank-cutoffs``) and writes ``results/stage4_rank/report.json``
-and ``results/stage4_rank/tables.md``.
+and ``results/stage4_rank/tables.md``, and ``results/stage4_rank/fig_rank_cutoff.{pdf,png}``:
+success against the mean number of edited heads, one point per cutoff, beside the
+fixed-count curve of the main run (``results/stage4/report.json``).
 
 Counting follows ``scripts/stage4_report.py``: a trial counts when it was not dropped and
 the clean answer is the top word; it succeeds when the success answer becomes the top
@@ -18,7 +20,11 @@ from __future__ import annotations
 import json
 import statistics
 
-from stage4_report import LABELS, TASKS, counts
+import matplotlib
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt  # noqa: E402
+from stage4_report import LABELS, STYLE, TASKS, counts  # noqa: E402
 
 from whlens.config import REPO_ROOT, load_config
 from whlens.items import ITEMS_DIR
@@ -52,7 +58,7 @@ def main() -> None:
                                   and r["variant"] == variant and r["alpha"] == alpha and r["rank_cutoff"] == k]
                         heads = [r["n_heads"] for r in chosen]
                         edited = [r["edit_norm"] for r in chosen if r["n_heads"] > 0]
-                        c |= {"median_heads": statistics.median(heads), "min_heads": min(heads),
+                        c |= {"median_heads": statistics.median(heads), "mean_heads": statistics.mean(heads), "min_heads": min(heads),
                               "max_heads": max(heads), "no_head_trials": sum(h == 0 for h in heads),
                               "mean_edit_norm_edited": sum(edited) / len(edited) if edited else None}
                         out[f"{task}/{variant}/a{alpha:g}/k{k}"] = c
@@ -80,7 +86,46 @@ def main() -> None:
                                  f"[{m['min_heads']}–{m['max_heads']}] | {m['no_head_trials']} | {size} | "
                                  + " | ".join(controls) + " |")
     (results / "tables.md").write_text("\n".join(lines) + "\n")
+    figure(report, config, results)
     print("\n".join(lines))
+
+
+def figure(report: dict, config: dict, results) -> None:
+    """Success against mean edited heads: rank cutoffs (solid) and the main run's fixed counts (faint)."""
+    main_run = json.loads((REPO_ROOT / "results" / "stage4" / "report.json").read_text())["editing"]
+    head_counts, n_main = config["editing"]["head_counts_curve"], config["editing"]["n_heads"]
+    ed, cutoffs = report["editing"], report["cutoffs"]
+    fig, axes = plt.subplots(2, 2, figsize=(7.2, 5.6), sharex=True, sharey="row")
+    for row, task in enumerate(TASKS):
+        for col, alpha in enumerate(report["alphas"]):
+            ax = axes[row, col]
+            for lens in LENS_NAMES:
+                color, style = STYLE[lens]
+                cells = [ed[lens][f"{task}/main/a{alpha:g}/k{k}"] for k in cutoffs]
+                ax.plot([c["mean_heads"] for c in cells], [100 * c["rate"] for c in cells], color=color,
+                        linestyle=style, linewidth=2, marker="o", markersize=4, label=LABELS[lens])
+                if alpha == 1:
+                    curve = main_run[lens][f"{task}/curve"]
+                    ax.plot(head_counts, [100 * curve[str(n)]["rate"] for n in head_counts], color=color,
+                            linestyle=style, linewidth=1, alpha=0.35)
+                else:
+                    ax.plot([n_main], [100 * main_run[lens][f"{task}/main/alpha2"]["rate"]], color=color,
+                            marker="s", markersize=5, alpha=0.5, linestyle="none")
+            ax.set_xscale("log", base=2)
+            ax.set_xticks([1, 4, 16, 64], ["1", "4", "16", "64"])
+            n = ed["logit"][f"{task}/main/a{alpha:g}/k{cutoffs[0]}"]["n"]
+            ax.set_title(f"{TASKS[task]}, $\\alpha = {alpha:g}$ ({n} trials)", fontsize=9)
+            ax.grid(axis="y", color="#e6e6e6", linewidth=0.8)
+        axes[row, 0].set_ylabel("Success (%)")
+    for ax in axes[1]:
+        ax.set_xlabel("Edited heads (mean per trial)")
+    axes[0, 0].legend(frameon=False, loc="upper left", fontsize=7, handlelength=3.5)
+    fig.text(0.5, 0.005, "Bold: rank cutoff k = 1, 5, 10, 50, 100, 500 (left to right). Faint lines (alpha 1) and "
+             "squares (alpha 2): fixed head counts of the main run.", ha="center", fontsize=7, color="#555555")
+    fig.tight_layout(rect=(0, 0.03, 1, 1))
+    fig.savefig(results / "fig_rank_cutoff.pdf")
+    fig.savefig(results / "fig_rank_cutoff.png", dpi=200)
+    plt.close(fig)
 
 
 if __name__ == "__main__":
