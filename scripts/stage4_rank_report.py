@@ -87,6 +87,7 @@ def main() -> None:
                                  + " | ".join(controls) + " |")
     (results / "tables.md").write_text("\n".join(lines) + "\n")
     figure(report, config, results)
+    latex_table(report)
     print("\n".join(lines))
 
 
@@ -120,12 +121,30 @@ def figure(report: dict, config: dict, results) -> None:
     for ax in axes[1]:
         ax.set_xlabel("Edited heads (mean per trial)")
     axes[0, 0].legend(frameon=False, loc="upper left", fontsize=7, handlelength=3.5)
-    fig.text(0.5, 0.005, "Bold: rank cutoff k = 1, 5, 10, 50, 100, 500 (left to right). Faint lines (alpha 1) and "
-             "squares (alpha 2): fixed head counts of the main run.", ha="center", fontsize=7, color="#555555")
-    fig.tight_layout(rect=(0, 0.03, 1, 1))
-    fig.savefig(results / "fig_rank_cutoff.pdf")
-    fig.savefig(results / "fig_rank_cutoff.png", dpi=200)
+    fig.tight_layout()
+    for path in (results / "fig_rank_cutoff", REPO_ROOT / "paper" / "figures" / "figA_rank_cutoff"):
+        fig.savefig(path.with_suffix(".pdf"))
+        fig.savefig(path.with_suffix(".png"), dpi=200)
     plt.close(fig)
+
+
+def latex_table(report: dict) -> None:
+    """Paper table body: successes and mean edited heads per cutoff (caption lives in the paper)."""
+    ed, cutoffs = report["editing"], report["cutoffs"]
+    blocks = [("replacement", 1), ("replacement", 2), ("verbal_report", 2)]
+    names = {"replacement": "Intermediate replacement", "verbal_report": "Verbal report"}
+    lines = [f"\\begin{{tabular}}{{@{{}}l{'r' * len(cutoffs)}@{{}}}}", "\\toprule",
+             "Lens & " + " & ".join(f"$k = {k}$" for k in cutoffs) + " \\\\"]
+    for task, alpha in blocks:
+        n = ed["logit"][f"{task}/main/a{alpha}/k{cutoffs[0]}"]["n"]
+        lines += ["\\midrule", f"\\multicolumn{{{len(cutoffs) + 1}}}{{@{{}}l}}{{\\emph{{{names[task]}, "
+                  f"$\\alpha = {alpha}$ (of {n})}}}} \\\\"]
+        for lens in LENS_NAMES:
+            cells = [ed[lens][f"{task}/main/a{alpha}/k{k}"] for k in cutoffs]
+            lines.append(LABELS[lens] + " & " + " & ".join(f"{c['hits']} ({c['mean_heads']:.1f})" for c in cells)
+                         + " \\\\")
+    lines += ["\\bottomrule", "\\end{tabular}"]
+    (REPO_ROOT / "paper" / "tables" / "rank_cutoff.tex").write_text("\n".join(lines) + "\n")
 
 
 if __name__ == "__main__":

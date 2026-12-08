@@ -218,6 +218,8 @@ Each item is read at the position that \citet{gurnee2026} use. For poetry, this 
 
 \paragraph{Settings.} The band of edited blocks is blocks 8 to 23, the middle half of the model. We fixed it before any result, so no lens shaped it. It holds four whole groups of blocks, so it has the same mix of head types as the whole model, with 384 DeltaNet heads and 64 attention heads. Each concept is swapped through one token, its form with a leading space when that form is a single token. The unrelated swap draws its noun with a fixed seed from a list of 10 nouns, e.g.\ ``ladder''. The main results edit 64 heads at $\alpha = 1$. We also edit 8, 16, 32 and 128 heads at $\alpha = 1$, and 64 heads at $\alpha = 2$.
 
+\paragraph{Heads by rank.} We also run a second version of the editing experiment, in which a rank cutoff chooses the heads instead of a fixed number. For a cutoff $k$, we edit every head in the band whose readout ranks the source concept at rank $k$ or better, by the rule of Section~\ref{sec:select}. We use $k = 1$, 5, 10, 50, 100 and 500, each at $\alpha = 1$ and $\alpha = 2$. The number of edited heads then differs between trials and between lenses. When no head passes the cutoff, the model runs without an edit, and the trial counts as a failure. Everything else is as in the main version.
+
 \subsection{Checks}\label{sec:checks}
 
 \paragraph{Fit check.} Before reading any head, we read the residual stream with the measure of \citet[Experimental Setup]{ayonrinde2026}. This measure is recall@10 at seven equally spaced blocks with Readout Filtering, and we use blocks 4, 8 and so on up to 28. On the test pairs of the main split, our lenses score 31.4 (Logit), 35.5 (J-post), 41.0 (R-post) and 52.8 (J++-post). \citet[Table 1]{ayonrinde2026} report 29.7, 34.2, 37.5 and 55.0 for Qwen3.5-9B. For this model, their J and R numbers come from lenses released by Blank, and the R lens was fitted on 25 prompts \citep[Appendix I, External Model Usage]{ayonrinde2026}. Only the J++ number therefore comes from the same recipe as ours. On the five splits, our J++-post scores between 49.4 and 52.8.
@@ -269,6 +271,8 @@ The controls support this reading of the main swap (Table~\ref{tab:controls}). T
 The fit point and the backward rule change editing by little (Q1 and Q2). Each pre lens and its post lens differ by at most a few trials. In intermediate replacement at $\alpha = 1$, the R lenses succeed slightly less often than the J lenses. At $\alpha = 2$, the four J and R lenses succeed about equally often (Table~\ref{tab:alpha2}). The expert weights do not help editing (Q3). J++-post is level with R-post at $\alpha = 1$, and below the J and R lenses on both tasks at $\alpha = 2$, with slightly smaller edits.
 
 With up to 64 heads, verbal report almost never succeeds at $\alpha = 1$ for any lens, and 128 heads help only a little (Figure~\ref{fig:editing}). In about half of the failed trials, the clean answer stays the top word. In most of the others, another member of the category becomes the top word instead of the target, e.g.\ China in place of France. The edit often removes the answer, then, without putting the target in its place. At $\alpha = 2$, the Jacobian lenses succeed in about a third of the trials and the Logit lens rarely does (Table~\ref{tab:alpha2}). For every lens and task, the edited model's top word varies across trials, so no lens succeeds by pushing one fixed word.
+
+Few heads pass a rank cutoff (Table~\ref{tab:rank-cutoff}). With $k = 500$, out of 248{,}320 tokens, a trial edits on average 6 to 7 heads with the Logit lens and 17 to 22 heads with the Jacobian lenses, out of the 448 heads in the band. Most of the 64 heads of the main setting therefore rank the source concept below 500. With $k = 1$, most trials have no head that passes, and no edit at $\alpha = 1$ succeeds. In intermediate replacement, success depends on how many heads we edit more than on how we choose them. At $\alpha = 1$, the results of the rank cutoffs lie on the curve of the fixed head counts (Figure~\ref{fig:rank-cutoff}). With about 8 to 10 heads, at $k = 50$ or 100, the Jacobian lenses succeed about as often as with 64 heads. The cutoffs also show part of the reason why the Logit lens edits less well. Fewer heads pass its cutoffs. With about 3 or 4 heads, it succeeds about as often as the Jacobian lenses. With about 7 heads at $\alpha = 1$, the Jacobian lenses succeed about twice as often. Verbal report needs both $\alpha = 2$ and many heads. Its success rises only beyond about 8 heads. At $k = 500$, the J and R lenses reach about half of their successes with 64 heads, and J++-post reaches about a third.
 
 \begin{figure}[t]
 \centering
@@ -352,6 +356,8 @@ S.~Yang, J.~Kautz, and A.~Hatamizadeh. Gated delta networks: improving Mamba2 wi
 \section{More results}\label{app:results}
 \setcounter{table}{0}
 \renewcommand{\thetable}{A\arabic{table}}
+\setcounter{figure}{0}
+\renewcommand{\thefigure}{A\arabic{figure}}
 
 \begin{table}[h]
 \centering\small
@@ -383,5 +389,18 @@ S.~Yang, J.~Kautz, and A.~Hatamizadeh. Gated delta networks: improving Mamba2 wi
 \caption{Editing successes at $\alpha = 1$ against the number of edited heads, for verbal report (VR, of 81) and intermediate replacement (IR, of 56).}\label{tab:curve}
 \input{tables/curve.tex}
 \end{table}
+
+\begin{table}[h]
+\centering\small
+\caption{Editing with heads chosen by a rank cutoff $k$ (Section~\ref{sec:edit-setup}). Each cell gives the successes and, in brackets, the mean number of edited heads per trial. A trial with no head at the cutoff runs without an edit and counts as a failure. Verbal report at $\alpha = 1$ is left out, because no lens has more than one success there at any cutoff.}\label{tab:rank-cutoff}
+\setlength{\tabcolsep}{4pt}
+\input{tables/rank_cutoff.tex}
+\end{table}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\linewidth]{figures/figA_rank_cutoff.pdf}
+\caption{Editing success against the mean number of edited heads per trial. Bold lines: rank cutoffs $k = 1$ to 500, from left to right. Faint lines ($\alpha = 1$) and squares ($\alpha = 2$): the fixed head counts of the main setting. Colours and line styles as in Figure~\ref{fig:reading}.}\label{fig:rank-cutoff}
+\end{figure}
 
 \end{document}
