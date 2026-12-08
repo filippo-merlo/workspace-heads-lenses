@@ -282,6 +282,20 @@ In editing, the Jacobian lenses choose attention heads more often than their sha
 
 \section{Limitations}\label{sec:limitations}
 
+\paragraph{Sample size.} The study is small. The main split has 485 test pairs, and multihop has only 28 of them. Editing has 81 trials in verbal report and 56 in intermediate replacement. Most differences among the five Jacobian lenses are a few points in reading or a few trials in editing, so other items could change them. We report counts and rates without statistical tests. The five splits show whether an order between two lenses holds when the dev and test items change, but all five draw on the same kept items. Editing has one set of trials only.
+
+\paragraph{One model and one fit.} We study one model at one size. \citet[Introduction, Contributions]{blank2026} report that the advantage of the R lens grows with model size, so the comparison between J and R lenses may differ on other models. We also fit every lens once, on 64 sequences of 128 tokens. These are the first records of WikiText-103, and they come from few articles. As a result, one expert in each of blocks 24 to 30 got almost no fit positions and was replaced by R-post. We did not test how the results change with a larger or more varied fit set.
+
+\paragraph{The J++ weights.} We learn the J++ weights on readouts of the residual stream, as its authors do. This answers Q3 for the lens as its authors fit it. Weights learned on head readouts might help heads more, and we did not try them.
+
+\paragraph{Items.} The correctness filter keeps only a third of the multihop items. We use raw prompts without the chat template, and we did not test whether the template would keep more items. The kept items are the ones the model answers correctly, so the reading results describe heads on questions that the model gets right. In verbal report, we leave out 5 of the 14 categories, because the model's answer is not a member of the category.
+
+\paragraph{What reading shows.} A pair is a hit when any of 896 heads ranks the intermediate first. A hit shows that the write of some head scores the intermediate highest. It does not show that the model uses that head to reach its answer. Editing tests this only for the heads that each lens chooses, and only on the two editing tasks.
+
+\paragraph{Editing design.} Each lens chooses its own heads and edits them along its own directions. A gap in editing can therefore come from either step, and our design does not separate the two. Verbal report almost never succeeds at $\alpha = 1$, so at that strength it cannot tell the lenses apart. Our swap sets the coordinates to their swapped clean values, unlike the swap of \citet{gurnee2026}, so our success rates cannot be compared directly with theirs. The edit size counts only the direct change that the edited heads write into the residual stream. It leaves out what later blocks do with that change.
+
+\paragraph{Two kinds of head.} We ran the width check with the Logit lens and with a J-pre lens fitted on two prompts, but not with the fitted Jacobian lenses. The higher share of attention heads among the heads that the Jacobian lenses choose may therefore partly reflect a bias of these lenses toward wider heads, rather than what the heads carry.
+
 \section{Conclusion}\label{sec:conclusion}
 
 \begin{thebibliography}{9}
