@@ -40,14 +40,3 @@ def top_heads(ranks: torch.Tensor, zscores: torch.Tensor, k: int) -> torch.Tenso
     by_z = torch.argsort(zscores, descending=True, stable=True)
     by_rank = torch.argsort(ranks[by_z], stable=True)
     return by_z[by_rank][:k]
-
-
-def heads_within_rank(ranks: torch.Tensor, zscores: torch.Tensor, cutoff: int) -> torch.Tensor:
-    """Indices of every head whose rank is at most ``cutoff``, in the order of :func:`top_heads`.
-
-    The result can be empty. It is always a prefix of the full :func:`top_heads` order.
-    """
-    if cutoff < 1:
-        raise ValueError(f"cutoff={cutoff} must be at least 1")
-    n = int((ranks <= cutoff).sum())
-    return top_heads(ranks, zscores, ranks.numel())[:n]
